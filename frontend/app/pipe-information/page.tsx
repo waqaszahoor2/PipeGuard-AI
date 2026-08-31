@@ -1,43 +1,89 @@
 "use client";
 
+import { Suspense, useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { Download, RefreshCw, Search, SlidersHorizontal, X } from "lucide-react";
-import { useMemo, useState } from "react";
 import { usePipelineData } from "@/providers/PipelineDataProvider";
-import type { PipelineAsset } from "@/lib/pipeline-data";
+import { getUniqueCountries, getUniqueCities, getUniqueZones, convertToCSV, type PipelineAsset } from "@/lib/pipeline-data";
 
-export default function PipeInformationPage() {
-  const {
-    records,
-    filteredRecords,
-    loading,
-    error,
-    reload,
-    searchQuery,
-    setSearchQuery,
-    zoneFilter,
-    setZoneFilter,
-    materialFilter,
-    setMaterialFilter,
-    riskFilter,
-    setRiskFilter,
-    statusFilter,
-    setStatusFilter,
-    inspectionFilter,
-    setInspectionFilter,
-    resetFilters
-  } = usePipelineData();
+function PipeInformationContent() {
+  const searchParams = useSearchParams();
+  const searchParam = searchParams.get("search") || searchParams.get("pipe_id") || "";
+
+  const { records, loading, error, reload } = usePipelineData();
+
+  // Route-scoped local state filters
+  const [searchQuery, setSearchQuery] = useState(searchParam);
+  const [countryFilter, setCountryFilter] = useState("");
+  const [cityFilter, setCityFilter] = useState("");
+  const [zoneFilter, setZoneFilter] = useState("");
+  const [materialFilter, setMaterialFilter] = useState("");
+  const [riskFilter, setRiskFilter] = useState("");
+  const [statusFilter, setStatusFilter] = useState("");
+  const [inspectionFilter, setInspectionFilter] = useState("");
 
   const [selectedPipe, setSelectedPipe] = useState<PipelineAsset | null>(null);
   const [currentPage, setCurrentPage] = useState(1);
   const itemsPerPage = 10;
 
-  const activeSelectedPipe = selectedPipe || filteredRecords[0] || records[0] || null;
+  // Auto-apply search from URL deep link and select asset
+  useEffect(() => {
+    if (searchParam) {
+      setSearchQuery(searchParam);
+      const match = records.find(
+        (p) => p.pipe_id.toLowerCase() === searchParam.toLowerCase() || p.id.toLowerCase() === searchParam.toLowerCase()
+      );
+      if (match) {
+        setSelectedPipe(match);
+      }
+    }
+  }, [searchParam, records]);
 
-  const zones = useMemo(() => Array.from(new Set(records.map((r) => r.zone))).sort(), [records]);
+  const countries = useMemo(() => getUniqueCountries(records), [records]);
+  const cities = useMemo(() => getUniqueCities(records, countryFilter), [records, countryFilter]);
+  const zones = useMemo(() => getUniqueZones(records, cityFilter), [records, cityFilter]);
   const materials = useMemo(() => Array.from(new Set(records.map((r) => r.material))).sort(), [records]);
   const statuses = useMemo(() => Array.from(new Set(records.map((r) => r.operational_status || r.operationalStatus))).sort(), [records]);
   const inspections = useMemo(() => Array.from(new Set(records.map((r) => r.inspection_status || r.inspectionStatus))).sort(), [records]);
   const riskLevels = ["Low", "Medium", "High", "Critical"];
+
+  const filteredRecords = useMemo(() => {
+    return records.filter((p) => {
+      const matchSearch =
+        !searchQuery ||
+        p.id.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        p.pipe_id.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        p.location.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        p.zone.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        p.material.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        (p.city && p.city.toLowerCase().includes(searchQuery.toLowerCase())) ||
+        (p.country && p.country.toLowerCase().includes(searchQuery.toLowerCase()));
+
+      const matchCountry = !countryFilter || p.country === countryFilter;
+      const matchCity = !cityFilter || p.city === cityFilter;
+      const matchZone = !zoneFilter || p.zone === zoneFilter;
+      const matchMaterial = !materialFilter || p.material === materialFilter;
+
+      const matchRisk =
+        !riskFilter ||
+        p.risk_level.toLowerCase() === riskFilter.toLowerCase() ||
+        (p.riskLevel ? p.riskLevel.toLowerCase() === riskFilter.toLowerCase() : false);
+
+      const matchStatus =
+        !statusFilter ||
+        p.operational_status === statusFilter ||
+        (p.operationalStatus ? p.operationalStatus === statusFilter : false);
+
+      const matchInspection =
+        !inspectionFilter ||
+        p.inspection_status === inspectionFilter ||
+        (p.inspectionStatus ? p.inspectionStatus === inspectionFilter : false);
+
+      return matchSearch && matchCountry && matchCity && matchZone && matchMaterial && matchRisk && matchStatus && matchInspection;
+    });
+  }, [records, searchQuery, countryFilter, cityFilter, zoneFilter, materialFilter, riskFilter, statusFilter, inspectionFilter]);
+
+  const activeSelectedPipe = selectedPipe || filteredRecords[0] || records[0] || null;
 
   const totalPages = Math.ceil(filteredRecords.length / itemsPerPage) || 1;
   const paginatedRecords = useMemo(() => {
@@ -45,61 +91,30 @@ export default function PipeInformationPage() {
     return filteredRecords.slice(start, start + itemsPerPage);
   }, [filteredRecords, currentPage]);
 
-  const exportCSV = () => {
+  const resetFilters = () => {
+    setSearchQuery("");
+    setCountryFilter("");
+    setCityFilter("");
+    setZoneFilter("");
+    setMaterialFilter("");
+    setRiskFilter("");
+    setStatusFilter("");
+    setInspectionFilter("");
+    setCurrentPage(1);
+  };
+
+  const handleExportCSV = () => {
     if (filteredRecords.length === 0) return;
-    const headers = [
-      "Pipe ID",
-      "Location",
-      "Zone",
-      "Latitude",
-      "Longitude",
-      "Installation Year",
-      "Pipe Age",
-      "Material",
-      "Diameter (mm)",
-      "Length (m)",
-      "Max Capacity (L/s)",
-      "Pressure (bar)",
-      "Flow Rate (L/s)",
-      "Temp (°C)",
-      "Operational Status",
-      "Inspection Status",
-      "Risk Score",
-      "Risk Level",
-      "Last Inspection"
-    ];
-
-    const rows = filteredRecords.map((r) => [
-      `"${r.pipe_id || r.id}"`,
-      `"${r.location}"`,
-      `"${r.zone}"`,
-      r.latitude,
-      r.longitude,
-      r.installation_year || r.installationYear,
-      r.pipe_age || r.age,
-      `"${r.material}"`,
-      r.diameter_mm || r.diameterMm,
-      r.length_m || r.lengthM,
-      r.max_capacity_lps || r.capacity,
-      r.pressure_bar || r.pressureBar,
-      r.flow_rate_lps || r.flowRate,
-      r.temperature_c || r.temperatureC,
-      `"${r.operational_status || r.operationalStatus}"`,
-      `"${r.inspection_status || r.inspectionStatus}"`,
-      r.risk_score || r.riskScore,
-      `"${r.risk_level || r.riskLevel}"`,
-      `"${r.last_inspection_date || r.lastInspectionDate}"`
-    ]);
-
-    const csvContent =
-      "data:text/csv;charset=utf-8," + [headers.join(","), ...rows.map((e) => e.join(","))].join("\n");
-    const encodedUri = encodeURI(csvContent);
+    const csvData = convertToCSV(filteredRecords);
+    const blob = new Blob([csvData], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
-    link.setAttribute("href", encodedUri);
-    link.setAttribute("download", `pipeguard_assets_${new Date().toISOString().split("T")[0]}.csv`);
+    link.href = url;
+    link.download = `pipeguard_assets_${new Date().toISOString().split("T")[0]}.csv`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
+    URL.revokeObjectURL(url);
   };
 
   return (
@@ -125,7 +140,7 @@ export default function PipeInformationPage() {
 
           <button
             type="button"
-            onClick={exportCSV}
+            onClick={handleExportCSV}
             disabled={filteredRecords.length === 0}
             className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-xs font-bold text-white shadow-md hover:bg-blue-700 disabled:opacity-50"
           >
@@ -145,7 +160,7 @@ export default function PipeInformationPage() {
           <div className="flex items-center gap-2 font-bold text-slate-800 dark:text-slate-200">
             <SlidersHorizontal className="h-4 w-4 text-blue-600 dark:text-cyan-300" /> Filter Asset Records
           </div>
-          {(searchQuery || zoneFilter || materialFilter || statusFilter || riskFilter || inspectionFilter) && (
+          {(searchQuery || countryFilter || cityFilter || zoneFilter || materialFilter || statusFilter || riskFilter || inspectionFilter) && (
             <button
               onClick={resetFilters}
               className="flex items-center gap-1 text-xs font-bold text-blue-600 hover:underline dark:text-cyan-300"
@@ -155,8 +170,8 @@ export default function PipeInformationPage() {
           )}
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-6">
-          <div className="relative sm:col-span-2 lg:col-span-1">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-8">
+          <div className="relative sm:col-span-2">
             <Search className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-slate-400" />
             <input
               type="text"
@@ -169,6 +184,43 @@ export default function PipeInformationPage() {
               }}
             />
           </div>
+
+          <select
+            className="input"
+            value={countryFilter}
+            onChange={(e) => {
+              setCountryFilter(e.target.value);
+              setCityFilter("");
+              setZoneFilter("");
+              setCurrentPage(1);
+            }}
+            aria-label="Filter by country"
+          >
+            <option value="">All Countries</option>
+            {countries.map((c) => (
+              <option key={c} value={c}>
+                {c}
+              </option>
+            ))}
+          </select>
+
+          <select
+            className="input"
+            value={cityFilter}
+            onChange={(e) => {
+              setCityFilter(e.target.value);
+              setZoneFilter("");
+              setCurrentPage(1);
+            }}
+            aria-label="Filter by city"
+          >
+            <option value="">All Cities</option>
+            {cities.map((c) => (
+              <option key={c} value={c}>
+                {c}
+              </option>
+            ))}
+          </select>
 
           <select
             className="input"
@@ -217,23 +269,6 @@ export default function PipeInformationPage() {
             {statuses.map((s) => (
               <option key={s} value={s}>
                 {s}
-              </option>
-            ))}
-          </select>
-
-          <select
-            className="input"
-            value={inspectionFilter}
-            onChange={(e) => {
-              setInspectionFilter(e.target.value);
-              setCurrentPage(1);
-            }}
-            aria-label="Filter by inspection status"
-          >
-            <option value="">All Inspections</option>
-            {inspections.map((i) => (
-              <option key={i} value={i}>
-                {i}
               </option>
             ))}
           </select>
@@ -302,6 +337,7 @@ export default function PipeInformationPage() {
                     <thead className="bg-slate-100 dark:bg-slate-800/80">
                       <tr>
                         <th className="p-3 font-extrabold">Pipeline ID</th>
+                        <th className="p-3 font-extrabold">City / Country</th>
                         <th className="p-3 font-extrabold">Zone</th>
                         <th className="p-3 font-extrabold">Material</th>
                         <th className="p-3 font-extrabold">Year (Age)</th>
@@ -327,7 +363,8 @@ export default function PipeInformationPage() {
                             <td className="p-3 font-mono font-bold text-blue-600 dark:text-cyan-300">
                               {id}
                             </td>
-                            <td className="p-3 font-semibold">{row.zone}</td>
+                            <td className="p-3 font-semibold">{row.city || "Calgary"}, {row.countryCode || "CAN"}</td>
+                            <td className="p-3">{row.zone}</td>
                             <td className="p-3">{row.material}</td>
                             <td className="p-3">
                               {row.installation_year || row.installationYear} ({row.pipe_age || row.age}y)
@@ -390,11 +427,15 @@ export default function PipeInformationPage() {
                     {activeSelectedPipe.pipe_id || activeSelectedPipe.id}
                   </div>
                   <div className="mt-1 text-xs font-semibold text-slate-600 dark:text-slate-300">
-                    {activeSelectedPipe.location}
+                    {activeSelectedPipe.location} ({activeSelectedPipe.city || "Calgary"}, {activeSelectedPipe.country || "Canada"})
                   </div>
                 </div>
 
                 <dl className="grid gap-3 text-xs sm:grid-cols-2">
+                  <div className="rounded-lg border border-slate-200 p-2.5 dark:border-slate-700">
+                    <dt className="text-slate-500">Country / City</dt>
+                    <dd className="mt-0.5 font-bold">{activeSelectedPipe.city || "Calgary"}, {activeSelectedPipe.country || "Canada"}</dd>
+                  </div>
                   <div className="rounded-lg border border-slate-200 p-2.5 dark:border-slate-700">
                     <dt className="text-slate-500">Zone</dt>
                     <dd className="mt-0.5 font-bold">{activeSelectedPipe.zone}</dd>
@@ -451,10 +492,6 @@ export default function PipeInformationPage() {
                     <dt className="text-slate-500">Inspection Status</dt>
                     <dd className="mt-0.5 font-bold">{activeSelectedPipe.inspection_status || activeSelectedPipe.inspectionStatus}</dd>
                   </div>
-                  <div className="rounded-lg border border-slate-200 p-2.5 dark:border-slate-700">
-                    <dt className="text-slate-500">Last Inspected</dt>
-                    <dd className="mt-0.5 font-bold">{activeSelectedPipe.last_inspection_date || activeSelectedPipe.lastInspectionDate}</dd>
-                  </div>
                 </dl>
 
                 <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-800/40">
@@ -487,5 +524,20 @@ export default function PipeInformationPage() {
         </div>
       )}
     </div>
+  );
+}
+
+export default function PipeInformationPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="card p-12 text-center">
+          <RefreshCw className="mx-auto h-8 w-8 animate-spin text-blue-600 dark:text-cyan-300" />
+          <p className="mt-4 text-sm font-bold text-slate-600 dark:text-slate-400">Loading Pipeline Directory…</p>
+        </div>
+      }
+    >
+      <PipeInformationContent />
+    </Suspense>
   );
 }

@@ -4,6 +4,17 @@ export const PipelineAssetSchema = z.object({
   id: z.string(),
   name: z.string().optional(),
   pipe_id: z.string(),
+  pipeId: z.string().optional(),
+  countryCode: z.string().optional(),
+  country: z.string().optional(),
+  city: z.string().optional(),
+  dataOrigin: z.string().optional(),
+  geometry: z
+    .object({
+      type: z.literal("LineString"),
+      coordinates: z.array(z.array(z.number()))
+    })
+    .optional(),
   location: z.string(),
   zone: z.string(),
   latitude: z.number().min(-90).max(90),
@@ -23,12 +34,14 @@ export const PipelineAssetSchema = z.object({
   pressure_bar: z.number().min(0),
   flowRate: z.number().min(0).optional(),
   flow_rate_lps: z.number().min(0),
+  flowLps: z.number().optional(),
   temperatureC: z.number().optional(),
   temperature_c: z.number(),
   operationalStatus: z.enum(["normal", "warning", "critical", "maintenance"]).optional(),
   operational_status: z.enum(["Active", "Maintenance Required", "Under Repair", "Inactive"]),
   inspectionStatus: z.enum(["not_required", "inspection_required", "under_review", "resolved", "passed", "failed"]).optional(),
   inspection_status: z.enum(["Passed", "Scheduled", "Pending Review", "Failed - Action Required"]),
+  status: z.string().optional(),
   riskScore: z.number().min(0).max(100).optional(),
   risk_score: z.number().min(0).max(100),
   riskLevel: z.string().optional(),
@@ -1167,6 +1180,19 @@ export function adapterToNormalizedPipelineAsset(raw: any): PipelineAsset {
   const flow_rate_lps = typeof raw.flow_rate_lps === "number" ? raw.flow_rate_lps : typeof raw.flowRate === "number" ? raw.flowRate : 200;
   const temperature_c = typeof raw.temperature_c === "number" ? raw.temperature_c : typeof raw.temperatureC === "number" ? raw.temperatureC : 11.0;
   
+  const countryCode = raw.countryCode || raw.country_code || (id.startsWith("USA") ? "USA" : id.startsWith("GBR") ? "GBR" : id.startsWith("SAU") ? "SAU" : id.startsWith("UAE") ? "UAE" : id.startsWith("PAK") ? "PAK" : "CAN");
+  const country = raw.country || (countryCode === "USA" ? "USA" : countryCode === "GBR" ? "United Kingdom" : countryCode === "SAU" ? "Saudi Arabia" : countryCode === "UAE" ? "UAE" : countryCode === "PAK" ? "Pakistan" : "Canada");
+  const city = raw.city || (countryCode === "USA" ? "Houston" : countryCode === "GBR" ? "Birmingham" : countryCode === "SAU" ? "Riyadh" : countryCode === "UAE" ? "Dubai" : countryCode === "PAK" ? "Karachi" : "Calgary");
+  const dataOrigin = raw.dataOrigin || raw.data_origin || "synthetic_demo";
+
+  const geometry = raw.geometry || {
+    type: "LineString",
+    coordinates: [
+      [longitude, latitude],
+      [Number((longitude + 0.005).toFixed(4)), Number((latitude + 0.003).toFixed(4))]
+    ]
+  };
+
   let risk_level: "Low" | "Medium" | "High" | "Critical" = raw.risk_level || raw.riskLevel || "Low";
   let risk_score = typeof raw.risk_score === "number" ? raw.risk_score : typeof raw.riskScore === "number" ? raw.riskScore : 20;
 
@@ -1190,6 +1216,12 @@ export function adapterToNormalizedPipelineAsset(raw: any): PipelineAsset {
   return {
     id,
     pipe_id,
+    pipeId: pipe_id,
+    countryCode,
+    country,
+    city,
+    dataOrigin,
+    geometry,
     location,
     zone,
     latitude,
@@ -1202,9 +1234,11 @@ export function adapterToNormalizedPipelineAsset(raw: any): PipelineAsset {
     max_capacity_lps,
     pressure_bar,
     flow_rate_lps,
+    flowLps: flow_rate_lps,
     temperature_c,
     operational_status,
     inspection_status,
+    status: operational_status,
     risk_score,
     risk_level,
     last_inspection_date: raw.last_inspection_date || raw.lastInspectionDate || "2026-06-01",
@@ -1250,10 +1284,26 @@ export function getPipelineStats(assets: PipelineAsset[] = PIPELINE_ASSETS_50) {
   };
 }
 
+export function getUniqueCountries(assets: PipelineAsset[]): string[] {
+  return Array.from(new Set(assets.map((a) => a.country || "Canada"))).sort();
+}
+
+export function getUniqueCities(assets: PipelineAsset[], countryFilter?: string): string[] {
+  const filtered = countryFilter ? assets.filter((a) => a.country === countryFilter) : assets;
+  return Array.from(new Set(filtered.map((a) => a.city || "Calgary"))).sort();
+}
+
+export function getUniqueZones(assets: PipelineAsset[], cityFilter?: string): string[] {
+  const filtered = cityFilter ? assets.filter((a) => a.city === cityFilter) : assets;
+  return Array.from(new Set(filtered.map((a) => a.zone))).sort();
+}
+
 export function convertToCSV(assets: PipelineAsset[]): string {
   const headers = [
     "id",
     "pipe_id",
+    "country",
+    "city",
     "location",
     "zone",
     "latitude",
@@ -1271,12 +1321,15 @@ export function convertToCSV(assets: PipelineAsset[]): string {
     "inspection_status",
     "risk_score",
     "risk_level",
-    "last_inspection_date"
+    "last_inspection_date",
+    "data_origin"
   ];
 
   const rows = assets.map((a) => [
     `"${a.id}"`,
     `"${a.pipe_id}"`,
+    `"${a.country || "Canada"}"`,
+    `"${a.city || "Calgary"}"`,
     `"${a.location}"`,
     `"${a.zone}"`,
     a.latitude,
@@ -1294,7 +1347,8 @@ export function convertToCSV(assets: PipelineAsset[]): string {
     `"${a.inspection_status}"`,
     a.risk_score,
     `"${a.risk_level}"`,
-    `"${a.last_inspection_date}"`
+    `"${a.last_inspection_date}"`,
+    `"${a.dataOrigin || "synthetic_demo"}"`
   ]);
 
   return [headers.join(","), ...rows.map((r) => r.join(","))].join("\n");

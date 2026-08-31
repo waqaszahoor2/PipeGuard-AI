@@ -18,12 +18,16 @@ import {
 } from "lucide-react";
 import { useMemo, useState } from "react";
 import { usePipelineData } from "@/providers/PipelineDataProvider";
+import { useDemoAuth } from "@/providers/DemoAuthProvider";
+import { getUniqueCountries, getUniqueCities } from "@/lib/pipeline-data";
 
 export interface InspectionRecord {
   id: string;
   pipe_id: string;
   location: string;
   zone: string;
+  country?: string;
+  city?: string;
   technician_name: string;
   inspection_date: string;
   status:
@@ -46,6 +50,8 @@ const INITIAL_RECORDS: InspectionRecord[] = [
     pipe_id: "PIPE-CAL-1001",
     location: "14th St & 8th Ave SW, Calgary Downtown",
     zone: "DOWNTOWN",
+    country: "Canada",
+    city: "Calgary",
     technician_name: "Tech #402 (M. Vance)",
     inspection_date: "2026-07-28",
     status: "Confirmed Issue",
@@ -58,7 +64,9 @@ const INITIAL_RECORDS: InspectionRecord[] = [
     pipe_id: "PIPE-CAL-1006",
     location: "Ogden Rd & 50th Ave SE, Calgary",
     zone: "OGDEN",
-    technician_name: "Tech #118 (S. Chen)",
+    country: "Canada",
+    city: "Calgary",
+    technician_name: "Tech #402 (M. Vance)",
     inspection_date: "2026-07-30",
     status: "Repair Scheduled",
     findings: "External pipe wall graphitization observed along 4.2 meter segment.",
@@ -70,7 +78,9 @@ const INITIAL_RECORDS: InspectionRecord[] = [
     pipe_id: "PIPE-CAL-1016",
     location: "Crowchild Trail & 24th Ave NW, Calgary",
     zone: "NOSE HILL",
-    technician_name: "Tech #304 (D. Ross)",
+    country: "Canada",
+    city: "Calgary",
+    technician_name: "Tech #402 (M. Vance)",
     inspection_date: "2026-08-01",
     status: "Submitted",
     findings: "Severe pressure drop (1.8 bar below baseline) with high frequency hydro-acoustic noise.",
@@ -82,6 +92,8 @@ const INITIAL_RECORDS: InspectionRecord[] = [
     pipe_id: "PIPE-CAL-1019",
     location: "5th Ave SW & 2nd St SW, Calgary Downtown",
     zone: "DOWNTOWN",
+    country: "Canada",
+    city: "Calgary",
     technician_name: "Tech #402 (M. Vance)",
     inspection_date: "2026-08-02",
     status: "Confirmed Issue",
@@ -94,7 +106,9 @@ const INITIAL_RECORDS: InspectionRecord[] = [
     pipe_id: "PIPE-CAL-1029",
     location: "Glenmore Trail & Elbow Dr SW, Calgary",
     zone: "GLENMORE",
-    technician_name: "Tech #205 (J. Miller)",
+    country: "Canada",
+    city: "Calgary",
+    technician_name: "Tech #402 (M. Vance)",
     inspection_date: "2026-08-03",
     status: "Repair Scheduled",
     findings: "Joint displacement caused by frost heave; structural integrity rating degraded to 25%.",
@@ -106,6 +120,8 @@ const INITIAL_RECORDS: InspectionRecord[] = [
     pipe_id: "PIPE-CAL-1002",
     location: "Bow Trail & Crowchild Trail SW, Calgary",
     zone: "BROADCAST HILL",
+    country: "Canada",
+    city: "Calgary",
     technician_name: "Tech #402 (M. Vance)",
     inspection_date: "2026-08-02",
     status: "No Issue Found",
@@ -117,18 +133,23 @@ const INITIAL_RECORDS: InspectionRecord[] = [
 
 export default function InspectionRecordsPage() {
   const { records: loadedPipes } = usePipelineData();
-  const [roleMode, setRoleMode] = useState<"Public" | "Technician" | "Admin">("Public");
+  const { role: roleMode, setRole: setRoleMode } = useDemoAuth();
   const [records, setRecords] = useState<InspectionRecord[]>(INITIAL_RECORDS);
+  const [countryFilter, setCountryFilter] = useState("");
+  const [cityFilter, setCityFilter] = useState("");
   const [statusFilter, setStatusFilter] = useState("");
   const [zoneFilter, setZoneFilter] = useState("");
   
   // New Record Form State (Technician Mode)
   const [showForm, setShowForm] = useState(false);
   const [newPipeId, setNewPipeId] = useState(loadedPipes[0]?.pipe_id || loadedPipes[0]?.id || "PIPE-CAL-1001");
-  const [newTechName, setNewTechName] = useState("Technician #304");
+  const [newTechName, setNewTechName] = useState("Tech #402 (M. Vance)");
   const [newStatus, setNewStatus] = useState<InspectionRecord["status"]>("Submitted");
   const [newFindings, setNewFindings] = useState("");
   const [newEvidence, setNewEvidence] = useState("");
+
+  const countries = useMemo(() => getUniqueCountries(loadedPipes), [loadedPipes]);
+  const cities = useMemo(() => getUniqueCities(loadedPipes, countryFilter), [loadedPipes, countryFilter]);
 
   const activePipesList = loadedPipes.length > 0 ? loadedPipes : [];
 
@@ -136,11 +157,13 @@ export default function InspectionRecordsPage() {
 
   const filteredRecords = useMemo(() => {
     return records.filter((r) => {
+      const matchCountry = !countryFilter || !r.country || r.country === countryFilter;
+      const matchCity = !cityFilter || !r.city || r.city === cityFilter;
       const matchStatus = !statusFilter || r.status === statusFilter;
       const matchZone = !zoneFilter || r.zone === zoneFilter;
-      return matchStatus && matchZone;
+      return matchCountry && matchCity && matchStatus && matchZone;
     });
-  }, [records, statusFilter, zoneFilter]);
+  }, [records, countryFilter, cityFilter, statusFilter, zoneFilter]);
 
   const handleCreateRecord = (e: React.FormEvent) => {
     e.preventDefault();
@@ -425,6 +448,37 @@ export default function InspectionRecordsPage() {
 
           <div className="flex flex-wrap items-center gap-3">
             <select
+              aria-label="Filter by Country"
+              className="input py-1.5 text-xs"
+              value={countryFilter}
+              onChange={(e) => {
+                setCountryFilter(e.target.value);
+                setCityFilter("");
+              }}
+            >
+              <option value="">All Countries</option>
+              {countries.map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
+
+            <select
+              aria-label="Filter by City"
+              className="input py-1.5 text-xs"
+              value={cityFilter}
+              onChange={(e) => setCityFilter(e.target.value)}
+            >
+              <option value="">All Cities</option>
+              {cities.map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
+
+            <select
               aria-label="Filter by Status"
               className="input py-1.5 text-xs"
               value={statusFilter}
@@ -452,9 +506,11 @@ export default function InspectionRecordsPage() {
               ))}
             </select>
 
-            {(statusFilter || zoneFilter) && (
+            {(countryFilter || cityFilter || statusFilter || zoneFilter) && (
               <button
                 onClick={() => {
+                  setCountryFilter("");
+                  setCityFilter("");
                   setStatusFilter("");
                   setZoneFilter("");
                 }}

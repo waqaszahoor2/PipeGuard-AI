@@ -14,9 +14,9 @@ import {
   ShieldAlert,
   Zap
 } from "lucide-react";
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { usePipelineData } from "@/providers/PipelineDataProvider";
-import type { PipelineAsset } from "@/lib/pipeline-data";
+import { getUniqueCountries, getUniqueCities, type PipelineAsset } from "@/lib/pipeline-data";
 
 interface EvaluationResult {
   riskScore: number;
@@ -28,6 +28,20 @@ interface EvaluationResult {
 
 export default function LeakDetectionPage() {
   const { records } = usePipelineData();
+
+  const [countryFilter, setCountryFilter] = useState("");
+  const [cityFilter, setCityFilter] = useState("");
+
+  const countries = useMemo(() => getUniqueCountries(records), [records]);
+  const cities = useMemo(() => getUniqueCities(records, countryFilter), [records, countryFilter]);
+
+  const filteredAssets = useMemo(() => {
+    return records.filter((r) => {
+      const matchCountry = !countryFilter || r.country === countryFilter;
+      const matchCity = !cityFilter || r.city === cityFilter;
+      return matchCountry && matchCity;
+    });
+  }, [records, countryFilter, cityFilter]);
 
   // Input fields
   const [selectedAssetId, setSelectedAssetId] = useState<string>("");
@@ -288,19 +302,50 @@ All physical actions require technician verification.
             <span>Load Telemetry From Monitored Asset:</span>
           </div>
 
-          <div className="w-full sm:w-auto">
+          <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+            <select
+              className="input py-1.5 text-xs"
+              value={countryFilter}
+              onChange={(e) => {
+                setCountryFilter(e.target.value);
+                setCityFilter("");
+              }}
+              aria-label="Filter by country"
+            >
+              <option value="">All Countries</option>
+              {countries.map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
+
+            <select
+              className="input py-1.5 text-xs"
+              value={cityFilter}
+              onChange={(e) => setCityFilter(e.target.value)}
+              aria-label="Filter by city"
+            >
+              <option value="">All Cities</option>
+              {cities.map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
+
             <select
               className="input py-1.5 text-xs font-mono font-bold"
               value={selectedAssetId}
               onChange={(e) => handleSelectAsset(e.target.value)}
               aria-label="Load telemetry from asset"
             >
-              <option value="">-- Select Monitored Pipeline Asset ({records.length}) --</option>
-              {records.map((r) => {
+              <option value="">-- Select Monitored Pipeline Asset ({filteredAssets.length}) --</option>
+              {filteredAssets.map((r) => {
                 const id = r.pipe_id || r.id;
                 return (
                   <option key={id} value={id}>
-                    {id} - {r.zone} ({r.material}, {r.risk_level || r.riskLevel} Risk)
+                    {id} - {r.city || "Calgary"} ({r.material}, {r.risk_level || r.riskLevel} Risk)
                   </option>
                 );
               })}

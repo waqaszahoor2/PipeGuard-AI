@@ -1,6 +1,6 @@
 "use client";
 
-import React, { createContext, useContext, useMemo, useState } from "react";
+import React, { createContext, useContext, useEffect, useMemo, useState } from "react";
 import {
   adapterToNormalizedPipelineAsset,
   PIPELINE_ASSETS_50,
@@ -20,7 +20,7 @@ export interface PipelineDataContextType {
   lastLoadedAt: string | null;
   reload: () => void;
 
-  // Global Filter States
+  // Deprecated global filter compatibility fields (no longer bleeds across routes)
   searchQuery: string;
   setSearchQuery: (q: string) => void;
   zoneFilter: string;
@@ -53,10 +53,8 @@ export function PipelineDataProvider({
   initialSource = "Synthetic Demonstration Asset",
   initialLoadedAt
 }: PipelineProviderProps) {
-  const hasInitialRecords = initialRecords.length > 0;
-
   const [records, setRecords] = useState<PipelineAsset[]>(initialRecords);
-  const [loading, setLoading] = useState(!hasInitialRecords);
+  const [loading, setLoading] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [dataSource, setDataSource] = useState(initialSource);
@@ -64,7 +62,7 @@ export function PipelineDataProvider({
   const [rejectedRecordCount, setRejectedRecordCount] = useState(initialRejectedCount);
   const [lastLoadedAt, setLastLoadedAt] = useState<string | null>(initialLoadedAt ?? null);
 
-  // Filters
+  // Local state for context fallback compatibility
   const [searchQuery, setSearchQuery] = useState("");
   const [zoneFilter, setZoneFilter] = useState("");
   const [materialFilter, setMaterialFilter] = useState("");
@@ -122,7 +120,7 @@ export function PipelineDataProvider({
       setLastLoadedAt(new Date().toISOString());
     } catch (err: unknown) {
       clearTimeout(timeoutId);
-      console.warn("Fetch failed, preserving initial records:", err);
+      console.warn("Fetch failed, preserving fallback records:", err);
       if (records.length === 0) {
         setError(err instanceof Error ? err.message : "Failed to load telemetry dataset");
       }
@@ -131,6 +129,10 @@ export function PipelineDataProvider({
       setRefreshing(false);
     }
   };
+
+  useEffect(() => {
+    loadData();
+  }, []);
 
   const resetFilters = () => {
     setSearchQuery("");
@@ -141,43 +143,11 @@ export function PipelineDataProvider({
     setInspectionFilter("");
   };
 
-  const filteredRecords = useMemo(() => {
-    return records.filter((p) => {
-      const matchSearch =
-        !searchQuery ||
-        p.id.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        p.pipe_id.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        p.location.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        p.zone.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        p.material.toLowerCase().includes(searchQuery.toLowerCase());
-
-      const matchZone = !zoneFilter || p.zone === zoneFilter;
-      const matchMaterial = !materialFilter || p.material === materialFilter;
-
-      const matchRisk =
-        !riskFilter ||
-        p.risk_level.toLowerCase() === riskFilter.toLowerCase() ||
-        (p.riskLevel ? p.riskLevel.toLowerCase() === riskFilter.toLowerCase() : false);
-
-      const matchStatus =
-        !statusFilter ||
-        p.operational_status === statusFilter ||
-        (p.operationalStatus ? p.operationalStatus === statusFilter : false);
-
-      const matchInspection =
-        !inspectionFilter ||
-        p.inspection_status === inspectionFilter ||
-        (p.inspectionStatus ? p.inspectionStatus === inspectionFilter : false);
-
-      return matchSearch && matchZone && matchMaterial && matchRisk && matchStatus && matchInspection;
-    });
-  }, [records, searchQuery, zoneFilter, materialFilter, riskFilter, statusFilter, inspectionFilter]);
-
   return (
     <PipelineDataContext.Provider
       value={{
         records,
-        filteredRecords,
+        filteredRecords: records, // Provider exposes raw records; pages maintain route-scoped filtering
         loading,
         refreshing,
         error,

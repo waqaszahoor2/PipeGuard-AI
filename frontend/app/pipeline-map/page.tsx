@@ -2,9 +2,7 @@
 
 import {
   AlertCircle,
-  Eye,
   Filter,
-  Layers,
   MapPin,
   RefreshCw,
   Table as TableIcon,
@@ -13,16 +11,21 @@ import {
 import dynamic from "next/dynamic";
 import { useMemo, useState } from "react";
 import { usePipelineData } from "@/providers/PipelineDataProvider";
-import type { PipelineAsset } from "@/lib/pipeline-data";
+import {
+  getUniqueCountries,
+  getUniqueCities,
+  getUniqueZones,
+  type PipelineAsset
+} from "@/lib/pipeline-data";
 
-const PipelineMapClient = dynamic(() => import("@/components/PipelineMapClient"), {
+const MapLibreMapClient = dynamic(() => import("@/components/MapLibreMapClient"), {
   ssr: false,
   loading: () => (
-    <div className="grid h-[480px] w-full place-items-center rounded-2xl bg-slate-100 dark:bg-slate-800">
+    <div className="grid h-[520px] w-full place-items-center rounded-2xl bg-slate-100 dark:bg-slate-900">
       <div className="flex flex-col items-center gap-3">
-        <RefreshCw className="h-7 w-7 animate-spin text-blue-600 dark:text-cyan-300" />
+        <RefreshCw className="h-8 w-8 animate-spin text-blue-600 dark:text-cyan-300" />
         <p className="text-xs font-bold text-slate-600 dark:text-slate-300">
-          Loading Interactive Geospatial Engine…
+          Loading MapLibre 3D Geospatial Engine…
         </p>
       </div>
     </div>
@@ -30,29 +33,44 @@ const PipelineMapClient = dynamic(() => import("@/components/PipelineMapClient")
 });
 
 export default function PipelineMapPage() {
-  const {
-    records,
-    filteredRecords,
-    loading,
-    error,
-    reload,
-    zoneFilter,
-    setZoneFilter,
-    riskFilter,
-    setRiskFilter,
-    materialFilter,
-    setMaterialFilter,
-    resetFilters
-  } = usePipelineData();
+  const { records, loading, error, reload } = usePipelineData();
+
+  // Local route-scoped filters
+  const [countryFilter, setCountryFilter] = useState("");
+  const [cityFilter, setCityFilter] = useState("");
+  const [zoneFilter, setZoneFilter] = useState("");
+  const [riskFilter, setRiskFilter] = useState("");
+  const [materialFilter, setMaterialFilter] = useState("");
 
   const [selectedPipe, setSelectedPipe] = useState<PipelineAsset | null>(null);
   const [viewMode, setViewMode] = useState<"map" | "table">("map");
 
-  const activeSelectedPipe = selectedPipe || filteredRecords[0] || records[0] || null;
-
-  const zones = useMemo(() => Array.from(new Set(records.map((p) => p.zone))).sort(), [records]);
+  const countries = useMemo(() => getUniqueCountries(records), [records]);
+  const cities = useMemo(() => getUniqueCities(records, countryFilter), [records, countryFilter]);
+  const zones = useMemo(() => getUniqueZones(records, cityFilter), [records, cityFilter]);
   const materials = useMemo(() => Array.from(new Set(records.map((p) => p.material))).sort(), [records]);
   const riskLevels = ["Low", "Medium", "High", "Critical"];
+
+  const filteredRecords = useMemo(() => {
+    return records.filter((p) => {
+      const matchCountry = !countryFilter || p.country === countryFilter;
+      const matchCity = !cityFilter || p.city === cityFilter;
+      const matchZone = !zoneFilter || p.zone === zoneFilter;
+      const matchMaterial = !materialFilter || p.material === materialFilter;
+      const matchRisk = !riskFilter || p.risk_level === riskFilter;
+      return matchCountry && matchCity && matchZone && matchMaterial && matchRisk;
+    });
+  }, [records, countryFilter, cityFilter, zoneFilter, materialFilter, riskFilter]);
+
+  const activeSelectedPipe = selectedPipe || filteredRecords[0] || records[0] || null;
+
+  const resetFilters = () => {
+    setCountryFilter("");
+    setCityFilter("");
+    setZoneFilter("");
+    setRiskFilter("");
+    setMaterialFilter("");
+  };
 
   return (
     <div className="space-y-6">
@@ -63,7 +81,7 @@ export default function PipelineMapPage() {
             Geospatial Pipeline Risk Map
           </h2>
           <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-            Interactive spatial layout of water distribution mains, pressure zones, and risk classifications.
+            Interactive MapLibre 3D spatial layout of water distribution mains, multi-country city networks, and risk classifications.
           </p>
         </div>
 
@@ -78,7 +96,7 @@ export default function PipelineMapPage() {
                   : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
               }`}
             >
-              <MapPin className="h-3.5 w-3.5" /> Interactive Map
+              <MapPin className="h-3.5 w-3.5" /> MapLibre 3D
             </button>
             <button
               onClick={() => setViewMode("table")}
@@ -91,7 +109,7 @@ export default function PipelineMapPage() {
               <TableIcon className="h-3.5 w-3.5" /> 2D Table View
             </button>
           </div>
-          <span className="badge-demo">GEOSPATIAL REPLAY</span>
+          <span className="badge-demo">MAPLIBRE GL 3D</span>
         </div>
       </div>
 
@@ -105,11 +123,46 @@ export default function PipelineMapPage() {
           <div className="flex flex-wrap items-center gap-3">
             <select
               className="input py-1.5 text-xs"
+              value={countryFilter}
+              onChange={(e) => {
+                setCountryFilter(e.target.value);
+                setCityFilter("");
+                setZoneFilter("");
+              }}
+              aria-label="Filter map by country"
+            >
+              <option value="">All Countries ({countries.length})</option>
+              {countries.map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
+
+            <select
+              className="input py-1.5 text-xs"
+              value={cityFilter}
+              onChange={(e) => {
+                setCityFilter(e.target.value);
+                setZoneFilter("");
+              }}
+              aria-label="Filter map by city"
+            >
+              <option value="">All Cities ({cities.length})</option>
+              {cities.map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
+
+            <select
+              className="input py-1.5 text-xs"
               value={zoneFilter}
               onChange={(e) => setZoneFilter(e.target.value)}
               aria-label="Filter map by zone"
             >
-              <option value="">All Zones ({zones.length})</option>
+              <option value="">All Zones</option>
               {zones.map((z) => (
                 <option key={z} value={z}>
                   {z}
@@ -145,7 +198,7 @@ export default function PipelineMapPage() {
               ))}
             </select>
 
-            {(zoneFilter || riskFilter || materialFilter) && (
+            {(countryFilter || cityFilter || zoneFilter || riskFilter || materialFilter) && (
               <button
                 onClick={resetFilters}
                 className="flex items-center gap-1 text-xs font-bold text-blue-600 hover:underline dark:text-cyan-300"
@@ -184,16 +237,16 @@ export default function PipelineMapPage() {
           </div>
 
           {loading ? (
-            <div className="grid h-[480px] w-full place-items-center rounded-2xl bg-slate-100 dark:bg-slate-800">
+            <div className="grid h-[520px] w-full place-items-center rounded-2xl bg-slate-100 dark:bg-slate-900">
               <div className="flex flex-col items-center gap-3">
-                <RefreshCw className="h-7 w-7 animate-spin text-blue-600 dark:text-cyan-300" />
+                <RefreshCw className="h-8 w-8 animate-spin text-blue-600 dark:text-cyan-300" />
                 <p className="text-xs font-bold text-slate-600 dark:text-slate-300">
-                  Loading Interactive Geospatial Engine…
+                  Loading MapLibre 3D Geospatial Engine…
                 </p>
               </div>
             </div>
           ) : error && records.length === 0 ? (
-            <div className="grid h-[480px] w-full place-items-center rounded-2xl border border-rose-300 bg-rose-50 p-6 text-center text-rose-900 dark:border-rose-900 dark:bg-rose-950/40 dark:text-rose-200">
+            <div className="grid h-[520px] w-full place-items-center rounded-2xl border border-rose-300 bg-rose-50 p-6 text-center text-rose-900 dark:border-rose-900 dark:bg-rose-950/40 dark:text-rose-200">
               <div>
                 <AlertCircle className="mx-auto h-10 w-10 text-rose-600 dark:text-rose-400" />
                 <p className="mt-3 text-sm font-bold">{error}</p>
@@ -206,11 +259,13 @@ export default function PipelineMapPage() {
               </div>
             </div>
           ) : viewMode === "map" ? (
-            <div className="h-[480px] w-full">
-              <PipelineMapClient
+            <div className="h-[520px] w-full">
+              <MapLibreMapClient
                 pipes={filteredRecords}
                 selectedPipe={activeSelectedPipe}
                 onSelectPipe={(pipe) => setSelectedPipe(pipe)}
+                countryFilter={countryFilter}
+                cityFilter={cityFilter}
               />
             </div>
           ) : (
@@ -219,6 +274,7 @@ export default function PipelineMapPage() {
                 <thead className="bg-slate-100 dark:bg-slate-800">
                   <tr>
                     <th className="p-3 font-extrabold">Pipe ID</th>
+                    <th className="p-3 font-extrabold">City / Country</th>
                     <th className="p-3 font-extrabold">Location</th>
                     <th className="p-3 font-extrabold">Zone</th>
                     <th className="p-3 font-extrabold">Risk</th>
@@ -241,6 +297,7 @@ export default function PipelineMapPage() {
                         }`}
                       >
                         <td className="p-3 font-mono font-bold text-blue-600 dark:text-cyan-300">{id}</td>
+                        <td className="p-3 font-semibold">{p.city || "Calgary"}, {p.countryCode || "CAN"}</td>
                         <td className="p-3">{p.location}</td>
                         <td className="p-3">{p.zone}</td>
                         <td className="p-3">
@@ -283,11 +340,15 @@ export default function PipelineMapPage() {
                   {activeSelectedPipe.pipe_id || activeSelectedPipe.id}
                 </div>
                 <div className="mt-1 text-xs font-semibold text-slate-600 dark:text-slate-300">
-                  {activeSelectedPipe.location}
+                  {activeSelectedPipe.location} ({activeSelectedPipe.city || "Calgary"}, {activeSelectedPipe.country || "Canada"})
                 </div>
               </div>
 
               <dl className="grid gap-2.5 text-xs sm:grid-cols-2">
+                <div className="rounded-lg border border-slate-200 p-2.5 dark:border-slate-700">
+                  <dt className="text-slate-500">Country / City</dt>
+                  <dd className="mt-0.5 font-bold">{activeSelectedPipe.city || "Calgary"}, {activeSelectedPipe.country || "Canada"}</dd>
+                </div>
                 <div className="rounded-lg border border-slate-200 p-2.5 dark:border-slate-700">
                   <dt className="text-slate-500">Zone</dt>
                   <dd className="mt-0.5 font-bold">{activeSelectedPipe.zone}</dd>
@@ -316,7 +377,7 @@ export default function PipelineMapPage() {
                     {(activeSelectedPipe.flow_rate_lps || activeSelectedPipe.flowRate)?.toFixed(1)} L/s
                   </dd>
                 </div>
-                <div className="rounded-lg border border-slate-200 p-2.5 dark:border-slate-700">
+                <div className="rounded-lg border border-slate-200 p-2.5 dark:border-slate-700 sm:col-span-2">
                   <dt className="text-slate-500">Operational Status</dt>
                   <dd className="mt-0.5 font-bold">{activeSelectedPipe.operational_status || activeSelectedPipe.operationalStatus}</dd>
                 </div>

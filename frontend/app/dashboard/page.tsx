@@ -15,7 +15,7 @@ import {
   Wrench,
   X
 } from "lucide-react";
-import { useMemo } from "react";
+import { useState, useMemo } from "react";
 import {
   Area,
   AreaChart,
@@ -33,6 +33,7 @@ import {
 } from "recharts";
 import { StatusCard } from "@/components/StatusCard";
 import { usePipelineData } from "@/providers/PipelineDataProvider";
+import { getUniqueCountries, getUniqueCities, getUniqueZones } from "@/lib/pipeline-data";
 
 const HOURLY_TREND = Array.from({ length: 24 }, (_, i) => {
   const hour = `${String(i).padStart(2, "0")}:00`;
@@ -53,20 +54,36 @@ const RISK_COLORS = {
 };
 
 export default function DashboardPage() {
-  const {
-    records,
-    filteredRecords,
-    loading,
-    error,
-    reload,
-    zoneFilter,
-    setZoneFilter,
-    statusFilter,
-    setStatusFilter,
-    riskFilter,
-    setRiskFilter,
-    resetFilters
-  } = usePipelineData();
+  const { records, loading, error, reload } = usePipelineData();
+
+  const [countryFilter, setCountryFilter] = useState("");
+  const [cityFilter, setCityFilter] = useState("");
+  const [zoneFilter, setZoneFilter] = useState("");
+  const [statusFilter, setStatusFilter] = useState("");
+  const [riskFilter, setRiskFilter] = useState("");
+
+  const countries = useMemo(() => getUniqueCountries(records), [records]);
+  const cities = useMemo(() => getUniqueCities(records, countryFilter), [records, countryFilter]);
+  const zones = useMemo(() => getUniqueZones(records, cityFilter), [records, cityFilter]);
+
+  const filteredRecords = useMemo(() => {
+    return records.filter((p) => {
+      const matchCountry = !countryFilter || p.country === countryFilter;
+      const matchCity = !cityFilter || p.city === cityFilter;
+      const matchZone = !zoneFilter || p.zone === zoneFilter;
+      const matchStatus = !statusFilter || p.operational_status === statusFilter;
+      const matchRisk = !riskFilter || p.risk_level === riskFilter;
+      return matchCountry && matchCity && matchZone && matchStatus && matchRisk;
+    });
+  }, [records, countryFilter, cityFilter, zoneFilter, statusFilter, riskFilter]);
+
+  const resetFilters = () => {
+    setCountryFilter("");
+    setCityFilter("");
+    setZoneFilter("");
+    setStatusFilter("");
+    setRiskFilter("");
+  };
 
   const summary = useMemo(() => {
     if (!filteredRecords.length) {
@@ -228,6 +245,41 @@ export default function DashboardPage() {
           <div className="flex flex-wrap items-center gap-3">
             <select
               className="input py-1.5 text-xs"
+              value={countryFilter}
+              onChange={(e) => {
+                setCountryFilter(e.target.value);
+                setCityFilter("");
+                setZoneFilter("");
+              }}
+              aria-label="Filter by country"
+            >
+              <option value="">All Countries</option>
+              {countries.map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
+
+            <select
+              className="input py-1.5 text-xs"
+              value={cityFilter}
+              onChange={(e) => {
+                setCityFilter(e.target.value);
+                setZoneFilter("");
+              }}
+              aria-label="Filter by city"
+            >
+              <option value="">All Cities</option>
+              {cities.map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
+
+            <select
+              className="input py-1.5 text-xs"
               value={zoneFilter}
               onChange={(e) => setZoneFilter(e.target.value)}
               aria-label="Filter by zone"
@@ -268,7 +320,7 @@ export default function DashboardPage() {
               ))}
             </select>
 
-            {(zoneFilter || statusFilter || riskFilter) && (
+            {(countryFilter || cityFilter || zoneFilter || statusFilter || riskFilter) && (
               <button
                 onClick={resetFilters}
                 className="flex items-center gap-1 text-xs font-bold text-blue-600 hover:underline dark:text-cyan-300"

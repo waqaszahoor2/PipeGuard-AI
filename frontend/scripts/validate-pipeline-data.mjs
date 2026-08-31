@@ -54,8 +54,8 @@ try {
   console.log(`Warning: ${warningCount}`);
   console.log(`Critical: ${criticalCount}`);
 
-  if (acceptedCount === 0 || receivedCount !== 50) {
-    console.error("❌ Pipeline data validation failed: Record count mismatch or zero accepted rows.");
+  if (acceptedCount === 0 || receivedCount < 110) {
+    console.error("❌ Pipeline data validation failed: Expected at least 110 multi-country synthetic records.");
     process.exit(1);
   }
 

@@ -10,7 +10,7 @@
     "pipe_age": 31,
     "material": "Ductile Iron",
     "diameter_mm": 450,
-    "length_m": 512.0,
+    "length_m": 512,
     "max_capacity_lps": 650,
     "pressure_bar": 4.8,
     "flow_rate_lps": 410.2,
@@ -19,7 +19,24 @@
     "inspection_status": "Passed",
     "risk_score": 22,
     "risk_level": "Low",
-    "last_inspection_date": "2026-03-10"
+    "last_inspection_date": "2026-03-10",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.1284,
+          51.0421
+        ],
+        [
+          -114.1244,
+          51.0441
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1004",
@@ -32,7 +49,7 @@
     "pipe_age": 22,
     "material": "PVC",
     "diameter_mm": 250,
-    "length_m": 320.0,
+    "length_m": 320,
     "max_capacity_lps": 280,
     "pressure_bar": 5.1,
     "flow_rate_lps": 195.5,
@@ -41,7 +58,24 @@
     "inspection_status": "Passed",
     "risk_score": 14,
     "risk_level": "Low",
-    "last_inspection_date": "2026-05-18"
+    "last_inspection_date": "2026-05-18",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.1752,
+          51.0378
+        ],
+        [
+          -114.1712,
+          51.0398
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1007",
@@ -54,7 +88,7 @@
     "pipe_age": 27,
     "material": "PVC",
     "diameter_mm": 200,
-    "length_m": 215.0,
+    "length_m": 215,
     "max_capacity_lps": 200,
     "pressure_bar": 4.6,
     "flow_rate_lps": 135.2,
@@ -63,7 +97,24 @@
     "inspection_status": "Passed",
     "risk_score": 18,
     "risk_level": "Low",
-    "last_inspection_date": "2026-02-14"
+    "last_inspection_date": "2026-02-14",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.1522,
+          51.0891
+        ],
+        [
+          -114.1482,
+          51.0911
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1008",
@@ -76,16 +127,33 @@
     "pipe_age": 15,
     "material": "Polyethylene",
     "diameter_mm": 150,
-    "length_m": 140.0,
+    "length_m": 140,
     "max_capacity_lps": 130,
     "pressure_bar": 5.4,
-    "flow_rate_lps": 88.0,
+    "flow_rate_lps": 88,
     "temperature_c": 10.5,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 8,
     "risk_level": "Low",
-    "last_inspection_date": "2026-04-20"
+    "last_inspection_date": "2026-04-20",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0543,
+          50.9124
+        ],
+        [
+          -114.0503,
+          50.9144
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1010",
@@ -98,7 +166,7 @@
     "pipe_age": 35,
     "material": "Concrete",
     "diameter_mm": 600,
-    "length_m": 850.0,
+    "length_m": 850,
     "max_capacity_lps": 1100,
     "pressure_bar": 4.3,
     "flow_rate_lps": 760.8,
@@ -107,7 +175,24 @@
     "inspection_status": "Passed",
     "risk_score": 25,
     "risk_level": "Low",
-    "last_inspection_date": "2026-01-30"
+    "last_inspection_date": "2026-01-30",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0931,
+          51.1402
+        ],
+        [
+          -114.0891,
+          51.1422
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1012",
@@ -120,7 +205,7 @@
     "pipe_age": 18,
     "material": "PVC",
     "diameter_mm": 200,
-    "length_m": 290.0,
+    "length_m": 290,
     "max_capacity_lps": 220,
     "pressure_bar": 5.2,
     "flow_rate_lps": 140.5,
@@ -129,7 +214,24 @@
     "inspection_status": "Passed",
     "risk_score": 11,
     "risk_level": "Low",
-    "last_inspection_date": "2026-06-12"
+    "last_inspection_date": "2026-06-12",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.1411,
+          51.0254
+        ],
+        [
+          -114.1371,
+          51.0274
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1014",
@@ -151,7 +253,24 @@
     "inspection_status": "Passed",
     "risk_score": 19,
     "risk_level": "Low",
-    "last_inspection_date": "2026-02-28"
+    "last_inspection_date": "2026-02-28",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.1189,
+          50.9632
+        ],
+        [
+          -114.1149,
+          50.9652
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1017",
@@ -164,16 +283,33 @@
     "pipe_age": 10,
     "material": "Polyethylene",
     "diameter_mm": 250,
-    "length_m": 480.0,
+    "length_m": 480,
     "max_capacity_lps": 300,
     "pressure_bar": 5.6,
-    "flow_rate_lps": 180.0,
+    "flow_rate_lps": 180,
     "temperature_c": 9.5,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 5,
     "risk_level": "Low",
-    "last_inspection_date": "2026-05-02"
+    "last_inspection_date": "2026-05-02",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -113.9521,
+          50.9498
+        ],
+        [
+          -113.9481,
+          50.9518
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1018",
@@ -186,7 +322,7 @@
     "pipe_age": 33,
     "material": "Ductile Iron",
     "diameter_mm": 350,
-    "length_m": 390.0,
+    "length_m": 390,
     "max_capacity_lps": 440,
     "pressure_bar": 4.4,
     "flow_rate_lps": 295.5,
@@ -195,7 +331,24 @@
     "inspection_status": "Passed",
     "risk_score": 21,
     "risk_level": "Low",
-    "last_inspection_date": "2026-03-31"
+    "last_inspection_date": "2026-03-31",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.1332,
+          51.0772
+        ],
+        [
+          -114.1292,
+          51.0792
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1020",
@@ -208,16 +361,33 @@
     "pipe_age": 17,
     "material": "PVC",
     "diameter_mm": 250,
-    "length_m": 340.0,
+    "length_m": 340,
     "max_capacity_lps": 290,
     "pressure_bar": 5.3,
-    "flow_rate_lps": 185.0,
+    "flow_rate_lps": 185,
     "temperature_c": 9.7,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 9,
     "risk_level": "Low",
-    "last_inspection_date": "2026-06-05"
+    "last_inspection_date": "2026-06-05",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.2189,
+          51.0211
+        ],
+        [
+          -114.2149,
+          51.0231
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1023",
@@ -230,16 +400,33 @@
     "pipe_age": 29,
     "material": "PVC",
     "diameter_mm": 200,
-    "length_m": 305.0,
+    "length_m": 305,
     "max_capacity_lps": 210,
     "pressure_bar": 4.9,
-    "flow_rate_lps": 138.0,
+    "flow_rate_lps": 138,
     "temperature_c": 10.4,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 16,
     "risk_level": "Low",
-    "last_inspection_date": "2026-04-11"
+    "last_inspection_date": "2026-04-11",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.2052,
+          51.0855
+        ],
+        [
+          -114.2012,
+          51.0875
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1026",
@@ -252,16 +439,33 @@
     "pipe_age": 20,
     "material": "PVC",
     "diameter_mm": 300,
-    "length_m": 420.0,
+    "length_m": 420,
     "max_capacity_lps": 350,
-    "pressure_bar": 5.0,
-    "flow_rate_lps": 230.0,
-    "temperature_c": 10.0,
+    "pressure_bar": 5,
+    "flow_rate_lps": 230,
+    "temperature_c": 10,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 12,
     "risk_level": "Low",
-    "last_inspection_date": "2026-05-24"
+    "last_inspection_date": "2026-05-24",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.1689,
+          51.1021
+        ],
+        [
+          -114.1649,
+          51.1041
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1028",
@@ -274,38 +478,72 @@
     "pipe_age": 36,
     "material": "Ductile Iron",
     "diameter_mm": 350,
-    "length_m": 380.0,
+    "length_m": 380,
     "max_capacity_lps": 410,
     "pressure_bar": 4.5,
-    "flow_rate_lps": 270.0,
+    "flow_rate_lps": 270,
     "temperature_c": 10.6,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 24,
     "risk_level": "Low",
-    "last_inspection_date": "2026-02-09"
+    "last_inspection_date": "2026-02-09",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.1255,
+          51.0678
+        ],
+        [
+          -114.1215,
+          51.0698
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1030",
     "pipe_id": "PIPE-CAL-1030",
     "location": "Stoney Trail & Country Hills Blvd NE",
     "zone": "NORTH HILL",
-    "latitude": 51.1550,
-    "longitude": -113.9850,
+    "latitude": 51.155,
+    "longitude": -113.985,
     "installation_year": 2018,
     "pipe_age": 8,
     "material": "Polyethylene",
     "diameter_mm": 200,
-    "length_m": 520.0,
+    "length_m": 520,
     "max_capacity_lps": 230,
     "pressure_bar": 5.7,
-    "flow_rate_lps": 145.0,
+    "flow_rate_lps": 145,
     "temperature_c": 9.3,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 4,
     "risk_level": "Low",
-    "last_inspection_date": "2026-07-10"
+    "last_inspection_date": "2026-07-10",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -113.985,
+          51.155
+        ],
+        [
+          -113.981,
+          51.157
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1033",
@@ -318,16 +556,33 @@
     "pipe_age": 23,
     "material": "PVC",
     "diameter_mm": 250,
-    "length_m": 350.0,
+    "length_m": 350,
     "max_capacity_lps": 290,
     "pressure_bar": 4.8,
-    "flow_rate_lps": 190.0,
+    "flow_rate_lps": 190,
     "temperature_c": 10.3,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 15,
     "risk_level": "Low",
-    "last_inspection_date": "2026-03-22"
+    "last_inspection_date": "2026-03-22",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0112,
+          51.0821
+        ],
+        [
+          -114.0072,
+          51.0841
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1034",
@@ -340,16 +595,33 @@
     "pipe_age": 28,
     "material": "Ductile Iron",
     "diameter_mm": 350,
-    "length_m": 410.0,
+    "length_m": 410,
     "max_capacity_lps": 430,
     "pressure_bar": 4.6,
-    "flow_rate_lps": 285.0,
+    "flow_rate_lps": 285,
     "temperature_c": 10.8,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 20,
     "risk_level": "Low",
-    "last_inspection_date": "2026-01-18"
+    "last_inspection_date": "2026-01-18",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0711,
+          50.8988
+        ],
+        [
+          -114.0671,
+          50.9008
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1036",
@@ -357,21 +629,38 @@
     "location": "64th Ave NE & Metis Trail NE, Calgary",
     "zone": "NORTH HILL",
     "latitude": 51.1102,
-    "longitude": -113.9550,
+    "longitude": -113.955,
     "installation_year": 2014,
     "pipe_age": 12,
     "material": "Polyethylene",
     "diameter_mm": 300,
-    "length_m": 460.0,
+    "length_m": 460,
     "max_capacity_lps": 360,
     "pressure_bar": 5.5,
-    "flow_rate_lps": 225.0,
+    "flow_rate_lps": 225,
     "temperature_c": 9.6,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 7,
     "risk_level": "Low",
-    "last_inspection_date": "2026-04-28"
+    "last_inspection_date": "2026-04-28",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -113.955,
+          51.1102
+        ],
+        [
+          -113.951,
+          51.1122
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1037",
@@ -384,16 +673,33 @@
     "pipe_age": 21,
     "material": "PVC",
     "diameter_mm": 250,
-    "length_m": 380.0,
+    "length_m": 380,
     "max_capacity_lps": 300,
-    "pressure_bar": 5.0,
-    "flow_rate_lps": 195.0,
+    "pressure_bar": 5,
+    "flow_rate_lps": 195,
     "temperature_c": 10.2,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 13,
     "risk_level": "Low",
-    "last_inspection_date": "2026-02-19"
+    "last_inspection_date": "2026-02-19",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.2389,
+          51.0512
+        ],
+        [
+          -114.2349,
+          51.0532
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1040",
@@ -406,16 +712,33 @@
     "pipe_age": 24,
     "material": "PVC",
     "diameter_mm": 300,
-    "length_m": 390.0,
+    "length_m": 390,
     "max_capacity_lps": 340,
     "pressure_bar": 4.8,
-    "flow_rate_lps": 220.0,
+    "flow_rate_lps": 220,
     "temperature_c": 10.5,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 17,
     "risk_level": "Low",
-    "last_inspection_date": "2026-05-15"
+    "last_inspection_date": "2026-05-15",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -113.9721,
+          50.9298
+        ],
+        [
+          -113.9681,
+          50.9318
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1043",
@@ -428,38 +751,72 @@
     "pipe_age": 32,
     "material": "Ductile Iron",
     "diameter_mm": 300,
-    "length_m": 320.0,
+    "length_m": 320,
     "max_capacity_lps": 330,
     "pressure_bar": 4.5,
-    "flow_rate_lps": 210.0,
+    "flow_rate_lps": 210,
     "temperature_c": 10.3,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 22,
     "risk_level": "Low",
-    "last_inspection_date": "2026-03-05"
+    "last_inspection_date": "2026-03-05",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0921,
+          51.1105
+        ],
+        [
+          -114.0881,
+          51.1125
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1044",
     "pipe_id": "PIPE-CAL-1044",
     "location": "Sun Valley Blvd & Chaparral Blvd SE",
     "zone": "MIDNAPORE",
-    "latitude": 50.8850,
+    "latitude": 50.885,
     "longitude": -114.0411,
     "installation_year": 2007,
     "pipe_age": 19,
     "material": "PVC",
     "diameter_mm": 250,
-    "length_m": 360.0,
+    "length_m": 360,
     "max_capacity_lps": 280,
     "pressure_bar": 5.1,
-    "flow_rate_lps": 175.0,
+    "flow_rate_lps": 175,
     "temperature_c": 9.9,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 10,
     "risk_level": "Low",
-    "last_inspection_date": "2026-06-21"
+    "last_inspection_date": "2026-06-21",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0411,
+          50.885
+        ],
+        [
+          -114.0371,
+          50.887
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1046",
@@ -472,16 +829,33 @@
     "pipe_age": 30,
     "material": "PVC",
     "diameter_mm": 300,
-    "length_m": 440.0,
+    "length_m": 440,
     "max_capacity_lps": 340,
     "pressure_bar": 4.7,
-    "flow_rate_lps": 225.0,
+    "flow_rate_lps": 225,
     "temperature_c": 10.5,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 18,
     "risk_level": "Low",
-    "last_inspection_date": "2026-02-17"
+    "last_inspection_date": "2026-02-17",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -113.9211,
+          51.0675
+        ],
+        [
+          -113.9171,
+          51.0695
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1048",
@@ -489,43 +863,77 @@
     "location": "Valley Ridge Blvd & Trans-Canada Hwy NW",
     "zone": "BROADCAST HILL",
     "latitude": 51.0895,
-    "longitude": -114.2750,
+    "longitude": -114.275,
     "installation_year": 2000,
     "pipe_age": 26,
     "material": "PVC",
     "diameter_mm": 300,
-    "length_m": 480.0,
+    "length_m": 480,
     "max_capacity_lps": 370,
     "pressure_bar": 4.9,
-    "flow_rate_lps": 240.0,
+    "flow_rate_lps": 240,
     "temperature_c": 10.1,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 15,
     "risk_level": "Low",
-    "last_inspection_date": "2026-04-05"
+    "last_inspection_date": "2026-04-05",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.275,
+          51.0895
+        ],
+        [
+          -114.271,
+          51.0915
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1050",
     "pipe_id": "PIPE-CAL-1050",
     "location": "Copperfield Blvd & 130th Ave SE",
     "zone": "MIDNAPORE",
-    "latitude": 50.9250,
-    "longitude": -113.9380,
+    "latitude": 50.925,
+    "longitude": -113.938,
     "installation_year": 2012,
     "pipe_age": 14,
     "material": "Polyethylene",
     "diameter_mm": 200,
-    "length_m": 310.0,
+    "length_m": 310,
     "max_capacity_lps": 210,
     "pressure_bar": 5.4,
-    "flow_rate_lps": 130.0,
+    "flow_rate_lps": 130,
     "temperature_c": 9.7,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 6,
     "risk_level": "Low",
-    "last_inspection_date": "2026-06-18"
+    "last_inspection_date": "2026-06-18",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -113.938,
+          50.925
+        ],
+        [
+          -113.934,
+          50.927
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1003",
@@ -541,13 +949,30 @@
     "length_m": 180.2,
     "max_capacity_lps": 210,
     "pressure_bar": 2.7,
-    "flow_rate_lps": 142.0,
+    "flow_rate_lps": 142,
     "temperature_c": 12.1,
     "operational_status": "Maintenance Required",
     "inspection_status": "Pending Review",
     "risk_score": 76,
     "risk_level": "High",
-    "last_inspection_date": "2025-09-22"
+    "last_inspection_date": "2025-09-22",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0725,
+          51.0006
+        ],
+        [
+          -114.0685,
+          51.0026
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1005",
@@ -563,13 +988,30 @@
     "length_m": 410.8,
     "max_capacity_lps": 420,
     "pressure_bar": 4.1,
-    "flow_rate_lps": 290.0,
+    "flow_rate_lps": 290,
     "temperature_c": 11.5,
     "operational_status": "Active",
     "inspection_status": "Scheduled",
     "risk_score": 42,
     "risk_level": "Medium",
-    "last_inspection_date": "2025-06-04"
+    "last_inspection_date": "2025-06-04",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0631,
+          51.0672
+        ],
+        [
+          -114.0591,
+          51.0692
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1009",
@@ -591,7 +1033,24 @@
     "inspection_status": "Scheduled",
     "risk_score": 35,
     "risk_level": "Medium",
-    "last_inspection_date": "2025-10-11"
+    "last_inspection_date": "2025-10-11",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0412,
+          50.9855
+        ],
+        [
+          -114.0372,
+          50.9875
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1011",
@@ -607,13 +1066,30 @@
     "length_m": 195.4,
     "max_capacity_lps": 260,
     "pressure_bar": 2.9,
-    "flow_rate_lps": 175.0,
+    "flow_rate_lps": 175,
     "temperature_c": 12.5,
     "operational_status": "Maintenance Required",
     "inspection_status": "Failed - Action Required",
     "risk_score": 82,
     "risk_level": "High",
-    "last_inspection_date": "2025-12-01"
+    "last_inspection_date": "2025-12-01",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0556,
+          51.0441
+        ],
+        [
+          -114.0516,
+          51.0461
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1013",
@@ -626,16 +1102,33 @@
     "pipe_age": 51,
     "material": "Cast Iron",
     "diameter_mm": 400,
-    "length_m": 540.0,
+    "length_m": 540,
     "max_capacity_lps": 520,
     "pressure_bar": 3.1,
-    "flow_rate_lps": 385.0,
-    "temperature_c": 12.0,
+    "flow_rate_lps": 385,
+    "temperature_c": 12,
     "operational_status": "Maintenance Required",
     "inspection_status": "Pending Review",
     "risk_score": 79,
     "risk_level": "High",
-    "last_inspection_date": "2025-08-19"
+    "last_inspection_date": "2025-08-19",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -113.9921,
+          51.0668
+        ],
+        [
+          -113.9881,
+          51.0688
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1015",
@@ -648,16 +1141,33 @@
     "pipe_age": 41,
     "material": "Steel",
     "diameter_mm": 500,
-    "length_m": 720.0,
+    "length_m": 720,
     "max_capacity_lps": 800,
     "pressure_bar": 3.6,
-    "flow_rate_lps": 580.0,
+    "flow_rate_lps": 580,
     "temperature_c": 11.3,
     "operational_status": "Active",
     "inspection_status": "Scheduled",
     "risk_score": 48,
     "risk_level": "Medium",
-    "last_inspection_date": "2025-11-05"
+    "last_inspection_date": "2025-11-05",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0322,
+          50.9021
+        ],
+        [
+          -114.0282,
+          50.9041
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1021",
@@ -670,16 +1180,33 @@
     "pipe_age": 46,
     "material": "Ductile Iron",
     "diameter_mm": 300,
-    "length_m": 280.0,
+    "length_m": 280,
     "max_capacity_lps": 310,
-    "pressure_bar": 4.0,
-    "flow_rate_lps": 205.0,
+    "pressure_bar": 4,
+    "flow_rate_lps": 205,
     "temperature_c": 11.4,
     "operational_status": "Active",
     "inspection_status": "Scheduled",
     "risk_score": 38,
     "risk_level": "Medium",
-    "last_inspection_date": "2025-07-14"
+    "last_inspection_date": "2025-07-14",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0531,
+          51.0505
+        ],
+        [
+          -114.0491,
+          51.0525
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1022",
@@ -692,16 +1219,33 @@
     "pipe_age": 52,
     "material": "Cast Iron",
     "diameter_mm": 250,
-    "length_m": 210.0,
+    "length_m": 210,
     "max_capacity_lps": 250,
     "pressure_bar": 3.3,
-    "flow_rate_lps": 168.0,
+    "flow_rate_lps": 168,
     "temperature_c": 12.2,
     "operational_status": "Active",
     "inspection_status": "Pending Review",
     "risk_score": 64,
     "risk_level": "High",
-    "last_inspection_date": "2025-10-29"
+    "last_inspection_date": "2025-10-29",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0712,
+          51.0418
+        ],
+        [
+          -114.0672,
+          51.0438
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1024",
@@ -714,16 +1258,33 @@
     "pipe_age": 40,
     "material": "Ductile Iron",
     "diameter_mm": 400,
-    "length_m": 490.0,
+    "length_m": 490,
     "max_capacity_lps": 510,
     "pressure_bar": 4.2,
-    "flow_rate_lps": 360.0,
+    "flow_rate_lps": 360,
     "temperature_c": 11.1,
     "operational_status": "Active",
     "inspection_status": "Passed",
     "risk_score": 30,
     "risk_level": "Medium",
-    "last_inspection_date": "2025-11-28"
+    "last_inspection_date": "2025-11-28",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0255,
+          50.9321
+        ],
+        [
+          -114.0215,
+          50.9341
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1025",
@@ -736,16 +1297,33 @@
     "pipe_age": 47,
     "material": "Steel",
     "diameter_mm": 450,
-    "length_m": 610.0,
+    "length_m": 610,
     "max_capacity_lps": 680,
     "pressure_bar": 3.4,
-    "flow_rate_lps": 490.0,
+    "flow_rate_lps": 490,
     "temperature_c": 12.6,
     "operational_status": "Maintenance Required",
     "inspection_status": "Failed - Action Required",
     "risk_score": 85,
     "risk_level": "High",
-    "last_inspection_date": "2026-01-15"
+    "last_inspection_date": "2026-01-15",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -113.9589,
+          50.9881
+        ],
+        [
+          -113.9549,
+          50.9901
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1027",
@@ -758,16 +1336,33 @@
     "pipe_age": 57,
     "material": "Cast Iron",
     "diameter_mm": 200,
-    "length_m": 175.0,
+    "length_m": 175,
     "max_capacity_lps": 200,
     "pressure_bar": 2.8,
-    "flow_rate_lps": 135.0,
+    "flow_rate_lps": 135,
     "temperature_c": 12.4,
     "operational_status": "Maintenance Required",
     "inspection_status": "Pending Review",
     "risk_score": 77,
     "risk_level": "High",
-    "last_inspection_date": "2025-09-08"
+    "last_inspection_date": "2025-09-08",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0841,
+          50.9862
+        ],
+        [
+          -114.0801,
+          50.9882
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1031",
@@ -780,16 +1375,33 @@
     "pipe_age": 42,
     "material": "Ductile Iron",
     "diameter_mm": 250,
-    "length_m": 190.0,
+    "length_m": 190,
     "max_capacity_lps": 270,
     "pressure_bar": 3.8,
-    "flow_rate_lps": 180.0,
+    "flow_rate_lps": 180,
     "temperature_c": 11.6,
     "operational_status": "Active",
     "inspection_status": "Scheduled",
     "risk_score": 45,
     "risk_level": "Medium",
-    "last_inspection_date": "2025-08-01"
+    "last_inspection_date": "2025-08-01",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0815,
+          51.0435
+        ],
+        [
+          -114.0775,
+          51.0455
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1032",
@@ -802,16 +1414,33 @@
     "pipe_age": 50,
     "material": "Steel",
     "diameter_mm": 600,
-    "length_m": 910.0,
+    "length_m": 910,
     "max_capacity_lps": 1200,
     "pressure_bar": 3.7,
-    "flow_rate_lps": 890.0,
-    "temperature_c": 12.0,
+    "flow_rate_lps": 890,
+    "temperature_c": 12,
     "operational_status": "Active",
     "inspection_status": "Pending Review",
     "risk_score": 58,
     "risk_level": "Medium",
-    "last_inspection_date": "2025-11-19"
+    "last_inspection_date": "2025-11-19",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0955,
+          50.9945
+        ],
+        [
+          -114.0915,
+          50.9965
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1035",
@@ -824,16 +1453,33 @@
     "pipe_age": 55,
     "material": "Cast Iron",
     "diameter_mm": 200,
-    "length_m": 160.0,
+    "length_m": 160,
     "max_capacity_lps": 195,
     "pressure_bar": 2.9,
-    "flow_rate_lps": 130.0,
+    "flow_rate_lps": 130,
     "temperature_c": 12.7,
     "operational_status": "Maintenance Required",
     "inspection_status": "Failed - Action Required",
     "risk_score": 81,
     "risk_level": "High",
-    "last_inspection_date": "2025-10-04"
+    "last_inspection_date": "2025-10-04",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.1011,
+          50.9812
+        ],
+        [
+          -114.0971,
+          50.9832
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1038",
@@ -846,16 +1492,33 @@
     "pipe_age": 43,
     "material": "Ductile Iron",
     "diameter_mm": 400,
-    "length_m": 520.0,
+    "length_m": 520,
     "max_capacity_lps": 550,
     "pressure_bar": 3.9,
-    "flow_rate_lps": 390.0,
+    "flow_rate_lps": 390,
     "temperature_c": 11.7,
     "operational_status": "Active",
     "inspection_status": "Scheduled",
     "risk_score": 41,
     "risk_level": "Medium",
-    "last_inspection_date": "2025-07-22"
+    "last_inspection_date": "2025-07-22",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -113.9989,
+          51.0188
+        ],
+        [
+          -113.9949,
+          51.0208
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1039",
@@ -868,16 +1531,33 @@
     "pipe_age": 49,
     "material": "Cast Iron",
     "diameter_mm": 200,
-    "length_m": 185.0,
+    "length_m": 185,
     "max_capacity_lps": 205,
-    "pressure_bar": 3.0,
-    "flow_rate_lps": 140.0,
+    "pressure_bar": 3,
+    "flow_rate_lps": 140,
     "temperature_c": 12.3,
     "operational_status": "Maintenance Required",
     "inspection_status": "Pending Review",
     "risk_score": 73,
     "risk_level": "High",
-    "last_inspection_date": "2025-12-14"
+    "last_inspection_date": "2025-12-14",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0711,
+          51.0885
+        ],
+        [
+          -114.0671,
+          51.0905
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1041",
@@ -885,21 +1565,38 @@
     "location": "Edworthy Park Crossing, Bow River West",
     "zone": "BROADCAST HILL",
     "latitude": 51.0611,
-    "longitude": -114.1560,
+    "longitude": -114.156,
     "installation_year": 1987,
     "pipe_age": 39,
     "material": "Steel",
     "diameter_mm": 450,
-    "length_m": 580.0,
+    "length_m": 580,
     "max_capacity_lps": 620,
     "pressure_bar": 3.7,
-    "flow_rate_lps": 450.0,
-    "temperature_c": 11.0,
+    "flow_rate_lps": 450,
+    "temperature_c": 11,
     "operational_status": "Active",
     "inspection_status": "Scheduled",
     "risk_score": 39,
     "risk_level": "Medium",
-    "last_inspection_date": "2025-09-30"
+    "last_inspection_date": "2025-09-30",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.156,
+          51.0611
+        ],
+        [
+          -114.152,
+          51.0631
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1045",
@@ -912,16 +1609,33 @@
     "pipe_age": 47,
     "material": "Ductile Iron",
     "diameter_mm": 200,
-    "length_m": 210.0,
+    "length_m": 210,
     "max_capacity_lps": 210,
     "pressure_bar": 3.6,
-    "flow_rate_lps": 145.0,
+    "flow_rate_lps": 145,
     "temperature_c": 11.9,
     "operational_status": "Active",
     "inspection_status": "Pending Review",
     "risk_score": 52,
     "risk_level": "Medium",
-    "last_inspection_date": "2025-11-11"
+    "last_inspection_date": "2025-11-11",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.1089,
+          51.0232
+        ],
+        [
+          -114.1049,
+          51.0252
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1047",
@@ -934,38 +1648,72 @@
     "pipe_age": 53,
     "material": "Cast Iron",
     "diameter_mm": 250,
-    "length_m": 240.0,
+    "length_m": 240,
     "max_capacity_lps": 260,
     "pressure_bar": 3.1,
-    "flow_rate_lps": 175.0,
+    "flow_rate_lps": 175,
     "temperature_c": 12.1,
     "operational_status": "Maintenance Required",
     "inspection_status": "Failed - Action Required",
     "risk_score": 84,
     "risk_level": "High",
-    "last_inspection_date": "2025-10-18"
+    "last_inspection_date": "2025-10-18",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0589,
+          50.9798
+        ],
+        [
+          -114.0549,
+          50.9818
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1049",
     "pipe_id": "PIPE-CAL-1049",
     "location": "Heritage Meadows Rd & SE Main Feeder",
     "zone": "GLENMORE",
-    "latitude": 50.9850,
-    "longitude": -114.0310,
+    "latitude": 50.985,
+    "longitude": -114.031,
     "installation_year": 1989,
     "pipe_age": 37,
     "material": "Steel",
     "diameter_mm": 500,
-    "length_m": 670.0,
+    "length_m": 670,
     "max_capacity_lps": 720,
     "pressure_bar": 4.1,
-    "flow_rate_lps": 510.0,
+    "flow_rate_lps": 510,
     "temperature_c": 11.2,
     "operational_status": "Active",
     "inspection_status": "Scheduled",
     "risk_score": 33,
     "risk_level": "Medium",
-    "last_inspection_date": "2025-08-25"
+    "last_inspection_date": "2025-08-25",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.031,
+          50.985
+        ],
+        [
+          -114.027,
+          50.987
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1001",
@@ -987,7 +1735,24 @@
     "inspection_status": "Failed - Action Required",
     "risk_score": 88,
     "risk_level": "Critical",
-    "last_inspection_date": "2025-11-14"
+    "last_inspection_date": "2025-11-14",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0892,
+          51.0458
+        ],
+        [
+          -114.0852,
+          51.0478
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1006",
@@ -1000,16 +1765,33 @@
     "pipe_age": 54,
     "material": "Steel",
     "diameter_mm": 500,
-    "length_m": 630.0,
+    "length_m": 630,
     "max_capacity_lps": 780,
     "pressure_bar": 3.5,
     "flow_rate_lps": 520.4,
-    "temperature_c": 13.0,
+    "temperature_c": 13,
     "operational_status": "Under Repair",
     "inspection_status": "Failed - Action Required",
     "risk_score": 92,
     "risk_level": "Critical",
-    "last_inspection_date": "2026-07-02"
+    "last_inspection_date": "2026-07-02",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0156,
+          50.9982
+        ],
+        [
+          -114.0116,
+          51.0002
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1016",
@@ -1022,16 +1804,33 @@
     "pipe_age": 56,
     "material": "Cast Iron",
     "diameter_mm": 300,
-    "length_m": 260.0,
+    "length_m": 260,
     "max_capacity_lps": 310,
     "pressure_bar": 2.8,
-    "flow_rate_lps": 210.0,
+    "flow_rate_lps": 210,
     "temperature_c": 13.2,
     "operational_status": "Under Repair",
     "inspection_status": "Failed - Action Required",
     "risk_score": 95,
     "risk_level": "Critical",
-    "last_inspection_date": "2026-07-25"
+    "last_inspection_date": "2026-07-25",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -113.9812,
+          51.0379
+        ],
+        [
+          -113.9772,
+          51.0399
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1019",
@@ -1044,16 +1843,33 @@
     "pipe_age": 63,
     "material": "Cast Iron",
     "diameter_mm": 200,
-    "length_m": 165.0,
+    "length_m": 165,
     "max_capacity_lps": 190,
     "pressure_bar": 2.6,
-    "flow_rate_lps": 130.0,
+    "flow_rate_lps": 130,
     "temperature_c": 12.8,
     "operational_status": "Maintenance Required",
     "inspection_status": "Failed - Action Required",
     "risk_score": 89,
     "risk_level": "Critical",
-    "last_inspection_date": "2025-12-20"
+    "last_inspection_date": "2025-12-20",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0498,
+          51.0301
+        ],
+        [
+          -114.0458,
+          51.0321
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1029",
@@ -1066,16 +1882,33 @@
     "pipe_age": 66,
     "material": "Cast Iron",
     "diameter_mm": 300,
-    "length_m": 230.0,
+    "length_m": 230,
     "max_capacity_lps": 300,
     "pressure_bar": 2.5,
-    "flow_rate_lps": 195.0,
+    "flow_rate_lps": 195,
     "temperature_c": 13.5,
     "operational_status": "Inactive",
     "inspection_status": "Failed - Action Required",
     "risk_score": 97,
     "risk_level": "Critical",
-    "last_inspection_date": "2026-06-30"
+    "last_inspection_date": "2026-06-30",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0611,
+          51.0475
+        ],
+        [
+          -114.0571,
+          51.0495
+        ]
+      ]
+    }
   },
   {
     "id": "PIPE-CAL-1042",
@@ -1088,15 +1921,2372 @@
     "pipe_age": 59,
     "material": "Cast Iron",
     "diameter_mm": 250,
-    "length_m": 170.0,
+    "length_m": 170,
     "max_capacity_lps": 240,
     "pressure_bar": 2.7,
-    "flow_rate_lps": 160.0,
+    "flow_rate_lps": 160,
     "temperature_c": 12.9,
     "operational_status": "Under Repair",
     "inspection_status": "Failed - Action Required",
     "risk_score": 91,
     "risk_level": "Critical",
-    "last_inspection_date": "2026-07-18"
+    "last_inspection_date": "2026-07-18",
+    "countryCode": "CAN",
+    "country": "Canada",
+    "city": "Calgary",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -114.0858,
+          51.0528
+        ],
+        [
+          -114.0818,
+          51.0548
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-001",
+    "pipe_id": "USA-HOU-001",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "Texas Ave & Main St, Houston",
+    "zone": "DOWNTOWN HOUSTON",
+    "latitude": 29.7454,
+    "longitude": -95.3898,
+    "installation_year": 1974,
+    "pipe_age": 52,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3898,
+          29.7454
+        ],
+        [
+          -95.3848,
+          29.7484
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-002",
+    "pipe_id": "USA-HOU-002",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "Eldridge Pkwy & Enclave Pkwy",
+    "zone": "ENERGY CORRIDOR",
+    "latitude": 29.7604,
+    "longitude": -95.3898,
+    "installation_year": 1978,
+    "pipe_age": 48,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3898,
+          29.7604
+        ],
+        [
+          -95.3848,
+          29.7634
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-003",
+    "pipe_id": "USA-HOU-003",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "Naval Base & Turning Basin",
+    "zone": "PORT OF HOUSTON",
+    "latitude": 29.7754,
+    "longitude": -95.3898,
+    "installation_year": 1982,
+    "pipe_age": 44,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3898,
+          29.7754
+        ],
+        [
+          -95.3848,
+          29.7784
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-004",
+    "pipe_id": "USA-HOU-004",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "Fannin St & Holcombe Blvd",
+    "zone": "MEDICAL CENTER",
+    "latitude": 29.7904,
+    "longitude": -95.3898,
+    "installation_year": 1986,
+    "pipe_age": 40,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3898,
+          29.7904
+        ],
+        [
+          -95.3848,
+          29.7934
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-005",
+    "pipe_id": "USA-HOU-005",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "Memorial Dr & Dairy Ashford",
+    "zone": "DOWNTOWN HOUSTON",
+    "latitude": 29.7304,
+    "longitude": -95.3698,
+    "installation_year": 1990,
+    "pipe_age": 36,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3698,
+          29.7304
+        ],
+        [
+          -95.3648,
+          29.7334
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-006",
+    "pipe_id": "USA-HOU-006",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "Westheimer Rd & Post Oak",
+    "zone": "ENERGY CORRIDOR",
+    "latitude": 29.7454,
+    "longitude": -95.3698,
+    "installation_year": 1994,
+    "pipe_age": 32,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3698,
+          29.7454
+        ],
+        [
+          -95.3648,
+          29.7484
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-007",
+    "pipe_id": "USA-HOU-007",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "I-10 West & Sam Houston Pkwy",
+    "zone": "PORT OF HOUSTON",
+    "latitude": 29.7604,
+    "longitude": -95.3698,
+    "installation_year": 1998,
+    "pipe_age": 28,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3698,
+          29.7604
+        ],
+        [
+          -95.3648,
+          29.7634
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-008",
+    "pipe_id": "USA-HOU-008",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "Buffalo Bayou Crossing",
+    "zone": "MEDICAL CENTER",
+    "latitude": 29.7754,
+    "longitude": -95.3698,
+    "installation_year": 2002,
+    "pipe_age": 24,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3698,
+          29.7754
+        ],
+        [
+          -95.3648,
+          29.7784
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-009",
+    "pipe_id": "USA-HOU-009",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "Washington Ave & Heights Blvd",
+    "zone": "DOWNTOWN HOUSTON",
+    "latitude": 29.7904,
+    "longitude": -95.3698,
+    "installation_year": 2006,
+    "pipe_age": 20,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3698,
+          29.7904
+        ],
+        [
+          -95.3648,
+          29.7934
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-010",
+    "pipe_id": "USA-HOU-010",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "Galleria Main Feeder",
+    "zone": "ENERGY CORRIDOR",
+    "latitude": 29.7304,
+    "longitude": -95.3498,
+    "installation_year": 2010,
+    "pipe_age": 16,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3498,
+          29.7304
+        ],
+        [
+          -95.3448,
+          29.7334
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-011",
+    "pipe_id": "USA-HOU-011",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "Hermann Park Supply Line",
+    "zone": "PORT OF HOUSTON",
+    "latitude": 29.7454,
+    "longitude": -95.3498,
+    "installation_year": 2014,
+    "pipe_age": 12,
+    "material": "Polyethylene",
+    "diameter_mm": 350,
+    "length_m": 617.5,
+    "max_capacity_lps": 750,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 395,
+    "temperature_c": 24,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 21,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3498,
+          29.7454
+        ],
+        [
+          -95.3448,
+          29.7484
+        ]
+      ]
+    }
+  },
+  {
+    "id": "USA-HOU-012",
+    "pipe_id": "USA-HOU-012",
+    "countryCode": "USA",
+    "country": "USA",
+    "city": "Houston",
+    "location": "Ship Channel Utility Loop",
+    "zone": "MEDICAL CENTER",
+    "latitude": 29.7604,
+    "longitude": -95.3498,
+    "installation_year": 2018,
+    "pipe_age": 8,
+    "material": "Concrete",
+    "diameter_mm": 400,
+    "length_m": 660,
+    "max_capacity_lps": 800,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 420,
+    "temperature_c": 25.5,
+    "operational_status": "Active",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 22,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -95.3498,
+          29.7604
+        ],
+        [
+          -95.3448,
+          29.7634
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-001",
+    "pipe_id": "GBR-BHM-001",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "New St & Corporation St, Birmingham",
+    "zone": "CITY CENTRE",
+    "latitude": 52.4712,
+    "longitude": -1.9104,
+    "installation_year": 1974,
+    "pipe_age": 52,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.9104,
+          52.4712
+        ],
+        [
+          -1.9054,
+          52.4742
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-002",
+    "pipe_id": "GBR-BHM-002",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "Vyse St & Frederick St",
+    "zone": "JEWELLERY QUARTER",
+    "latitude": 52.4862,
+    "longitude": -1.9104,
+    "installation_year": 1978,
+    "pipe_age": 48,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.9104,
+          52.4862
+        ],
+        [
+          -1.9054,
+          52.4892
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-003",
+    "pipe_id": "GBR-BHM-003",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "Bristol Rd & Priory Rd",
+    "zone": "EDGBASTON",
+    "latitude": 52.5012,
+    "longitude": -1.9104,
+    "installation_year": 1982,
+    "pipe_age": 44,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.9104,
+          52.5012
+        ],
+        [
+          -1.9054,
+          52.5042
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-004",
+    "pipe_id": "GBR-BHM-004",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "Aston Expressway Feeder",
+    "zone": "ASTON",
+    "latitude": 52.5162,
+    "longitude": -1.9104,
+    "installation_year": 1986,
+    "pipe_age": 40,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.9104,
+          52.5162
+        ],
+        [
+          -1.9054,
+          52.5192
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-005",
+    "pipe_id": "GBR-BHM-005",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "Broad St & Canal Basin",
+    "zone": "CITY CENTRE",
+    "latitude": 52.4562,
+    "longitude": -1.8904,
+    "installation_year": 1990,
+    "pipe_age": 36,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.8904,
+          52.4562
+        ],
+        [
+          -1.8854,
+          52.4592
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-006",
+    "pipe_id": "GBR-BHM-006",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "Hagley Rd & Five Ways",
+    "zone": "JEWELLERY QUARTER",
+    "latitude": 52.4712,
+    "longitude": -1.8904,
+    "installation_year": 1994,
+    "pipe_age": 32,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.8904,
+          52.4712
+        ],
+        [
+          -1.8854,
+          52.4742
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-007",
+    "pipe_id": "GBR-BHM-007",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "Digbeth High St Crossing",
+    "zone": "EDGBASTON",
+    "latitude": 52.4862,
+    "longitude": -1.8904,
+    "installation_year": 1998,
+    "pipe_age": 28,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.8904,
+          52.4862
+        ],
+        [
+          -1.8854,
+          52.4892
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-008",
+    "pipe_id": "GBR-BHM-008",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "Selly Oak Main Supply",
+    "zone": "ASTON",
+    "latitude": 52.5012,
+    "longitude": -1.8904,
+    "installation_year": 2002,
+    "pipe_age": 24,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.8904,
+          52.5012
+        ],
+        [
+          -1.8854,
+          52.5042
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-009",
+    "pipe_id": "GBR-BHM-009",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "Moseley Rd & Alcester Rd",
+    "zone": "CITY CENTRE",
+    "latitude": 52.5162,
+    "longitude": -1.8904,
+    "installation_year": 2006,
+    "pipe_age": 20,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.8904,
+          52.5162
+        ],
+        [
+          -1.8854,
+          52.5192
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-010",
+    "pipe_id": "GBR-BHM-010",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "Erdington Industrial Main",
+    "zone": "JEWELLERY QUARTER",
+    "latitude": 52.4562,
+    "longitude": -1.8704,
+    "installation_year": 2010,
+    "pipe_age": 16,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.8704,
+          52.4562
+        ],
+        [
+          -1.8654,
+          52.4592
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-011",
+    "pipe_id": "GBR-BHM-011",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "Harborne High St Line",
+    "zone": "EDGBASTON",
+    "latitude": 52.4712,
+    "longitude": -1.8704,
+    "installation_year": 2014,
+    "pipe_age": 12,
+    "material": "Polyethylene",
+    "diameter_mm": 350,
+    "length_m": 617.5,
+    "max_capacity_lps": 750,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 395,
+    "temperature_c": 24,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 21,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.8704,
+          52.4712
+        ],
+        [
+          -1.8654,
+          52.4742
+        ]
+      ]
+    }
+  },
+  {
+    "id": "GBR-BHM-012",
+    "pipe_id": "GBR-BHM-012",
+    "countryCode": "GBR",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "location": "Sutton Coldfield Reservoir Trunk",
+    "zone": "ASTON",
+    "latitude": 52.4862,
+    "longitude": -1.8704,
+    "installation_year": 2018,
+    "pipe_age": 8,
+    "material": "Concrete",
+    "diameter_mm": 400,
+    "length_m": 660,
+    "max_capacity_lps": 800,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 420,
+    "temperature_c": 25.5,
+    "operational_status": "Active",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 22,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.8704,
+          52.4862
+        ],
+        [
+          -1.8654,
+          52.4892
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-001",
+    "pipe_id": "SAU-RUH-001",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "King Fahd Rd & Tahlia St, Riyadh",
+    "zone": "AL OLAYA",
+    "latitude": 24.6986,
+    "longitude": 46.6553,
+    "installation_year": 1974,
+    "pipe_age": 52,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6553,
+          24.6986
+        ],
+        [
+          46.6603,
+          24.7016
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-002",
+    "pipe_id": "SAU-RUH-002",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "University Blvd & Al Ahsa St",
+    "zone": "AL MALAZ",
+    "latitude": 24.7136,
+    "longitude": 46.6553,
+    "installation_year": 1978,
+    "pipe_age": 48,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6553,
+          24.7136
+        ],
+        [
+          46.6603,
+          24.7166
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-003",
+    "pipe_id": "SAU-RUH-003",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "Embassy Ave & Roundabout 3",
+    "zone": "DIPLOMATIC QUARTER",
+    "latitude": 24.7286,
+    "longitude": 46.6553,
+    "installation_year": 1982,
+    "pipe_age": 44,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6553,
+          24.7286
+        ],
+        [
+          46.6603,
+          24.7316
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-004",
+    "pipe_id": "SAU-RUH-004",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "Northern Ring Rd Loop",
+    "zone": "AL NAKHEEL",
+    "latitude": 24.7436,
+    "longitude": 46.6553,
+    "installation_year": 1986,
+    "pipe_age": 40,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6553,
+          24.7436
+        ],
+        [
+          46.6603,
+          24.7466
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-005",
+    "pipe_id": "SAU-RUH-005",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "King Abdullah Financial District Main",
+    "zone": "AL OLAYA",
+    "latitude": 24.6836,
+    "longitude": 46.6753,
+    "installation_year": 1990,
+    "pipe_age": 36,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6753,
+          24.6836
+        ],
+        [
+          46.6803,
+          24.6866
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-006",
+    "pipe_id": "SAU-RUH-006",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "Makkah Al Mukarramah Rd Trunk",
+    "zone": "AL MALAZ",
+    "latitude": 24.6986,
+    "longitude": 46.6753,
+    "installation_year": 1994,
+    "pipe_age": 32,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6753,
+          24.6986
+        ],
+        [
+          46.6803,
+          24.7016
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-007",
+    "pipe_id": "SAU-RUH-007",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "Al Madinah Al Munawwarah Branch",
+    "zone": "DIPLOMATIC QUARTER",
+    "latitude": 24.7136,
+    "longitude": 46.6753,
+    "installation_year": 1998,
+    "pipe_age": 28,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6753,
+          24.7136
+        ],
+        [
+          46.6803,
+          24.7166
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-008",
+    "pipe_id": "SAU-RUH-008",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "Al Imam Saud Ibn Abdul Aziz Line",
+    "zone": "AL NAKHEEL",
+    "latitude": 24.7286,
+    "longitude": 46.6753,
+    "installation_year": 2002,
+    "pipe_age": 24,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6753,
+          24.7286
+        ],
+        [
+          46.6803,
+          24.7316
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-009",
+    "pipe_id": "SAU-RUH-009",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "Wadi Hanifa Sub-surface Supply",
+    "zone": "AL OLAYA",
+    "latitude": 24.7436,
+    "longitude": 46.6753,
+    "installation_year": 2006,
+    "pipe_age": 20,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6753,
+          24.7436
+        ],
+        [
+          46.6803,
+          24.7466
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-010",
+    "pipe_id": "SAU-RUH-010",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "Prince Turki Ibn Abdulaziz Line",
+    "zone": "AL MALAZ",
+    "latitude": 24.6836,
+    "longitude": 46.6953,
+    "installation_year": 2010,
+    "pipe_age": 16,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6953,
+          24.6836
+        ],
+        [
+          46.7003,
+          24.6866
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-011",
+    "pipe_id": "SAU-RUH-011",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "KAFD North Utility Grid",
+    "zone": "DIPLOMATIC QUARTER",
+    "latitude": 24.6986,
+    "longitude": 46.6953,
+    "installation_year": 2014,
+    "pipe_age": 12,
+    "material": "Polyethylene",
+    "diameter_mm": 350,
+    "length_m": 617.5,
+    "max_capacity_lps": 750,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 395,
+    "temperature_c": 24,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 21,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6953,
+          24.6986
+        ],
+        [
+          46.7003,
+          24.7016
+        ]
+      ]
+    }
+  },
+  {
+    "id": "SAU-RUH-012",
+    "pipe_id": "SAU-RUH-012",
+    "countryCode": "SAU",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "location": "Al Diriyah Heritage Water Line",
+    "zone": "AL NAKHEEL",
+    "latitude": 24.7136,
+    "longitude": 46.6953,
+    "installation_year": 2018,
+    "pipe_age": 8,
+    "material": "Concrete",
+    "diameter_mm": 400,
+    "length_m": 660,
+    "max_capacity_lps": 800,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 420,
+    "temperature_c": 25.5,
+    "operational_status": "Active",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 22,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.6953,
+          24.7136
+        ],
+        [
+          46.7003,
+          24.7166
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-001",
+    "pipe_id": "UAE-DXB-001",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Sheikh Zayed Rd & Financial Center",
+    "zone": "DOWNTOWN DUBAI",
+    "latitude": 25.1898,
+    "longitude": 55.2508,
+    "installation_year": 1974,
+    "pipe_age": 52,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2508,
+          25.1898
+        ],
+        [
+          55.2558,
+          25.1928
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-002",
+    "pipe_id": "UAE-DXB-002",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Marina Promenade Trunk Line",
+    "zone": "DUBAI MARINA",
+    "latitude": 25.2048,
+    "longitude": 55.2508,
+    "installation_year": 1978,
+    "pipe_age": 48,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2508,
+          25.2048
+        ],
+        [
+          55.2558,
+          25.2078
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-003",
+    "pipe_id": "UAE-DXB-003",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Al Maktoum Rd & Deira Clocktower",
+    "zone": "DEIRA",
+    "latitude": 25.2198,
+    "longitude": 55.2508,
+    "installation_year": 1982,
+    "pipe_age": 44,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2508,
+          25.2198
+        ],
+        [
+          55.2558,
+          25.2228
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-004",
+    "pipe_id": "UAE-DXB-004",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Marasi Drive & Canal Crossing",
+    "zone": "BUSINESS BAY",
+    "latitude": 25.2348,
+    "longitude": 55.2508,
+    "installation_year": 1986,
+    "pipe_age": 40,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2508,
+          25.2348
+        ],
+        [
+          55.2558,
+          25.2378
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-005",
+    "pipe_id": "UAE-DXB-005",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Jumeirah Beach Rd Main",
+    "zone": "DOWNTOWN DUBAI",
+    "latitude": 25.1748,
+    "longitude": 55.2708,
+    "installation_year": 1990,
+    "pipe_age": 36,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2708,
+          25.1748
+        ],
+        [
+          55.2758,
+          25.1778
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-006",
+    "pipe_id": "UAE-DXB-006",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Al Khail Rd Distribution Line",
+    "zone": "DUBAI MARINA",
+    "latitude": 25.1898,
+    "longitude": 55.2708,
+    "installation_year": 1994,
+    "pipe_age": 32,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2708,
+          25.1898
+        ],
+        [
+          55.2758,
+          25.1928
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-007",
+    "pipe_id": "UAE-DXB-007",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Dubai Creek Sub-aquatic Pipe",
+    "zone": "DEIRA",
+    "latitude": 25.2048,
+    "longitude": 55.2708,
+    "installation_year": 1998,
+    "pipe_age": 28,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2708,
+          25.2048
+        ],
+        [
+          55.2758,
+          25.2078
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-008",
+    "pipe_id": "UAE-DXB-008",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Palm Jumeirah Spine Pipeline",
+    "zone": "BUSINESS BAY",
+    "latitude": 25.2198,
+    "longitude": 55.2708,
+    "installation_year": 2002,
+    "pipe_age": 24,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2708,
+          25.2198
+        ],
+        [
+          55.2758,
+          25.2228
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-009",
+    "pipe_id": "UAE-DXB-009",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Al Quoz Industrial Mains",
+    "zone": "DOWNTOWN DUBAI",
+    "latitude": 25.2348,
+    "longitude": 55.2708,
+    "installation_year": 2006,
+    "pipe_age": 20,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2708,
+          25.2348
+        ],
+        [
+          55.2758,
+          25.2378
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-010",
+    "pipe_id": "UAE-DXB-010",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "JAFZA Port Water Grid",
+    "zone": "DUBAI MARINA",
+    "latitude": 25.1748,
+    "longitude": 55.2908,
+    "installation_year": 2010,
+    "pipe_age": 16,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2908,
+          25.1748
+        ],
+        [
+          55.2958,
+          25.1778
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-011",
+    "pipe_id": "UAE-DXB-011",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Dubai Hills Estate Trunk",
+    "zone": "DEIRA",
+    "latitude": 25.1898,
+    "longitude": 55.2908,
+    "installation_year": 2014,
+    "pipe_age": 12,
+    "material": "Polyethylene",
+    "diameter_mm": 350,
+    "length_m": 617.5,
+    "max_capacity_lps": 750,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 395,
+    "temperature_c": 24,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 21,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2908,
+          25.1898
+        ],
+        [
+          55.2958,
+          25.1928
+        ]
+      ]
+    }
+  },
+  {
+    "id": "UAE-DXB-012",
+    "pipe_id": "UAE-DXB-012",
+    "countryCode": "UAE",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Mirdif Community Feeder",
+    "zone": "BUSINESS BAY",
+    "latitude": 25.2048,
+    "longitude": 55.2908,
+    "installation_year": 2018,
+    "pipe_age": 8,
+    "material": "Concrete",
+    "diameter_mm": 400,
+    "length_m": 660,
+    "max_capacity_lps": 800,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 420,
+    "temperature_c": 25.5,
+    "operational_status": "Active",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 22,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.2908,
+          25.2048
+        ],
+        [
+          55.2958,
+          25.2078
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-001",
+    "pipe_id": "PAK-KHI-001",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "Khayaban-e-Iqbal & Clifton Block 4",
+    "zone": "CLIFTON",
+    "latitude": 24.8457,
+    "longitude": 66.9811,
+    "installation_year": 1974,
+    "pipe_age": 52,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.9811,
+          24.8457
+        ],
+        [
+          66.9861,
+          24.8487
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-002",
+    "pipe_id": "PAK-KHI-002",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "Khayaban-e-Shahbaz & 26th St",
+    "zone": "DEFENCE",
+    "latitude": 24.8607,
+    "longitude": 66.9811,
+    "installation_year": 1978,
+    "pipe_age": 48,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.9811,
+          24.8607
+        ],
+        [
+          66.9861,
+          24.8637
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-003",
+    "pipe_id": "PAK-KHI-003",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "University Rd & NIPA Chowrangi",
+    "zone": "GULSHAN-E-IQBAL",
+    "latitude": 24.8757,
+    "longitude": 66.9811,
+    "installation_year": 1982,
+    "pipe_age": 44,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.9811,
+          24.8757
+        ],
+        [
+          66.9861,
+          24.8787
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-004",
+    "pipe_id": "PAK-KHI-004",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "Manghopir Rd & SITE Industrial Main",
+    "zone": "S.I.T.E.",
+    "latitude": 24.8907,
+    "longitude": 66.9811,
+    "installation_year": 1986,
+    "pipe_age": 40,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.9811,
+          24.8907
+        ],
+        [
+          66.9861,
+          24.8937
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-005",
+    "pipe_id": "PAK-KHI-005",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "Shahrah-e-Faisal Main Trunk",
+    "zone": "CLIFTON",
+    "latitude": 24.8307,
+    "longitude": 67.0011,
+    "installation_year": 1990,
+    "pipe_age": 36,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          67.0011,
+          24.8307
+        ],
+        [
+          67.0061,
+          24.8337
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-006",
+    "pipe_id": "PAK-KHI-006",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "MA Jinnah Rd Distribution Line",
+    "zone": "DEFENCE",
+    "latitude": 24.8457,
+    "longitude": 67.0011,
+    "installation_year": 1994,
+    "pipe_age": 32,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          67.0011,
+          24.8457
+        ],
+        [
+          67.0061,
+          24.8487
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-007",
+    "pipe_id": "PAK-KHI-007",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "Korangi Industrial Area Pipeline",
+    "zone": "GULSHAN-E-IQBAL",
+    "latitude": 24.8607,
+    "longitude": 67.0011,
+    "installation_year": 1998,
+    "pipe_age": 28,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          67.0011,
+          24.8607
+        ],
+        [
+          67.0061,
+          24.8637
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-008",
+    "pipe_id": "PAK-KHI-008",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "Lyari Expressway Crossing Main",
+    "zone": "S.I.T.E.",
+    "latitude": 24.8757,
+    "longitude": 67.0011,
+    "installation_year": 2002,
+    "pipe_age": 24,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          67.0011,
+          24.8757
+        ],
+        [
+          67.0061,
+          24.8787
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-009",
+    "pipe_id": "PAK-KHI-009",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "Rashid Minhas Rd Feeder",
+    "zone": "CLIFTON",
+    "latitude": 24.8907,
+    "longitude": 67.0011,
+    "installation_year": 2006,
+    "pipe_age": 20,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          67.0011,
+          24.8907
+        ],
+        [
+          67.0061,
+          24.8937
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-010",
+    "pipe_id": "PAK-KHI-010",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "Gulberg Block 3 Utility Line",
+    "zone": "DEFENCE",
+    "latitude": 24.8307,
+    "longitude": 67.0211,
+    "installation_year": 2010,
+    "pipe_age": 16,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          67.0211,
+          24.8307
+        ],
+        [
+          67.0261,
+          24.8337
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-011",
+    "pipe_id": "PAK-KHI-011",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "Nazimabad Chowrangi Mains",
+    "zone": "GULSHAN-E-IQBAL",
+    "latitude": 24.8457,
+    "longitude": 67.0211,
+    "installation_year": 2014,
+    "pipe_age": 12,
+    "material": "Polyethylene",
+    "diameter_mm": 350,
+    "length_m": 617.5,
+    "max_capacity_lps": 750,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 395,
+    "temperature_c": 24,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 21,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          67.0211,
+          24.8457
+        ],
+        [
+          67.0261,
+          24.8487
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-KHI-012",
+    "pipe_id": "PAK-KHI-012",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "location": "Port Qasim Bulk Supply Pipe",
+    "zone": "S.I.T.E.",
+    "latitude": 24.8607,
+    "longitude": 67.0211,
+    "installation_year": 2018,
+    "pipe_age": 8,
+    "material": "Concrete",
+    "diameter_mm": 400,
+    "length_m": 660,
+    "max_capacity_lps": 800,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 420,
+    "temperature_c": 25.5,
+    "operational_status": "Active",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 22,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          67.0211,
+          24.8607
+        ],
+        [
+          67.0261,
+          24.8637
+        ]
+      ]
+    }
   }
 ]
