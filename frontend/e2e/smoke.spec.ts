@@ -27,7 +27,45 @@ test.describe("PipeGuard AI Production Audit & Verification Suite", () => {
     expect(data.commitSha).toBeTruthy();
   });
 
-  test("3. Dashboard renders dynamic metrics, dependent zone filters, and country filtering", async ({ page }) => {
+  test("3. Export endpoints return HTTP 200, attachment disposition, valid content-type and non-empty payload", async ({ request }) => {
+    // 1. Assets CSV
+    const assetsRes = await request.get("/api/export/assets-csv");
+    expect(assetsRes.status()).toBe(200);
+    expect(assetsRes.headers()["content-type"]).toContain("text/csv");
+    expect(assetsRes.headers()["content-disposition"]).toContain("attachment");
+    expect(assetsRes.headers()["content-disposition"]).toContain("pipeguard_assets_");
+    const assetsText = await assetsRes.text();
+    expect(assetsText.length).toBeGreaterThan(500);
+
+    // 2. Inspections CSV
+    const inspRes = await request.get("/api/export/inspections-csv");
+    expect(inspRes.status()).toBe(200);
+    expect(inspRes.headers()["content-type"]).toContain("text/csv");
+    expect(inspRes.headers()["content-disposition"]).toContain("attachment");
+    expect(inspRes.headers()["content-disposition"]).toContain("pipeguard_inspections_");
+    const inspText = await inspRes.text();
+    expect(inspText.length).toBeGreaterThan(200);
+
+    // 3. Risk TXT
+    const riskRes = await request.get("/api/export/risk-txt");
+    expect(riskRes.status()).toBe(200);
+    expect(riskRes.headers()["content-type"]).toContain("text/plain");
+    expect(riskRes.headers()["content-disposition"]).toContain("attachment");
+    expect(riskRes.headers()["content-disposition"]).toContain("pipeguard_anomaly_report_");
+    const riskText = await riskRes.text();
+    expect(riskText.length).toBeGreaterThan(100);
+
+    // 4. Model Evaluation Artifact JSON
+    const modelRes = await request.get("/api/export/model-artifact");
+    expect(modelRes.status()).toBe(200);
+    expect(modelRes.headers()["content-type"]).toContain("application/json");
+    expect(modelRes.headers()["content-disposition"]).toContain("attachment");
+    expect(modelRes.headers()["content-disposition"]).toContain("evaluation-v1.2.json");
+    const modelJson = await modelRes.json();
+    expect(modelJson.datasetHash).toBe("SHA-256: 302d685b8b88e044ff4708cb33c1176f617173514194ca84ab20ec50424718ce");
+  });
+
+  test("4. Dashboard renders dynamic metrics, dependent zone filters, and country filtering", async ({ page }) => {
     await page.goto("/dashboard");
     await expect(page.getByRole("heading", { name: /Pipeline Telemetry & Risk Dashboard/i })).toBeVisible();
 
@@ -36,26 +74,26 @@ test.describe("PipeGuard AI Production Audit & Verification Suite", () => {
     await expect(page.getByLabel("Filter by zone")).toBeVisible();
   });
 
-  test("4. Pipe Information deep link automatically applies search parameter and selects asset", async ({ page }) => {
+  test("5. Pipe Information deep link automatically applies search parameter and selects asset", async ({ page }) => {
     await page.goto("/pipe-information?search=PAK-LHR-001");
     await expect(page.getByRole("heading", { name: /Pipeline Asset Directory/i })).toBeVisible();
     const searchInput = page.getByPlaceholder("Pipe ID, location...");
     await expect(searchInput).toHaveValue("PAK-LHR-001");
   });
 
-  test("5. Pipeline Map renders MapLibre 3D / 2D fallback view mode toggle", async ({ page }) => {
+  test("6. Pipeline Map renders MapLibre 3D / 2D fallback view mode toggle", async ({ page }) => {
     await page.goto("/pipeline-map");
     await expect(page.getByRole("heading", { name: /Geospatial Pipeline Risk Map/i })).toBeVisible();
     await expect(page.getByRole("button", { name: /2D Table View/i })).toBeVisible();
   });
 
-  test("6. Inspection Records synchronizes role mode with global header", async ({ page }) => {
+  test("7. Inspection Records synchronizes role mode with global header", async ({ page }) => {
     await page.goto("/inspection-records");
     await expect(page.getByRole("button", { name: "Technician Demo" })).toBeVisible();
     await expect(page.locator("body")).toContainText("Tech #402");
   });
 
-  test("7. Asset Directory CSV download triggers real Playwright download event", async ({ page }) => {
+  test("8. Asset Directory CSV download triggers real Playwright download event", async ({ page }) => {
     await page.goto("/pipe-information");
     const downloadBtn = page.getByRole("link", { name: /Download CSV/i });
     await expect(downloadBtn).toBeVisible();
@@ -66,7 +104,7 @@ test.describe("PipeGuard AI Production Audit & Verification Suite", () => {
     expect(await download.failure()).toBeNull();
   });
 
-  test("8. Inspection Records CSV download triggers real Playwright download event", async ({ page }) => {
+  test("9. Inspection Records CSV download triggers real Playwright download event", async ({ page }) => {
     await page.goto("/inspection-records");
     const exportBtn = page.getByRole("link", { name: /Export CSV/i }).first();
     await expect(exportBtn).toBeVisible();
@@ -77,7 +115,7 @@ test.describe("PipeGuard AI Production Audit & Verification Suite", () => {
     expect(await download.failure()).toBeNull();
   });
 
-  test("9. Leak Risk TXT report download triggers real Playwright download event", async ({ page }) => {
+  test("10. Leak Risk TXT report download triggers real Playwright download event", async ({ page }) => {
     await page.goto("/leak-detection");
     const reportBtn = page.getByRole("link", { name: /Download Report \(\.txt\)/i }).first();
     await expect(reportBtn).toBeVisible();
@@ -88,7 +126,7 @@ test.describe("PipeGuard AI Production Audit & Verification Suite", () => {
     expect(await download.failure()).toBeNull();
   });
 
-  test("10. Model Evaluation Artifact download triggers real Playwright download event", async ({ page }) => {
+  test("11. Model Evaluation Artifact download triggers real Playwright download event", async ({ page }) => {
     await page.goto("/model-information");
     const artifactBtn = page.getByRole("link", { name: /Download Evaluation Artifact/i });
     await expect(artifactBtn).toBeVisible();
@@ -100,7 +138,7 @@ test.describe("PipeGuard AI Production Audit & Verification Suite", () => {
   });
 
   AUDIT_VIEWPORTS.forEach((vp) => {
-    test(`11. Viewport Layout & Navigation Audit (${vp.name})`, async ({ page }) => {
+    test(`12. Viewport Layout & Navigation Audit (${vp.name})`, async ({ page }) => {
       await page.setViewportSize({ width: vp.width, height: vp.height });
       await page.goto("/");
       await expect(page.getByRole("link", { name: /Open Dashboard/i }).first()).toBeVisible();
