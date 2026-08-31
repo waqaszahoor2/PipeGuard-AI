@@ -44,7 +44,7 @@ export default function PipelineMapPage() {
 
   const [selectedPipe, setSelectedPipe] = useState<PipelineAsset | null>(null);
   const [viewMode, setViewMode] = useState<"map" | "table">("map");
-  const [activeEngine, setActiveEngine] = useState<"MAPLIBRE GL 3D" | "2D Map Fallback">("MAPLIBRE GL 3D");
+  const [activeEngine, setActiveEngine] = useState<"Interactive 3D Map" | "2D Map Fallback">("Interactive 3D Map");
 
   const countries = useMemo(() => getUniqueCountries(records), [records]);
   const cities = useMemo(() => getUniqueCities(records, countryFilter), [records, countryFilter]);
@@ -78,10 +78,10 @@ export default function PipelineMapPage() {
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+          <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-50 sm:text-3xl">
             Geospatial Pipeline Risk Map
           </h2>
-          <p className="mt-1 text-sm font-normal text-slate-500 dark:text-slate-400">
+          <p className="mt-1 text-sm font-normal text-slate-600 dark:text-slate-300">
             Interactive spatial layout of water distribution mains, multi-country city networks, and risk classifications.
           </p>
         </div>
@@ -117,7 +117,7 @@ export default function PipelineMapPage() {
       {/* Filter Bar */}
       <section className="card p-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2 text-xs font-extrabold text-slate-700 dark:text-slate-300">
+          <div className="flex items-center gap-2 text-xs font-medium text-slate-700 dark:text-slate-300">
             <Filter className="h-4 w-4 text-blue-600 dark:text-cyan-300" /> Filter Map Assets:
           </div>
 

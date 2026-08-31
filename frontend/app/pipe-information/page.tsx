@@ -119,17 +119,17 @@ function PipeInformationContent() {
       {/* Page Header */}
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-black tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+          <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-50 sm:text-3xl">
             Pipeline Asset Directory
           </h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+          <p className="mt-1 text-sm font-normal text-slate-600 dark:text-slate-300">
             Searchable registry of synthetic demonstration distribution mains, replayed telemetry, and research risk attributes.
           </p>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
           <span
-            className="rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700 dark:border-blue-800 dark:bg-blue-950 dark:text-cyan-300"
+            className="rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700 dark:border-blue-800 dark:bg-blue-950 dark:text-cyan-300"
             aria-label={`${records.length} synthetic demonstration assets`}
           >
             {records.length} Demo Assets
@@ -139,7 +139,7 @@ function PipeInformationContent() {
             type="button"
             onClick={handleExportCSV}
             disabled={filteredRecords.length === 0}
-            className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-xs font-bold text-white shadow-md hover:bg-blue-700 disabled:opacity-50"
+            className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-xs font-semibold text-white shadow-md hover:bg-blue-700 disabled:opacity-50 min-h-[44px]"
           >
             <Download className="h-4 w-4" /> Download CSV ({filteredRecords.length})
           </button>
@@ -147,7 +147,7 @@ function PipeInformationContent() {
       </div>
 
       {/* Info Disclaimer */}
-      <div className="rounded-xl border border-blue-200 bg-blue-50/80 p-4 text-xs font-semibold text-blue-950 dark:border-blue-900/60 dark:bg-blue-950/40 dark:text-blue-200">
+      <div className="rounded-xl border border-blue-200 bg-blue-50/80 p-4 text-xs font-normal text-blue-950 dark:border-blue-900/60 dark:bg-blue-950/40 dark:text-blue-200">
         <strong>Telemetry Note:</strong> Pipe age is computed directly from installation records. Pressure, flow rates, and risk scores represent research baseline fixtures.
       </div>
 

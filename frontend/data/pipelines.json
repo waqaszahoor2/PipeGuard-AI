@@ -1957,10 +1957,10 @@
     "city": "Houston",
     "location": "Texas Ave & Main St, Houston",
     "zone": "DOWNTOWN HOUSTON",
-    "latitude": 29.7454,
-    "longitude": -95.3898,
-    "installation_year": 1974,
-    "pipe_age": 52,
+    "latitude": 29.7484,
+    "longitude": -95.3848,
+    "installation_year": 1979,
+    "pipe_age": 47,
     "material": "Cast Iron",
     "diameter_mm": 250,
     "length_m": 192.5,
@@ -1978,12 +1978,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          -95.3898,
-          29.7454
-        ],
-        [
           -95.3848,
           29.7484
+        ],
+        [
+          -95.3798,
+          29.7514
         ]
       ]
     }
@@ -1997,9 +1997,9 @@
     "location": "Eldridge Pkwy & Enclave Pkwy",
     "zone": "ENERGY CORRIDOR",
     "latitude": 29.7604,
-    "longitude": -95.3898,
-    "installation_year": 1978,
-    "pipe_age": 48,
+    "longitude": -95.3848,
+    "installation_year": 1983,
+    "pipe_age": 43,
     "material": "Ductile Iron",
     "diameter_mm": 300,
     "length_m": 235,
@@ -2017,11 +2017,11 @@
       "type": "LineString",
       "coordinates": [
         [
-          -95.3898,
+          -95.3848,
           29.7604
         ],
         [
-          -95.3848,
+          -95.3798,
           29.7634
         ]
       ]
@@ -2035,10 +2035,10 @@
     "city": "Houston",
     "location": "Naval Base & Turning Basin",
     "zone": "PORT OF HOUSTON",
-    "latitude": 29.7754,
-    "longitude": -95.3898,
-    "installation_year": 1982,
-    "pipe_age": 44,
+    "latitude": 29.7724,
+    "longitude": -95.3848,
+    "installation_year": 1987,
+    "pipe_age": 39,
     "material": "PVC",
     "diameter_mm": 350,
     "length_m": 277.5,
@@ -2056,12 +2056,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          -95.3898,
-          29.7754
+          -95.3848,
+          29.7724
         ],
         [
-          -95.3848,
-          29.7784
+          -95.3798,
+          29.7754
         ]
       ]
     }
@@ -2074,10 +2074,10 @@
     "city": "Houston",
     "location": "Fannin St & Holcombe Blvd",
     "zone": "MEDICAL CENTER",
-    "latitude": 29.7904,
-    "longitude": -95.3898,
-    "installation_year": 1986,
-    "pipe_age": 40,
+    "latitude": 29.7844,
+    "longitude": -95.3848,
+    "installation_year": 1991,
+    "pipe_age": 35,
     "material": "Steel",
     "diameter_mm": 400,
     "length_m": 320,
@@ -2095,12 +2095,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          -95.3898,
-          29.7904
+          -95.3848,
+          29.7844
         ],
         [
-          -95.3848,
-          29.7934
+          -95.3798,
+          29.7874
         ]
       ]
     }
@@ -2113,10 +2113,10 @@
     "city": "Houston",
     "location": "Memorial Dr & Dairy Ashford",
     "zone": "DOWNTOWN HOUSTON",
-    "latitude": 29.7304,
+    "latitude": 29.7364,
     "longitude": -95.3698,
-    "installation_year": 1990,
-    "pipe_age": 36,
+    "installation_year": 1995,
+    "pipe_age": 31,
     "material": "Polyethylene",
     "diameter_mm": 450,
     "length_m": 362.5,
@@ -2135,11 +2135,11 @@
       "coordinates": [
         [
           -95.3698,
-          29.7304
+          29.7364
         ],
         [
           -95.3648,
-          29.7334
+          29.7394
         ]
       ]
     }
@@ -2152,10 +2152,10 @@
     "city": "Houston",
     "location": "Westheimer Rd & Post Oak",
     "zone": "ENERGY CORRIDOR",
-    "latitude": 29.7454,
+    "latitude": 29.7484,
     "longitude": -95.3698,
-    "installation_year": 1994,
-    "pipe_age": 32,
+    "installation_year": 1999,
+    "pipe_age": 27,
     "material": "Concrete",
     "diameter_mm": 500,
     "length_m": 405,
@@ -2174,11 +2174,11 @@
       "coordinates": [
         [
           -95.3698,
-          29.7454
+          29.7484
         ],
         [
           -95.3648,
-          29.7484
+          29.7514
         ]
       ]
     }
@@ -2193,8 +2193,8 @@
     "zone": "PORT OF HOUSTON",
     "latitude": 29.7604,
     "longitude": -95.3698,
-    "installation_year": 1998,
-    "pipe_age": 28,
+    "installation_year": 2003,
+    "pipe_age": 23,
     "material": "Cast Iron",
     "diameter_mm": 550,
     "length_m": 447.5,
@@ -2230,10 +2230,10 @@
     "city": "Houston",
     "location": "Buffalo Bayou Crossing",
     "zone": "MEDICAL CENTER",
-    "latitude": 29.7754,
+    "latitude": 29.7724,
     "longitude": -95.3698,
-    "installation_year": 2002,
-    "pipe_age": 24,
+    "installation_year": 2007,
+    "pipe_age": 19,
     "material": "Ductile Iron",
     "diameter_mm": 200,
     "length_m": 490,
@@ -2252,11 +2252,11 @@
       "coordinates": [
         [
           -95.3698,
-          29.7754
+          29.7724
         ],
         [
           -95.3648,
-          29.7784
+          29.7754
         ]
       ]
     }
@@ -2269,10 +2269,10 @@
     "city": "Houston",
     "location": "Washington Ave & Heights Blvd",
     "zone": "DOWNTOWN HOUSTON",
-    "latitude": 29.7904,
+    "latitude": 29.7844,
     "longitude": -95.3698,
-    "installation_year": 2006,
-    "pipe_age": 20,
+    "installation_year": 2011,
+    "pipe_age": 15,
     "material": "PVC",
     "diameter_mm": 250,
     "length_m": 532.5,
@@ -2291,11 +2291,11 @@
       "coordinates": [
         [
           -95.3698,
-          29.7904
+          29.7844
         ],
         [
           -95.3648,
-          29.7934
+          29.7874
         ]
       ]
     }
@@ -2308,10 +2308,10 @@
     "city": "Houston",
     "location": "Galleria Main Feeder",
     "zone": "ENERGY CORRIDOR",
-    "latitude": 29.7304,
-    "longitude": -95.3498,
-    "installation_year": 2010,
-    "pipe_age": 16,
+    "latitude": 29.7364,
+    "longitude": -95.3548,
+    "installation_year": 2015,
+    "pipe_age": 11,
     "material": "Steel",
     "diameter_mm": 300,
     "length_m": 575,
@@ -2329,12 +2329,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          -95.3498,
-          29.7304
+          -95.3548,
+          29.7364
         ],
         [
-          -95.3448,
-          29.7334
+          -95.3498,
+          29.7394
         ]
       ]
     }
@@ -2347,10 +2347,10 @@
     "city": "Houston",
     "location": "Hermann Park Supply Line",
     "zone": "PORT OF HOUSTON",
-    "latitude": 29.7454,
-    "longitude": -95.3498,
-    "installation_year": 2014,
-    "pipe_age": 12,
+    "latitude": 29.7484,
+    "longitude": -95.3548,
+    "installation_year": 2019,
+    "pipe_age": 7,
     "material": "Polyethylene",
     "diameter_mm": 350,
     "length_m": 617.5,
@@ -2368,12 +2368,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          -95.3498,
-          29.7454
+          -95.3548,
+          29.7484
         ],
         [
-          -95.3448,
-          29.7484
+          -95.3498,
+          29.7514
         ]
       ]
     }
@@ -2387,9 +2387,9 @@
     "location": "Ship Channel Utility Loop",
     "zone": "MEDICAL CENTER",
     "latitude": 29.7604,
-    "longitude": -95.3498,
-    "installation_year": 2018,
-    "pipe_age": 8,
+    "longitude": -95.3548,
+    "installation_year": 1978,
+    "pipe_age": 48,
     "material": "Concrete",
     "diameter_mm": 400,
     "length_m": 660,
@@ -2407,11 +2407,11 @@
       "type": "LineString",
       "coordinates": [
         [
-          -95.3498,
+          -95.3548,
           29.7604
         ],
         [
-          -95.3448,
+          -95.3498,
           29.7634
         ]
       ]
@@ -2425,10 +2425,10 @@
     "city": "Birmingham",
     "location": "New St & Corporation St, Birmingham",
     "zone": "CITY CENTRE",
-    "latitude": 52.4712,
-    "longitude": -1.9104,
-    "installation_year": 1974,
-    "pipe_age": 52,
+    "latitude": 52.4742,
+    "longitude": -1.9054,
+    "installation_year": 1979,
+    "pipe_age": 47,
     "material": "Cast Iron",
     "diameter_mm": 250,
     "length_m": 192.5,
@@ -2446,12 +2446,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          -1.9104,
-          52.4712
-        ],
-        [
           -1.9054,
           52.4742
+        ],
+        [
+          -1.9004,
+          52.4772
         ]
       ]
     }
@@ -2465,9 +2465,9 @@
     "location": "Vyse St & Frederick St",
     "zone": "JEWELLERY QUARTER",
     "latitude": 52.4862,
-    "longitude": -1.9104,
-    "installation_year": 1978,
-    "pipe_age": 48,
+    "longitude": -1.9054,
+    "installation_year": 1983,
+    "pipe_age": 43,
     "material": "Ductile Iron",
     "diameter_mm": 300,
     "length_m": 235,
@@ -2485,11 +2485,11 @@
       "type": "LineString",
       "coordinates": [
         [
-          -1.9104,
+          -1.9054,
           52.4862
         ],
         [
-          -1.9054,
+          -1.9004,
           52.4892
         ]
       ]
@@ -2503,10 +2503,10 @@
     "city": "Birmingham",
     "location": "Bristol Rd & Priory Rd",
     "zone": "EDGBASTON",
-    "latitude": 52.5012,
-    "longitude": -1.9104,
-    "installation_year": 1982,
-    "pipe_age": 44,
+    "latitude": 52.4982,
+    "longitude": -1.9054,
+    "installation_year": 1987,
+    "pipe_age": 39,
     "material": "PVC",
     "diameter_mm": 350,
     "length_m": 277.5,
@@ -2524,12 +2524,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          -1.9104,
-          52.5012
+          -1.9054,
+          52.4982
         ],
         [
-          -1.9054,
-          52.5042
+          -1.9004,
+          52.5012
         ]
       ]
     }
@@ -2542,10 +2542,10 @@
     "city": "Birmingham",
     "location": "Aston Expressway Feeder",
     "zone": "ASTON",
-    "latitude": 52.5162,
-    "longitude": -1.9104,
-    "installation_year": 1986,
-    "pipe_age": 40,
+    "latitude": 52.5102,
+    "longitude": -1.9054,
+    "installation_year": 1991,
+    "pipe_age": 35,
     "material": "Steel",
     "diameter_mm": 400,
     "length_m": 320,
@@ -2563,12 +2563,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          -1.9104,
-          52.5162
+          -1.9054,
+          52.5102
         ],
         [
-          -1.9054,
-          52.5192
+          -1.9004,
+          52.5132
         ]
       ]
     }
@@ -2581,10 +2581,10 @@
     "city": "Birmingham",
     "location": "Broad St & Canal Basin",
     "zone": "CITY CENTRE",
-    "latitude": 52.4562,
+    "latitude": 52.4622,
     "longitude": -1.8904,
-    "installation_year": 1990,
-    "pipe_age": 36,
+    "installation_year": 1995,
+    "pipe_age": 31,
     "material": "Polyethylene",
     "diameter_mm": 450,
     "length_m": 362.5,
@@ -2603,11 +2603,11 @@
       "coordinates": [
         [
           -1.8904,
-          52.4562
+          52.4622
         ],
         [
           -1.8854,
-          52.4592
+          52.4652
         ]
       ]
     }
@@ -2620,10 +2620,10 @@
     "city": "Birmingham",
     "location": "Hagley Rd & Five Ways",
     "zone": "JEWELLERY QUARTER",
-    "latitude": 52.4712,
+    "latitude": 52.4742,
     "longitude": -1.8904,
-    "installation_year": 1994,
-    "pipe_age": 32,
+    "installation_year": 1999,
+    "pipe_age": 27,
     "material": "Concrete",
     "diameter_mm": 500,
     "length_m": 405,
@@ -2642,11 +2642,11 @@
       "coordinates": [
         [
           -1.8904,
-          52.4712
+          52.4742
         ],
         [
           -1.8854,
-          52.4742
+          52.4772
         ]
       ]
     }
@@ -2661,8 +2661,8 @@
     "zone": "EDGBASTON",
     "latitude": 52.4862,
     "longitude": -1.8904,
-    "installation_year": 1998,
-    "pipe_age": 28,
+    "installation_year": 2003,
+    "pipe_age": 23,
     "material": "Cast Iron",
     "diameter_mm": 550,
     "length_m": 447.5,
@@ -2698,10 +2698,10 @@
     "city": "Birmingham",
     "location": "Selly Oak Main Supply",
     "zone": "ASTON",
-    "latitude": 52.5012,
+    "latitude": 52.4982,
     "longitude": -1.8904,
-    "installation_year": 2002,
-    "pipe_age": 24,
+    "installation_year": 2007,
+    "pipe_age": 19,
     "material": "Ductile Iron",
     "diameter_mm": 200,
     "length_m": 490,
@@ -2720,11 +2720,11 @@
       "coordinates": [
         [
           -1.8904,
-          52.5012
+          52.4982
         ],
         [
           -1.8854,
-          52.5042
+          52.5012
         ]
       ]
     }
@@ -2737,10 +2737,10 @@
     "city": "Birmingham",
     "location": "Moseley Rd & Alcester Rd",
     "zone": "CITY CENTRE",
-    "latitude": 52.5162,
+    "latitude": 52.5102,
     "longitude": -1.8904,
-    "installation_year": 2006,
-    "pipe_age": 20,
+    "installation_year": 2011,
+    "pipe_age": 15,
     "material": "PVC",
     "diameter_mm": 250,
     "length_m": 532.5,
@@ -2759,11 +2759,11 @@
       "coordinates": [
         [
           -1.8904,
-          52.5162
+          52.5102
         ],
         [
           -1.8854,
-          52.5192
+          52.5132
         ]
       ]
     }
@@ -2776,10 +2776,10 @@
     "city": "Birmingham",
     "location": "Erdington Industrial Main",
     "zone": "JEWELLERY QUARTER",
-    "latitude": 52.4562,
-    "longitude": -1.8704,
-    "installation_year": 2010,
-    "pipe_age": 16,
+    "latitude": 52.4622,
+    "longitude": -1.8754,
+    "installation_year": 2015,
+    "pipe_age": 11,
     "material": "Steel",
     "diameter_mm": 300,
     "length_m": 575,
@@ -2797,12 +2797,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          -1.8704,
-          52.4562
+          -1.8754,
+          52.4622
         ],
         [
-          -1.8654,
-          52.4592
+          -1.8704,
+          52.4652
         ]
       ]
     }
@@ -2815,10 +2815,10 @@
     "city": "Birmingham",
     "location": "Harborne High St Line",
     "zone": "EDGBASTON",
-    "latitude": 52.4712,
-    "longitude": -1.8704,
-    "installation_year": 2014,
-    "pipe_age": 12,
+    "latitude": 52.4742,
+    "longitude": -1.8754,
+    "installation_year": 2019,
+    "pipe_age": 7,
     "material": "Polyethylene",
     "diameter_mm": 350,
     "length_m": 617.5,
@@ -2836,12 +2836,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          -1.8704,
-          52.4712
+          -1.8754,
+          52.4742
         ],
         [
-          -1.8654,
-          52.4742
+          -1.8704,
+          52.4772
         ]
       ]
     }
@@ -2855,9 +2855,9 @@
     "location": "Sutton Coldfield Reservoir Trunk",
     "zone": "ASTON",
     "latitude": 52.4862,
-    "longitude": -1.8704,
-    "installation_year": 2018,
-    "pipe_age": 8,
+    "longitude": -1.8754,
+    "installation_year": 1978,
+    "pipe_age": 48,
     "material": "Concrete",
     "diameter_mm": 400,
     "length_m": 660,
@@ -2875,11 +2875,11 @@
       "type": "LineString",
       "coordinates": [
         [
-          -1.8704,
+          -1.8754,
           52.4862
         ],
         [
-          -1.8654,
+          -1.8704,
           52.4892
         ]
       ]
@@ -2893,10 +2893,10 @@
     "city": "Riyadh",
     "location": "King Fahd Rd & Tahlia St, Riyadh",
     "zone": "AL OLAYA",
-    "latitude": 24.6986,
-    "longitude": 46.6553,
-    "installation_year": 1974,
-    "pipe_age": 52,
+    "latitude": 24.7016,
+    "longitude": 46.6603,
+    "installation_year": 1979,
+    "pipe_age": 47,
     "material": "Cast Iron",
     "diameter_mm": 250,
     "length_m": 192.5,
@@ -2914,12 +2914,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          46.6553,
-          24.6986
-        ],
-        [
           46.6603,
           24.7016
+        ],
+        [
+          46.6653,
+          24.7046
         ]
       ]
     }
@@ -2933,9 +2933,9 @@
     "location": "University Blvd & Al Ahsa St",
     "zone": "AL MALAZ",
     "latitude": 24.7136,
-    "longitude": 46.6553,
-    "installation_year": 1978,
-    "pipe_age": 48,
+    "longitude": 46.6603,
+    "installation_year": 1983,
+    "pipe_age": 43,
     "material": "Ductile Iron",
     "diameter_mm": 300,
     "length_m": 235,
@@ -2953,11 +2953,11 @@
       "type": "LineString",
       "coordinates": [
         [
-          46.6553,
+          46.6603,
           24.7136
         ],
         [
-          46.6603,
+          46.6653,
           24.7166
         ]
       ]
@@ -2971,10 +2971,10 @@
     "city": "Riyadh",
     "location": "Embassy Ave & Roundabout 3",
     "zone": "DIPLOMATIC QUARTER",
-    "latitude": 24.7286,
-    "longitude": 46.6553,
-    "installation_year": 1982,
-    "pipe_age": 44,
+    "latitude": 24.7256,
+    "longitude": 46.6603,
+    "installation_year": 1987,
+    "pipe_age": 39,
     "material": "PVC",
     "diameter_mm": 350,
     "length_m": 277.5,
@@ -2992,12 +2992,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          46.6553,
-          24.7286
+          46.6603,
+          24.7256
         ],
         [
-          46.6603,
-          24.7316
+          46.6653,
+          24.7286
         ]
       ]
     }
@@ -3010,10 +3010,10 @@
     "city": "Riyadh",
     "location": "Northern Ring Rd Loop",
     "zone": "AL NAKHEEL",
-    "latitude": 24.7436,
-    "longitude": 46.6553,
-    "installation_year": 1986,
-    "pipe_age": 40,
+    "latitude": 24.7376,
+    "longitude": 46.6603,
+    "installation_year": 1991,
+    "pipe_age": 35,
     "material": "Steel",
     "diameter_mm": 400,
     "length_m": 320,
@@ -3031,12 +3031,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          46.6553,
-          24.7436
+          46.6603,
+          24.7376
         ],
         [
-          46.6603,
-          24.7466
+          46.6653,
+          24.7406
         ]
       ]
     }
@@ -3049,10 +3049,10 @@
     "city": "Riyadh",
     "location": "King Abdullah Financial District Main",
     "zone": "AL OLAYA",
-    "latitude": 24.6836,
+    "latitude": 24.6896,
     "longitude": 46.6753,
-    "installation_year": 1990,
-    "pipe_age": 36,
+    "installation_year": 1995,
+    "pipe_age": 31,
     "material": "Polyethylene",
     "diameter_mm": 450,
     "length_m": 362.5,
@@ -3071,11 +3071,11 @@
       "coordinates": [
         [
           46.6753,
-          24.6836
+          24.6896
         ],
         [
           46.6803,
-          24.6866
+          24.6926
         ]
       ]
     }
@@ -3088,10 +3088,10 @@
     "city": "Riyadh",
     "location": "Makkah Al Mukarramah Rd Trunk",
     "zone": "AL MALAZ",
-    "latitude": 24.6986,
+    "latitude": 24.7016,
     "longitude": 46.6753,
-    "installation_year": 1994,
-    "pipe_age": 32,
+    "installation_year": 1999,
+    "pipe_age": 27,
     "material": "Concrete",
     "diameter_mm": 500,
     "length_m": 405,
@@ -3110,11 +3110,11 @@
       "coordinates": [
         [
           46.6753,
-          24.6986
+          24.7016
         ],
         [
           46.6803,
-          24.7016
+          24.7046
         ]
       ]
     }
@@ -3129,8 +3129,8 @@
     "zone": "DIPLOMATIC QUARTER",
     "latitude": 24.7136,
     "longitude": 46.6753,
-    "installation_year": 1998,
-    "pipe_age": 28,
+    "installation_year": 2003,
+    "pipe_age": 23,
     "material": "Cast Iron",
     "diameter_mm": 550,
     "length_m": 447.5,
@@ -3166,10 +3166,10 @@
     "city": "Riyadh",
     "location": "Al Imam Saud Ibn Abdul Aziz Line",
     "zone": "AL NAKHEEL",
-    "latitude": 24.7286,
+    "latitude": 24.7256,
     "longitude": 46.6753,
-    "installation_year": 2002,
-    "pipe_age": 24,
+    "installation_year": 2007,
+    "pipe_age": 19,
     "material": "Ductile Iron",
     "diameter_mm": 200,
     "length_m": 490,
@@ -3188,11 +3188,11 @@
       "coordinates": [
         [
           46.6753,
-          24.7286
+          24.7256
         ],
         [
           46.6803,
-          24.7316
+          24.7286
         ]
       ]
     }
@@ -3205,10 +3205,10 @@
     "city": "Riyadh",
     "location": "Wadi Hanifa Sub-surface Supply",
     "zone": "AL OLAYA",
-    "latitude": 24.7436,
+    "latitude": 24.7376,
     "longitude": 46.6753,
-    "installation_year": 2006,
-    "pipe_age": 20,
+    "installation_year": 2011,
+    "pipe_age": 15,
     "material": "PVC",
     "diameter_mm": 250,
     "length_m": 532.5,
@@ -3227,11 +3227,11 @@
       "coordinates": [
         [
           46.6753,
-          24.7436
+          24.7376
         ],
         [
           46.6803,
-          24.7466
+          24.7406
         ]
       ]
     }
@@ -3244,10 +3244,10 @@
     "city": "Riyadh",
     "location": "Prince Turki Ibn Abdulaziz Line",
     "zone": "AL MALAZ",
-    "latitude": 24.6836,
-    "longitude": 46.6953,
-    "installation_year": 2010,
-    "pipe_age": 16,
+    "latitude": 24.6896,
+    "longitude": 46.6903,
+    "installation_year": 2015,
+    "pipe_age": 11,
     "material": "Steel",
     "diameter_mm": 300,
     "length_m": 575,
@@ -3265,12 +3265,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          46.6953,
-          24.6836
+          46.6903,
+          24.6896
         ],
         [
-          46.7003,
-          24.6866
+          46.6953,
+          24.6926
         ]
       ]
     }
@@ -3283,10 +3283,10 @@
     "city": "Riyadh",
     "location": "KAFD North Utility Grid",
     "zone": "DIPLOMATIC QUARTER",
-    "latitude": 24.6986,
-    "longitude": 46.6953,
-    "installation_year": 2014,
-    "pipe_age": 12,
+    "latitude": 24.7016,
+    "longitude": 46.6903,
+    "installation_year": 2019,
+    "pipe_age": 7,
     "material": "Polyethylene",
     "diameter_mm": 350,
     "length_m": 617.5,
@@ -3304,12 +3304,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          46.6953,
-          24.6986
+          46.6903,
+          24.7016
         ],
         [
-          46.7003,
-          24.7016
+          46.6953,
+          24.7046
         ]
       ]
     }
@@ -3323,9 +3323,9 @@
     "location": "Al Diriyah Heritage Water Line",
     "zone": "AL NAKHEEL",
     "latitude": 24.7136,
-    "longitude": 46.6953,
-    "installation_year": 2018,
-    "pipe_age": 8,
+    "longitude": 46.6903,
+    "installation_year": 1978,
+    "pipe_age": 48,
     "material": "Concrete",
     "diameter_mm": 400,
     "length_m": 660,
@@ -3343,11 +3343,11 @@
       "type": "LineString",
       "coordinates": [
         [
-          46.6953,
+          46.6903,
           24.7136
         ],
         [
-          46.7003,
+          46.6953,
           24.7166
         ]
       ]
@@ -3361,10 +3361,10 @@
     "city": "Dubai",
     "location": "Sheikh Zayed Rd & Financial Center",
     "zone": "DOWNTOWN DUBAI",
-    "latitude": 25.1898,
-    "longitude": 55.2508,
-    "installation_year": 1974,
-    "pipe_age": 52,
+    "latitude": 25.1928,
+    "longitude": 55.2558,
+    "installation_year": 1979,
+    "pipe_age": 47,
     "material": "Cast Iron",
     "diameter_mm": 250,
     "length_m": 192.5,
@@ -3382,12 +3382,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          55.2508,
-          25.1898
-        ],
-        [
           55.2558,
           25.1928
+        ],
+        [
+          55.2608,
+          25.1958
         ]
       ]
     }
@@ -3401,9 +3401,9 @@
     "location": "Marina Promenade Trunk Line",
     "zone": "DUBAI MARINA",
     "latitude": 25.2048,
-    "longitude": 55.2508,
-    "installation_year": 1978,
-    "pipe_age": 48,
+    "longitude": 55.2558,
+    "installation_year": 1983,
+    "pipe_age": 43,
     "material": "Ductile Iron",
     "diameter_mm": 300,
     "length_m": 235,
@@ -3421,11 +3421,11 @@
       "type": "LineString",
       "coordinates": [
         [
-          55.2508,
+          55.2558,
           25.2048
         ],
         [
-          55.2558,
+          55.2608,
           25.2078
         ]
       ]
@@ -3439,10 +3439,10 @@
     "city": "Dubai",
     "location": "Al Maktoum Rd & Deira Clocktower",
     "zone": "DEIRA",
-    "latitude": 25.2198,
-    "longitude": 55.2508,
-    "installation_year": 1982,
-    "pipe_age": 44,
+    "latitude": 25.2168,
+    "longitude": 55.2558,
+    "installation_year": 1987,
+    "pipe_age": 39,
     "material": "PVC",
     "diameter_mm": 350,
     "length_m": 277.5,
@@ -3460,12 +3460,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          55.2508,
-          25.2198
+          55.2558,
+          25.2168
         ],
         [
-          55.2558,
-          25.2228
+          55.2608,
+          25.2198
         ]
       ]
     }
@@ -3478,10 +3478,10 @@
     "city": "Dubai",
     "location": "Marasi Drive & Canal Crossing",
     "zone": "BUSINESS BAY",
-    "latitude": 25.2348,
-    "longitude": 55.2508,
-    "installation_year": 1986,
-    "pipe_age": 40,
+    "latitude": 25.2288,
+    "longitude": 55.2558,
+    "installation_year": 1991,
+    "pipe_age": 35,
     "material": "Steel",
     "diameter_mm": 400,
     "length_m": 320,
@@ -3499,12 +3499,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          55.2508,
-          25.2348
+          55.2558,
+          25.2288
         ],
         [
-          55.2558,
-          25.2378
+          55.2608,
+          25.2318
         ]
       ]
     }
@@ -3517,10 +3517,10 @@
     "city": "Dubai",
     "location": "Jumeirah Beach Rd Main",
     "zone": "DOWNTOWN DUBAI",
-    "latitude": 25.1748,
+    "latitude": 25.1808,
     "longitude": 55.2708,
-    "installation_year": 1990,
-    "pipe_age": 36,
+    "installation_year": 1995,
+    "pipe_age": 31,
     "material": "Polyethylene",
     "diameter_mm": 450,
     "length_m": 362.5,
@@ -3539,11 +3539,11 @@
       "coordinates": [
         [
           55.2708,
-          25.1748
+          25.1808
         ],
         [
           55.2758,
-          25.1778
+          25.1838
         ]
       ]
     }
@@ -3556,10 +3556,10 @@
     "city": "Dubai",
     "location": "Al Khail Rd Distribution Line",
     "zone": "DUBAI MARINA",
-    "latitude": 25.1898,
+    "latitude": 25.1928,
     "longitude": 55.2708,
-    "installation_year": 1994,
-    "pipe_age": 32,
+    "installation_year": 1999,
+    "pipe_age": 27,
     "material": "Concrete",
     "diameter_mm": 500,
     "length_m": 405,
@@ -3578,11 +3578,11 @@
       "coordinates": [
         [
           55.2708,
-          25.1898
+          25.1928
         ],
         [
           55.2758,
-          25.1928
+          25.1958
         ]
       ]
     }
@@ -3597,8 +3597,8 @@
     "zone": "DEIRA",
     "latitude": 25.2048,
     "longitude": 55.2708,
-    "installation_year": 1998,
-    "pipe_age": 28,
+    "installation_year": 2003,
+    "pipe_age": 23,
     "material": "Cast Iron",
     "diameter_mm": 550,
     "length_m": 447.5,
@@ -3634,10 +3634,10 @@
     "city": "Dubai",
     "location": "Palm Jumeirah Spine Pipeline",
     "zone": "BUSINESS BAY",
-    "latitude": 25.2198,
+    "latitude": 25.2168,
     "longitude": 55.2708,
-    "installation_year": 2002,
-    "pipe_age": 24,
+    "installation_year": 2007,
+    "pipe_age": 19,
     "material": "Ductile Iron",
     "diameter_mm": 200,
     "length_m": 490,
@@ -3656,11 +3656,11 @@
       "coordinates": [
         [
           55.2708,
-          25.2198
+          25.2168
         ],
         [
           55.2758,
-          25.2228
+          25.2198
         ]
       ]
     }
@@ -3673,10 +3673,10 @@
     "city": "Dubai",
     "location": "Al Quoz Industrial Mains",
     "zone": "DOWNTOWN DUBAI",
-    "latitude": 25.2348,
+    "latitude": 25.2288,
     "longitude": 55.2708,
-    "installation_year": 2006,
-    "pipe_age": 20,
+    "installation_year": 2011,
+    "pipe_age": 15,
     "material": "PVC",
     "diameter_mm": 250,
     "length_m": 532.5,
@@ -3695,11 +3695,11 @@
       "coordinates": [
         [
           55.2708,
-          25.2348
+          25.2288
         ],
         [
           55.2758,
-          25.2378
+          25.2318
         ]
       ]
     }
@@ -3712,10 +3712,10 @@
     "city": "Dubai",
     "location": "JAFZA Port Water Grid",
     "zone": "DUBAI MARINA",
-    "latitude": 25.1748,
-    "longitude": 55.2908,
-    "installation_year": 2010,
-    "pipe_age": 16,
+    "latitude": 25.1808,
+    "longitude": 55.2858,
+    "installation_year": 2015,
+    "pipe_age": 11,
     "material": "Steel",
     "diameter_mm": 300,
     "length_m": 575,
@@ -3733,12 +3733,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          55.2908,
-          25.1748
+          55.2858,
+          25.1808
         ],
         [
-          55.2958,
-          25.1778
+          55.2908,
+          25.1838
         ]
       ]
     }
@@ -3751,10 +3751,10 @@
     "city": "Dubai",
     "location": "Dubai Hills Estate Trunk",
     "zone": "DEIRA",
-    "latitude": 25.1898,
-    "longitude": 55.2908,
-    "installation_year": 2014,
-    "pipe_age": 12,
+    "latitude": 25.1928,
+    "longitude": 55.2858,
+    "installation_year": 2019,
+    "pipe_age": 7,
     "material": "Polyethylene",
     "diameter_mm": 350,
     "length_m": 617.5,
@@ -3772,12 +3772,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          55.2908,
-          25.1898
+          55.2858,
+          25.1928
         ],
         [
-          55.2958,
-          25.1928
+          55.2908,
+          25.1958
         ]
       ]
     }
@@ -3791,9 +3791,9 @@
     "location": "Mirdif Community Feeder",
     "zone": "BUSINESS BAY",
     "latitude": 25.2048,
-    "longitude": 55.2908,
-    "installation_year": 2018,
-    "pipe_age": 8,
+    "longitude": 55.2858,
+    "installation_year": 1978,
+    "pipe_age": 48,
     "material": "Concrete",
     "diameter_mm": 400,
     "length_m": 660,
@@ -3811,11 +3811,11 @@
       "type": "LineString",
       "coordinates": [
         [
-          55.2908,
+          55.2858,
           25.2048
         ],
         [
-          55.2958,
+          55.2908,
           25.2078
         ]
       ]
@@ -3829,10 +3829,10 @@
     "city": "Karachi",
     "location": "Khayaban-e-Iqbal & Clifton Block 4",
     "zone": "CLIFTON",
-    "latitude": 24.8457,
-    "longitude": 66.9811,
-    "installation_year": 1974,
-    "pipe_age": 52,
+    "latitude": 24.8487,
+    "longitude": 66.9861,
+    "installation_year": 1979,
+    "pipe_age": 47,
     "material": "Cast Iron",
     "diameter_mm": 250,
     "length_m": 192.5,
@@ -3850,12 +3850,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          66.9811,
-          24.8457
-        ],
-        [
           66.9861,
           24.8487
+        ],
+        [
+          66.9911,
+          24.8517
         ]
       ]
     }
@@ -3869,9 +3869,9 @@
     "location": "Khayaban-e-Shahbaz & 26th St",
     "zone": "DEFENCE",
     "latitude": 24.8607,
-    "longitude": 66.9811,
-    "installation_year": 1978,
-    "pipe_age": 48,
+    "longitude": 66.9861,
+    "installation_year": 1983,
+    "pipe_age": 43,
     "material": "Ductile Iron",
     "diameter_mm": 300,
     "length_m": 235,
@@ -3889,11 +3889,11 @@
       "type": "LineString",
       "coordinates": [
         [
-          66.9811,
+          66.9861,
           24.8607
         ],
         [
-          66.9861,
+          66.9911,
           24.8637
         ]
       ]
@@ -3907,10 +3907,10 @@
     "city": "Karachi",
     "location": "University Rd & NIPA Chowrangi",
     "zone": "GULSHAN-E-IQBAL",
-    "latitude": 24.8757,
-    "longitude": 66.9811,
-    "installation_year": 1982,
-    "pipe_age": 44,
+    "latitude": 24.8727,
+    "longitude": 66.9861,
+    "installation_year": 1987,
+    "pipe_age": 39,
     "material": "PVC",
     "diameter_mm": 350,
     "length_m": 277.5,
@@ -3928,12 +3928,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          66.9811,
-          24.8757
+          66.9861,
+          24.8727
         ],
         [
-          66.9861,
-          24.8787
+          66.9911,
+          24.8757
         ]
       ]
     }
@@ -3946,10 +3946,10 @@
     "city": "Karachi",
     "location": "Manghopir Rd & SITE Industrial Main",
     "zone": "S.I.T.E.",
-    "latitude": 24.8907,
-    "longitude": 66.9811,
-    "installation_year": 1986,
-    "pipe_age": 40,
+    "latitude": 24.8847,
+    "longitude": 66.9861,
+    "installation_year": 1991,
+    "pipe_age": 35,
     "material": "Steel",
     "diameter_mm": 400,
     "length_m": 320,
@@ -3967,12 +3967,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          66.9811,
-          24.8907
+          66.9861,
+          24.8847
         ],
         [
-          66.9861,
-          24.8937
+          66.9911,
+          24.8877
         ]
       ]
     }
@@ -3985,10 +3985,10 @@
     "city": "Karachi",
     "location": "Shahrah-e-Faisal Main Trunk",
     "zone": "CLIFTON",
-    "latitude": 24.8307,
+    "latitude": 24.8367,
     "longitude": 67.0011,
-    "installation_year": 1990,
-    "pipe_age": 36,
+    "installation_year": 1995,
+    "pipe_age": 31,
     "material": "Polyethylene",
     "diameter_mm": 450,
     "length_m": 362.5,
@@ -4007,11 +4007,11 @@
       "coordinates": [
         [
           67.0011,
-          24.8307
+          24.8367
         ],
         [
           67.0061,
-          24.8337
+          24.8397
         ]
       ]
     }
@@ -4024,10 +4024,10 @@
     "city": "Karachi",
     "location": "MA Jinnah Rd Distribution Line",
     "zone": "DEFENCE",
-    "latitude": 24.8457,
+    "latitude": 24.8487,
     "longitude": 67.0011,
-    "installation_year": 1994,
-    "pipe_age": 32,
+    "installation_year": 1999,
+    "pipe_age": 27,
     "material": "Concrete",
     "diameter_mm": 500,
     "length_m": 405,
@@ -4046,11 +4046,11 @@
       "coordinates": [
         [
           67.0011,
-          24.8457
+          24.8487
         ],
         [
           67.0061,
-          24.8487
+          24.8517
         ]
       ]
     }
@@ -4065,8 +4065,8 @@
     "zone": "GULSHAN-E-IQBAL",
     "latitude": 24.8607,
     "longitude": 67.0011,
-    "installation_year": 1998,
-    "pipe_age": 28,
+    "installation_year": 2003,
+    "pipe_age": 23,
     "material": "Cast Iron",
     "diameter_mm": 550,
     "length_m": 447.5,
@@ -4102,10 +4102,10 @@
     "city": "Karachi",
     "location": "Lyari Expressway Crossing Main",
     "zone": "S.I.T.E.",
-    "latitude": 24.8757,
+    "latitude": 24.8727,
     "longitude": 67.0011,
-    "installation_year": 2002,
-    "pipe_age": 24,
+    "installation_year": 2007,
+    "pipe_age": 19,
     "material": "Ductile Iron",
     "diameter_mm": 200,
     "length_m": 490,
@@ -4124,11 +4124,11 @@
       "coordinates": [
         [
           67.0011,
-          24.8757
+          24.8727
         ],
         [
           67.0061,
-          24.8787
+          24.8757
         ]
       ]
     }
@@ -4141,10 +4141,10 @@
     "city": "Karachi",
     "location": "Rashid Minhas Rd Feeder",
     "zone": "CLIFTON",
-    "latitude": 24.8907,
+    "latitude": 24.8847,
     "longitude": 67.0011,
-    "installation_year": 2006,
-    "pipe_age": 20,
+    "installation_year": 2011,
+    "pipe_age": 15,
     "material": "PVC",
     "diameter_mm": 250,
     "length_m": 532.5,
@@ -4163,11 +4163,11 @@
       "coordinates": [
         [
           67.0011,
-          24.8907
+          24.8847
         ],
         [
           67.0061,
-          24.8937
+          24.8877
         ]
       ]
     }
@@ -4180,10 +4180,10 @@
     "city": "Karachi",
     "location": "Gulberg Block 3 Utility Line",
     "zone": "DEFENCE",
-    "latitude": 24.8307,
-    "longitude": 67.0211,
-    "installation_year": 2010,
-    "pipe_age": 16,
+    "latitude": 24.8367,
+    "longitude": 67.0161,
+    "installation_year": 2015,
+    "pipe_age": 11,
     "material": "Steel",
     "diameter_mm": 300,
     "length_m": 575,
@@ -4201,12 +4201,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          67.0211,
-          24.8307
+          67.0161,
+          24.8367
         ],
         [
-          67.0261,
-          24.8337
+          67.0211,
+          24.8397
         ]
       ]
     }
@@ -4219,10 +4219,10 @@
     "city": "Karachi",
     "location": "Nazimabad Chowrangi Mains",
     "zone": "GULSHAN-E-IQBAL",
-    "latitude": 24.8457,
-    "longitude": 67.0211,
-    "installation_year": 2014,
-    "pipe_age": 12,
+    "latitude": 24.8487,
+    "longitude": 67.0161,
+    "installation_year": 2019,
+    "pipe_age": 7,
     "material": "Polyethylene",
     "diameter_mm": 350,
     "length_m": 617.5,
@@ -4240,12 +4240,12 @@
       "type": "LineString",
       "coordinates": [
         [
-          67.0211,
-          24.8457
+          67.0161,
+          24.8487
         ],
         [
-          67.0261,
-          24.8487
+          67.0211,
+          24.8517
         ]
       ]
     }
@@ -4259,9 +4259,9 @@
     "location": "Port Qasim Bulk Supply Pipe",
     "zone": "S.I.T.E.",
     "latitude": 24.8607,
-    "longitude": 67.0211,
-    "installation_year": 2018,
-    "pipe_age": 8,
+    "longitude": 67.0161,
+    "installation_year": 1978,
+    "pipe_age": 48,
     "material": "Concrete",
     "diameter_mm": 400,
     "length_m": 660,
@@ -4279,12 +4279,3132 @@
       "type": "LineString",
       "coordinates": [
         [
-          67.0211,
+          67.0161,
           24.8607
         ],
         [
-          67.0261,
+          67.0211,
           24.8637
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-LHR-001",
+    "pipe_id": "PAK-LHR-001",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Lahore",
+    "location": "Main Blvd & Gulberg III",
+    "zone": "Gulberg",
+    "latitude": 31.5084,
+    "longitude": 74.3437,
+    "installation_year": 1979,
+    "pipe_age": 47,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.3437,
+          31.5084
+        ],
+        [
+          74.3487,
+          31.5114
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-LHR-002",
+    "pipe_id": "PAK-LHR-002",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Lahore",
+    "location": "DHA Phase 5 Commercial Feeder",
+    "zone": "DHA",
+    "latitude": 31.5204,
+    "longitude": 74.3437,
+    "installation_year": 1983,
+    "pipe_age": 43,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.3437,
+          31.5204
+        ],
+        [
+          74.3487,
+          31.5234
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-LHR-003",
+    "pipe_id": "PAK-LHR-003",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Lahore",
+    "location": "Model Town Link Rd Crossing",
+    "zone": "Model Town",
+    "latitude": 31.5324,
+    "longitude": 74.3437,
+    "installation_year": 1987,
+    "pipe_age": 39,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.3437,
+          31.5324
+        ],
+        [
+          74.3487,
+          31.5354
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-LHR-004",
+    "pipe_id": "PAK-LHR-004",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Lahore",
+    "location": "Johar Town Doctor Hospital Feeder",
+    "zone": "Johar Town",
+    "latitude": 31.5444,
+    "longitude": 74.3437,
+    "installation_year": 1991,
+    "pipe_age": 35,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.3437,
+          31.5444
+        ],
+        [
+          74.3487,
+          31.5474
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-LHR-005",
+    "pipe_id": "PAK-LHR-005",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Lahore",
+    "location": "Ferozepur Rd Trunk Main",
+    "zone": "Gulberg",
+    "latitude": 31.4964,
+    "longitude": 74.3587,
+    "installation_year": 1995,
+    "pipe_age": 31,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.3587,
+          31.4964
+        ],
+        [
+          74.3637,
+          31.4994
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-LHR-006",
+    "pipe_id": "PAK-LHR-006",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Lahore",
+    "location": "Canal Bank Rd Distribution Line",
+    "zone": "DHA",
+    "latitude": 31.5084,
+    "longitude": 74.3587,
+    "installation_year": 1999,
+    "pipe_age": 27,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.3587,
+          31.5084
+        ],
+        [
+          74.3637,
+          31.5114
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-LHR-007",
+    "pipe_id": "PAK-LHR-007",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Lahore",
+    "location": "Mall Rd Heritage Water Line",
+    "zone": "Model Town",
+    "latitude": 31.5204,
+    "longitude": 74.3587,
+    "installation_year": 2003,
+    "pipe_age": 23,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.3587,
+          31.5204
+        ],
+        [
+          74.3637,
+          31.5234
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-LHR-008",
+    "pipe_id": "PAK-LHR-008",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Lahore",
+    "location": "Jail Rd Hospital Supply",
+    "zone": "Johar Town",
+    "latitude": 31.5324,
+    "longitude": 74.3587,
+    "installation_year": 2007,
+    "pipe_age": 19,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.3587,
+          31.5324
+        ],
+        [
+          74.3637,
+          31.5354
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-LHR-009",
+    "pipe_id": "PAK-LHR-009",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Lahore",
+    "location": "M.M. Alam Rd Commercial Branch",
+    "zone": "Gulberg",
+    "latitude": 31.5444,
+    "longitude": 74.3587,
+    "installation_year": 2011,
+    "pipe_age": 15,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.3587,
+          31.5444
+        ],
+        [
+          74.3637,
+          31.5474
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-LHR-010",
+    "pipe_id": "PAK-LHR-010",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Lahore",
+    "location": "Thokar Niaz Baig Junction",
+    "zone": "DHA",
+    "latitude": 31.4964,
+    "longitude": 74.3737,
+    "installation_year": 2015,
+    "pipe_age": 11,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.3737,
+          31.4964
+        ],
+        [
+          74.3787,
+          31.4994
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-ISB-001",
+    "pipe_id": "PAK-ISB-001",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "location": "Jinnah Ave & Blue Area Main",
+    "zone": "Blue Area",
+    "latitude": 33.6724,
+    "longitude": 73.0329,
+    "installation_year": 1979,
+    "pipe_age": 47,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0329,
+          33.6724
+        ],
+        [
+          73.0379,
+          33.6754
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-ISB-002",
+    "pipe_id": "PAK-ISB-002",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "location": "F-6 Markaz Commercial Line",
+    "zone": "F-Sectors",
+    "latitude": 33.6844,
+    "longitude": 73.0329,
+    "installation_year": 1983,
+    "pipe_age": 43,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0329,
+          33.6844
+        ],
+        [
+          73.0379,
+          33.6874
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-ISB-003",
+    "pipe_id": "PAK-ISB-003",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "location": "F-7 College Rd Feeder",
+    "zone": "G-Sectors",
+    "latitude": 33.6964,
+    "longitude": 73.0329,
+    "installation_year": 1987,
+    "pipe_age": 39,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0329,
+          33.6964
+        ],
+        [
+          73.0379,
+          33.6994
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-ISB-004",
+    "pipe_id": "PAK-ISB-004",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "location": "G-9 Markaz Karachi Company Line",
+    "zone": "I-9 Industrial Area",
+    "latitude": 33.7084,
+    "longitude": 73.0329,
+    "installation_year": 1991,
+    "pipe_age": 35,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0329,
+          33.7084
+        ],
+        [
+          73.0379,
+          33.7114
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-ISB-005",
+    "pipe_id": "PAK-ISB-005",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "location": "I-9 Industrial Estate Main",
+    "zone": "Blue Area",
+    "latitude": 33.6604,
+    "longitude": 73.0479,
+    "installation_year": 1995,
+    "pipe_age": 31,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0479,
+          33.6604
+        ],
+        [
+          73.0529,
+          33.6634
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-ISB-006",
+    "pipe_id": "PAK-ISB-006",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "location": "Constitution Ave Diplomatic Line",
+    "zone": "F-Sectors",
+    "latitude": 33.6724,
+    "longitude": 73.0479,
+    "installation_year": 1999,
+    "pipe_age": 27,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0479,
+          33.6724
+        ],
+        [
+          73.0529,
+          33.6754
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-ISB-007",
+    "pipe_id": "PAK-ISB-007",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "location": "Kashmir Highway Trunk Main",
+    "zone": "G-Sectors",
+    "latitude": 33.6844,
+    "longitude": 73.0479,
+    "installation_year": 2003,
+    "pipe_age": 23,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0479,
+          33.6844
+        ],
+        [
+          73.0529,
+          33.6874
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-ISB-008",
+    "pipe_id": "PAK-ISB-008",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "location": "Margalla Rd Sector F-8 Feeder",
+    "zone": "I-9 Industrial Area",
+    "latitude": 33.6964,
+    "longitude": 73.0479,
+    "installation_year": 2007,
+    "pipe_age": 19,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0479,
+          33.6964
+        ],
+        [
+          73.0529,
+          33.6994
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-ISB-009",
+    "pipe_id": "PAK-ISB-009",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "location": "G-11 Markaz Distribution Loop",
+    "zone": "Blue Area",
+    "latitude": 33.7084,
+    "longitude": 73.0479,
+    "installation_year": 2011,
+    "pipe_age": 15,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0479,
+          33.7084
+        ],
+        [
+          73.0529,
+          33.7114
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-ISB-010",
+    "pipe_id": "PAK-ISB-010",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "location": "Faizabad Junction Supply Line",
+    "zone": "F-Sectors",
+    "latitude": 33.6604,
+    "longitude": 73.0629,
+    "installation_year": 2015,
+    "pipe_age": 11,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0629,
+          33.6604
+        ],
+        [
+          73.0679,
+          33.6634
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-RWP-001",
+    "pipe_id": "PAK-RWP-001",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Rawalpindi",
+    "location": "Bank Rd & Saddar Cantt",
+    "zone": "Saddar",
+    "latitude": 33.5869,
+    "longitude": 73.0329,
+    "installation_year": 1979,
+    "pipe_age": 47,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0329,
+          33.5869
+        ],
+        [
+          73.0379,
+          33.5899
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-RWP-002",
+    "pipe_id": "PAK-RWP-002",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Rawalpindi",
+    "location": "Commercial Market & Satellite Town",
+    "zone": "Satellite Town",
+    "latitude": 33.5989,
+    "longitude": 73.0329,
+    "installation_year": 1983,
+    "pipe_age": 43,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0329,
+          33.5989
+        ],
+        [
+          73.0379,
+          33.6019
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-RWP-003",
+    "pipe_id": "PAK-RWP-003",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Rawalpindi",
+    "location": "Chaklala Scheme 3 Main",
+    "zone": "Chaklala",
+    "latitude": 33.6109,
+    "longitude": 73.0329,
+    "installation_year": 1987,
+    "pipe_age": 39,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0329,
+          33.6109
+        ],
+        [
+          73.0379,
+          33.6139
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-RWP-004",
+    "pipe_id": "PAK-RWP-004",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Rawalpindi",
+    "location": "Bahria Town Phase 4 Trunk",
+    "zone": "Bahria Town",
+    "latitude": 33.6229,
+    "longitude": 73.0329,
+    "installation_year": 1991,
+    "pipe_age": 35,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0329,
+          33.6229
+        ],
+        [
+          73.0379,
+          33.6259
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-RWP-005",
+    "pipe_id": "PAK-RWP-005",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Rawalpindi",
+    "location": "Murree Rd Water Supply Feeder",
+    "zone": "Saddar",
+    "latitude": 33.5749,
+    "longitude": 73.0479,
+    "installation_year": 1995,
+    "pipe_age": 31,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0479,
+          33.5749
+        ],
+        [
+          73.0529,
+          33.5779
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-RWP-006",
+    "pipe_id": "PAK-RWP-006",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Rawalpindi",
+    "location": "Peshawar Rd Cantt Line",
+    "zone": "Satellite Town",
+    "latitude": 33.5869,
+    "longitude": 73.0479,
+    "installation_year": 1999,
+    "pipe_age": 27,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0479,
+          33.5869
+        ],
+        [
+          73.0529,
+          33.5899
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-RWP-007",
+    "pipe_id": "PAK-RWP-007",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Rawalpindi",
+    "location": "Adiala Rd Sub-surface Main",
+    "zone": "Chaklala",
+    "latitude": 33.5989,
+    "longitude": 73.0479,
+    "installation_year": 2003,
+    "pipe_age": 23,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0479,
+          33.5989
+        ],
+        [
+          73.0529,
+          33.6019
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-RWP-008",
+    "pipe_id": "PAK-RWP-008",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Rawalpindi",
+    "location": "Rawal Road Hospital Feeder",
+    "zone": "Bahria Town",
+    "latitude": 33.6109,
+    "longitude": 73.0479,
+    "installation_year": 2007,
+    "pipe_age": 19,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0479,
+          33.6109
+        ],
+        [
+          73.0529,
+          33.6139
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-RWP-009",
+    "pipe_id": "PAK-RWP-009",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Rawalpindi",
+    "location": "Airport Rd Distribution Line",
+    "zone": "Saddar",
+    "latitude": 33.6229,
+    "longitude": 73.0479,
+    "installation_year": 2011,
+    "pipe_age": 15,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0479,
+          33.6229
+        ],
+        [
+          73.0529,
+          33.6259
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-RWP-010",
+    "pipe_id": "PAK-RWP-010",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Rawalpindi",
+    "location": "GT Road Junction Supply",
+    "zone": "Satellite Town",
+    "latitude": 33.5749,
+    "longitude": 73.0629,
+    "installation_year": 2015,
+    "pipe_age": 11,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0629,
+          33.5749
+        ],
+        [
+          73.0679,
+          33.5779
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-PSH-001",
+    "pipe_id": "PAK-PSH-001",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Peshawar",
+    "location": "Hayatabad Phase 3 Commercial",
+    "zone": "Hayatabad",
+    "latitude": 34.0031,
+    "longitude": 71.5099,
+    "installation_year": 1979,
+    "pipe_age": 47,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5099,
+          34.0031
+        ],
+        [
+          71.5149,
+          34.0061
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-PSH-002",
+    "pipe_id": "PAK-PSH-002",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Peshawar",
+    "location": "University Rd & Khyber Bazaar",
+    "zone": "University Town",
+    "latitude": 34.0151,
+    "longitude": 71.5099,
+    "installation_year": 1983,
+    "pipe_age": 43,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5099,
+          34.0151
+        ],
+        [
+          71.5149,
+          34.0181
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-PSH-003",
+    "pipe_id": "PAK-PSH-003",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Peshawar",
+    "location": "Saddar Road Cantt Line",
+    "zone": "Saddar",
+    "latitude": 34.0271,
+    "longitude": 71.5099,
+    "installation_year": 1987,
+    "pipe_age": 39,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5099,
+          34.0271
+        ],
+        [
+          71.5149,
+          34.0301
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-PSH-004",
+    "pipe_id": "PAK-PSH-004",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Peshawar",
+    "location": "Ring Road Bypass Feeder",
+    "zone": "Ring Road",
+    "latitude": 34.0391,
+    "longitude": 71.5099,
+    "installation_year": 1991,
+    "pipe_age": 35,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5099,
+          34.0391
+        ],
+        [
+          71.5149,
+          34.0421
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-PSH-005",
+    "pipe_id": "PAK-PSH-005",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Peshawar",
+    "location": "Jamrud Rd University Town Main",
+    "zone": "Hayatabad",
+    "latitude": 33.9911,
+    "longitude": 71.5249,
+    "installation_year": 1995,
+    "pipe_age": 31,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5249,
+          33.9911
+        ],
+        [
+          71.5299,
+          33.9941
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-PSH-006",
+    "pipe_id": "PAK-PSH-006",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Peshawar",
+    "location": "GT Road City Gate Pipe",
+    "zone": "University Town",
+    "latitude": 34.0031,
+    "longitude": 71.5249,
+    "installation_year": 1999,
+    "pipe_age": 27,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5249,
+          34.0031
+        ],
+        [
+          71.5299,
+          34.0061
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-PSH-007",
+    "pipe_id": "PAK-PSH-007",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Peshawar",
+    "location": "Karkhano Market Feeder",
+    "zone": "Saddar",
+    "latitude": 34.0151,
+    "longitude": 71.5249,
+    "installation_year": 2003,
+    "pipe_age": 23,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5249,
+          34.0151
+        ],
+        [
+          71.5299,
+          34.0181
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-PSH-008",
+    "pipe_id": "PAK-PSH-008",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Peshawar",
+    "location": "Charsadda Road Supply",
+    "zone": "Ring Road",
+    "latitude": 34.0271,
+    "longitude": 71.5249,
+    "installation_year": 2007,
+    "pipe_age": 19,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5249,
+          34.0271
+        ],
+        [
+          71.5299,
+          34.0301
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-PSH-009",
+    "pipe_id": "PAK-PSH-009",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Peshawar",
+    "location": "Peshawar Cantt Hospital Line",
+    "zone": "Hayatabad",
+    "latitude": 34.0391,
+    "longitude": 71.5249,
+    "installation_year": 2011,
+    "pipe_age": 15,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5249,
+          34.0391
+        ],
+        [
+          71.5299,
+          34.0421
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-PSH-010",
+    "pipe_id": "PAK-PSH-010",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Peshawar",
+    "location": "Kohat Road Distribution Main",
+    "zone": "University Town",
+    "latitude": 33.9911,
+    "longitude": 71.5399,
+    "installation_year": 2015,
+    "pipe_age": 11,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5399,
+          33.9911
+        ],
+        [
+          71.5449,
+          33.9941
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-QTA-001",
+    "pipe_id": "PAK-QTA-001",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Quetta",
+    "location": "Jinnah Town Main Blvd",
+    "zone": "Jinnah Town",
+    "latitude": 30.1678,
+    "longitude": 66.96,
+    "installation_year": 1979,
+    "pipe_age": 47,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.96,
+          30.1678
+        ],
+        [
+          66.965,
+          30.1708
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-QTA-002",
+    "pipe_id": "PAK-QTA-002",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Quetta",
+    "location": "Satellite Town Block B Feeder",
+    "zone": "Satellite Town",
+    "latitude": 30.1798,
+    "longitude": 66.96,
+    "installation_year": 1983,
+    "pipe_age": 43,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.96,
+          30.1798
+        ],
+        [
+          66.965,
+          30.1828
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-QTA-003",
+    "pipe_id": "PAK-QTA-003",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Quetta",
+    "location": "Quetta Cantt Staff Line",
+    "zone": "Cantt",
+    "latitude": 30.1918,
+    "longitude": 66.96,
+    "installation_year": 1987,
+    "pipe_age": 39,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.96,
+          30.1918
+        ],
+        [
+          66.965,
+          30.1948
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-QTA-004",
+    "pipe_id": "PAK-QTA-004",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Quetta",
+    "location": "Sariab Road Trunk Pipe",
+    "zone": "Sariab Road",
+    "latitude": 30.2038,
+    "longitude": 66.96,
+    "installation_year": 1991,
+    "pipe_age": 35,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.96,
+          30.2038
+        ],
+        [
+          66.965,
+          30.2068
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-QTA-005",
+    "pipe_id": "PAK-QTA-005",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Quetta",
+    "location": "Zarghoon Road Feeder",
+    "zone": "Jinnah Town",
+    "latitude": 30.1558,
+    "longitude": 66.975,
+    "installation_year": 1995,
+    "pipe_age": 31,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.975,
+          30.1558
+        ],
+        [
+          66.98,
+          30.1588
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-QTA-006",
+    "pipe_id": "PAK-QTA-006",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Quetta",
+    "location": "Jinnah Road City Centre",
+    "zone": "Satellite Town",
+    "latitude": 30.1678,
+    "longitude": 66.975,
+    "installation_year": 1999,
+    "pipe_age": 27,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.975,
+          30.1678
+        ],
+        [
+          66.98,
+          30.1708
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-QTA-007",
+    "pipe_id": "PAK-QTA-007",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Quetta",
+    "location": "Brewery Road Supply Line",
+    "zone": "Cantt",
+    "latitude": 30.1798,
+    "longitude": 66.975,
+    "installation_year": 2003,
+    "pipe_age": 23,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.975,
+          30.1798
+        ],
+        [
+          66.98,
+          30.1828
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-QTA-008",
+    "pipe_id": "PAK-QTA-008",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Quetta",
+    "location": "Airport Road Grid Line",
+    "zone": "Sariab Road",
+    "latitude": 30.1918,
+    "longitude": 66.975,
+    "installation_year": 2007,
+    "pipe_age": 19,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.975,
+          30.1918
+        ],
+        [
+          66.98,
+          30.1948
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-QTA-009",
+    "pipe_id": "PAK-QTA-009",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Quetta",
+    "location": "Chaman Housing Feeder",
+    "zone": "Jinnah Town",
+    "latitude": 30.2038,
+    "longitude": 66.975,
+    "installation_year": 2011,
+    "pipe_age": 15,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.975,
+          30.2038
+        ],
+        [
+          66.98,
+          30.2068
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-QTA-010",
+    "pipe_id": "PAK-QTA-010",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Quetta",
+    "location": "Alamdar Road Distribution Line",
+    "zone": "Satellite Town",
+    "latitude": 30.1558,
+    "longitude": 66.99,
+    "installation_year": 2015,
+    "pipe_age": 11,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.99,
+          30.1558
+        ],
+        [
+          66.995,
+          30.1588
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-FSD-001",
+    "pipe_id": "PAK-FSD-001",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Faisalabad",
+    "location": "D-Ground Commercial Center",
+    "zone": "D-Ground",
+    "latitude": 31.4384,
+    "longitude": 73.0641,
+    "installation_year": 1979,
+    "pipe_age": 47,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0641,
+          31.4384
+        ],
+        [
+          73.0691,
+          31.4414
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-FSD-002",
+    "pipe_id": "PAK-FSD-002",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Faisalabad",
+    "location": "Peoples Colony No. 1 Main",
+    "zone": "Peoples Colony",
+    "latitude": 31.4504,
+    "longitude": 73.0641,
+    "installation_year": 1983,
+    "pipe_age": 43,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0641,
+          31.4504
+        ],
+        [
+          73.0691,
+          31.4534
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-FSD-003",
+    "pipe_id": "PAK-FSD-003",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Faisalabad",
+    "location": "Jinnah Colony Water Loop",
+    "zone": "Jinnah Colony",
+    "latitude": 31.4624,
+    "longitude": 73.0641,
+    "installation_year": 1987,
+    "pipe_age": 39,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0641,
+          31.4624
+        ],
+        [
+          73.0691,
+          31.4654
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-FSD-004",
+    "pipe_id": "PAK-FSD-004",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Faisalabad",
+    "location": "Faisalabad Industrial Estate Line",
+    "zone": "Industrial Estate",
+    "latitude": 31.4744,
+    "longitude": 73.0641,
+    "installation_year": 1991,
+    "pipe_age": 35,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0641,
+          31.4744
+        ],
+        [
+          73.0691,
+          31.4774
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-FSD-005",
+    "pipe_id": "PAK-FSD-005",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Faisalabad",
+    "location": "Canal Road Feeder Main",
+    "zone": "D-Ground",
+    "latitude": 31.4264,
+    "longitude": 73.0791,
+    "installation_year": 1995,
+    "pipe_age": 31,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0791,
+          31.4264
+        ],
+        [
+          73.0841,
+          31.4294
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-FSD-006",
+    "pipe_id": "PAK-FSD-006",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Faisalabad",
+    "location": "Jhang Road Trunk Line",
+    "zone": "Peoples Colony",
+    "latitude": 31.4384,
+    "longitude": 73.0791,
+    "installation_year": 1999,
+    "pipe_age": 27,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0791,
+          31.4384
+        ],
+        [
+          73.0841,
+          31.4414
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-FSD-007",
+    "pipe_id": "PAK-FSD-007",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Faisalabad",
+    "location": "Sargodha Road Distribution",
+    "zone": "Jinnah Colony",
+    "latitude": 31.4504,
+    "longitude": 73.0791,
+    "installation_year": 2003,
+    "pipe_age": 23,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0791,
+          31.4504
+        ],
+        [
+          73.0841,
+          31.4534
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-FSD-008",
+    "pipe_id": "PAK-FSD-008",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Faisalabad",
+    "location": "Chenab Club Cantt Pipe",
+    "zone": "Industrial Estate",
+    "latitude": 31.4624,
+    "longitude": 73.0791,
+    "installation_year": 2007,
+    "pipe_age": 19,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0791,
+          31.4624
+        ],
+        [
+          73.0841,
+          31.4654
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-FSD-009",
+    "pipe_id": "PAK-FSD-009",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Faisalabad",
+    "location": "Clock Tower City Centre Main",
+    "zone": "D-Ground",
+    "latitude": 31.4744,
+    "longitude": 73.0791,
+    "installation_year": 2011,
+    "pipe_age": 15,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0791,
+          31.4744
+        ],
+        [
+          73.0841,
+          31.4774
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-FSD-010",
+    "pipe_id": "PAK-FSD-010",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Faisalabad",
+    "location": "Samundri Road Branch Line",
+    "zone": "Peoples Colony",
+    "latitude": 31.4264,
+    "longitude": 73.0941,
+    "installation_year": 2015,
+    "pipe_age": 11,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          73.0941,
+          31.4264
+        ],
+        [
+          73.0991,
+          31.4294
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-MUX-001",
+    "pipe_id": "PAK-MUX-001",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Multan",
+    "location": "Multan Cantt Mall Road",
+    "zone": "Cantt",
+    "latitude": 30.1455,
+    "longitude": 71.5099,
+    "installation_year": 1979,
+    "pipe_age": 47,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5099,
+          30.1455
+        ],
+        [
+          71.5149,
+          30.1485
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-MUX-002",
+    "pipe_id": "PAK-MUX-002",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Multan",
+    "location": "Gulgasht Colony Main Blvd",
+    "zone": "Gulgasht",
+    "latitude": 30.1575,
+    "longitude": 71.5099,
+    "installation_year": 1983,
+    "pipe_age": 43,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5099,
+          30.1575
+        ],
+        [
+          71.5149,
+          30.1605
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-MUX-003",
+    "pipe_id": "PAK-MUX-003",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Multan",
+    "location": "Bosan Road University Feeder",
+    "zone": "Bosan Road",
+    "latitude": 30.1695,
+    "longitude": 71.5099,
+    "installation_year": 1987,
+    "pipe_age": 39,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5099,
+          30.1695
+        ],
+        [
+          71.5149,
+          30.1725
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-MUX-004",
+    "pipe_id": "PAK-MUX-004",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Multan",
+    "location": "Shah Rukn-e-Alam Colony Line",
+    "zone": "Shah Rukn-e-Alam",
+    "latitude": 30.1815,
+    "longitude": 71.5099,
+    "installation_year": 1991,
+    "pipe_age": 35,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5099,
+          30.1815
+        ],
+        [
+          71.5149,
+          30.1845
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-MUX-005",
+    "pipe_id": "PAK-MUX-005",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Multan",
+    "location": "Khanewal Road Supply Main",
+    "zone": "Cantt",
+    "latitude": 30.1335,
+    "longitude": 71.5249,
+    "installation_year": 1995,
+    "pipe_age": 31,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5249,
+          30.1335
+        ],
+        [
+          71.5299,
+          30.1365
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-MUX-006",
+    "pipe_id": "PAK-MUX-006",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Multan",
+    "location": "Nishtar Hospital Area Feeder",
+    "zone": "Gulgasht",
+    "latitude": 30.1455,
+    "longitude": 71.5249,
+    "installation_year": 1999,
+    "pipe_age": 27,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5249,
+          30.1455
+        ],
+        [
+          71.5299,
+          30.1485
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-MUX-007",
+    "pipe_id": "PAK-MUX-007",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Multan",
+    "location": "Vehari Road Industrial Line",
+    "zone": "Bosan Road",
+    "latitude": 30.1575,
+    "longitude": 71.5249,
+    "installation_year": 2003,
+    "pipe_age": 23,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5249,
+          30.1575
+        ],
+        [
+          71.5299,
+          30.1605
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-MUX-008",
+    "pipe_id": "PAK-MUX-008",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Multan",
+    "location": "Suraj Miani Road Branch",
+    "zone": "Shah Rukn-e-Alam",
+    "latitude": 30.1695,
+    "longitude": 71.5249,
+    "installation_year": 2007,
+    "pipe_age": 19,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5249,
+          30.1695
+        ],
+        [
+          71.5299,
+          30.1725
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-MUX-009",
+    "pipe_id": "PAK-MUX-009",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Multan",
+    "location": "Chowk Kumharanwala Grid",
+    "zone": "Cantt",
+    "latitude": 30.1815,
+    "longitude": 71.5249,
+    "installation_year": 2011,
+    "pipe_age": 15,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5249,
+          30.1815
+        ],
+        [
+          71.5299,
+          30.1845
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-MUX-010",
+    "pipe_id": "PAK-MUX-010",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Multan",
+    "location": "Old City Heritage Feeder",
+    "zone": "Gulgasht",
+    "latitude": 30.1335,
+    "longitude": 71.5399,
+    "installation_year": 2015,
+    "pipe_age": 11,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.5399,
+          30.1335
+        ],
+        [
+          71.5449,
+          30.1365
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-HYD-001",
+    "pipe_id": "PAK-HYD-001",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Hyderabad",
+    "location": "Latifabad Unit 7 Main Blvd",
+    "zone": "Latifabad",
+    "latitude": 25.384,
+    "longitude": 68.3428,
+    "installation_year": 1979,
+    "pipe_age": 47,
+    "material": "Cast Iron",
+    "diameter_mm": 250,
+    "length_m": 192.5,
+    "max_capacity_lps": 250,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 145,
+    "temperature_c": 19.5,
+    "operational_status": "Active",
+    "inspection_status": "Passed",
+    "risk_score": 11,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3428,
+          25.384
+        ],
+        [
+          68.3478,
+          25.387
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-HYD-002",
+    "pipe_id": "PAK-HYD-002",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Hyderabad",
+    "location": "Qasimabad Auto Bhan Road",
+    "zone": "Qasimabad",
+    "latitude": 25.396,
+    "longitude": 68.3428,
+    "installation_year": 1983,
+    "pipe_age": 43,
+    "material": "Ductile Iron",
+    "diameter_mm": 300,
+    "length_m": 235,
+    "max_capacity_lps": 300,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 170,
+    "temperature_c": 21,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 12,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3428,
+          25.396
+        ],
+        [
+          68.3478,
+          25.399
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-HYD-003",
+    "pipe_id": "PAK-HYD-003",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Hyderabad",
+    "location": "City Centre Tilak Incline",
+    "zone": "City Centre",
+    "latitude": 25.408,
+    "longitude": 68.3428,
+    "installation_year": 1987,
+    "pipe_age": 39,
+    "material": "PVC",
+    "diameter_mm": 350,
+    "length_m": 277.5,
+    "max_capacity_lps": 350,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 195,
+    "temperature_c": 22.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Pending Review",
+    "risk_score": 43,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-04-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3428,
+          25.408
+        ],
+        [
+          68.3478,
+          25.411
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-HYD-004",
+    "pipe_id": "PAK-HYD-004",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Hyderabad",
+    "location": "SITE Industrial Water Trunk",
+    "zone": "SITE",
+    "latitude": 25.42,
+    "longitude": 68.3428,
+    "installation_year": 1991,
+    "pipe_age": 35,
+    "material": "Steel",
+    "diameter_mm": 400,
+    "length_m": 320,
+    "max_capacity_lps": 400,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 220,
+    "temperature_c": 24,
+    "operational_status": "Under Repair",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 74,
+    "risk_level": "High",
+    "last_inspection_date": "2026-05-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3428,
+          25.42
+        ],
+        [
+          68.3478,
+          25.423
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-HYD-005",
+    "pipe_id": "PAK-HYD-005",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Hyderabad",
+    "location": "Jamshoro Road Feeder Line",
+    "zone": "Latifabad",
+    "latitude": 25.372,
+    "longitude": 68.3578,
+    "installation_year": 1995,
+    "pipe_age": 31,
+    "material": "Polyethylene",
+    "diameter_mm": 450,
+    "length_m": 362.5,
+    "max_capacity_lps": 450,
+    "pressure_bar": 3,
+    "flow_rate_lps": 245,
+    "temperature_c": 25.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Passed",
+    "risk_score": 95,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-06-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3578,
+          25.372
+        ],
+        [
+          68.3628,
+          25.375
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-HYD-006",
+    "pipe_id": "PAK-HYD-006",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Hyderabad",
+    "location": "Hyder Chowk Commercial Main",
+    "zone": "Qasimabad",
+    "latitude": 25.384,
+    "longitude": 68.3578,
+    "installation_year": 1999,
+    "pipe_age": 27,
+    "material": "Concrete",
+    "diameter_mm": 500,
+    "length_m": 405,
+    "max_capacity_lps": 500,
+    "pressure_bar": 3.6,
+    "flow_rate_lps": 270,
+    "temperature_c": 27,
+    "operational_status": "Active",
+    "inspection_status": "Scheduled",
+    "risk_score": 16,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-07-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3578,
+          25.384
+        ],
+        [
+          68.3628,
+          25.387
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-HYD-007",
+    "pipe_id": "PAK-HYD-007",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Hyderabad",
+    "location": "Citizen Colony Supply Pipe",
+    "zone": "City Centre",
+    "latitude": 25.396,
+    "longitude": 68.3578,
+    "installation_year": 2003,
+    "pipe_age": 23,
+    "material": "Cast Iron",
+    "diameter_mm": 550,
+    "length_m": 447.5,
+    "max_capacity_lps": 550,
+    "pressure_bar": 4.2,
+    "flow_rate_lps": 295,
+    "temperature_c": 18,
+    "operational_status": "Active",
+    "inspection_status": "Pending Review",
+    "risk_score": 17,
+    "risk_level": "Low",
+    "last_inspection_date": "2026-08-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3578,
+          25.396
+        ],
+        [
+          68.3628,
+          25.399
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-HYD-008",
+    "pipe_id": "PAK-HYD-008",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Hyderabad",
+    "location": "Hala Naka Distribution Line",
+    "zone": "SITE",
+    "latitude": 25.408,
+    "longitude": 68.3578,
+    "installation_year": 2007,
+    "pipe_age": 19,
+    "material": "Ductile Iron",
+    "diameter_mm": 200,
+    "length_m": 490,
+    "max_capacity_lps": 600,
+    "pressure_bar": 4.8,
+    "flow_rate_lps": 320,
+    "temperature_c": 19.5,
+    "operational_status": "Maintenance Required",
+    "inspection_status": "Failed - Action Required",
+    "risk_score": 48,
+    "risk_level": "Medium",
+    "last_inspection_date": "2026-01-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3578,
+          25.408
+        ],
+        [
+          68.3628,
+          25.411
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-HYD-009",
+    "pipe_id": "PAK-HYD-009",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Hyderabad",
+    "location": "Unit 2 Latifabad Branch",
+    "zone": "Latifabad",
+    "latitude": 25.42,
+    "longitude": 68.3578,
+    "installation_year": 2011,
+    "pipe_age": 15,
+    "material": "PVC",
+    "diameter_mm": 250,
+    "length_m": 532.5,
+    "max_capacity_lps": 650,
+    "pressure_bar": 5.4,
+    "flow_rate_lps": 345,
+    "temperature_c": 21,
+    "operational_status": "Under Repair",
+    "inspection_status": "Passed",
+    "risk_score": 79,
+    "risk_level": "High",
+    "last_inspection_date": "2026-02-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3578,
+          25.42
+        ],
+        [
+          68.3628,
+          25.423
+        ]
+      ]
+    }
+  },
+  {
+    "id": "PAK-HYD-010",
+    "pipe_id": "PAK-HYD-010",
+    "countryCode": "PAK",
+    "country": "Pakistan",
+    "city": "Hyderabad",
+    "location": "Wadhu Wah Road Feeder",
+    "zone": "Qasimabad",
+    "latitude": 25.372,
+    "longitude": 68.3728,
+    "installation_year": 2015,
+    "pipe_age": 11,
+    "material": "Steel",
+    "diameter_mm": 300,
+    "length_m": 575,
+    "max_capacity_lps": 700,
+    "pressure_bar": 3,
+    "flow_rate_lps": 370,
+    "temperature_c": 22.5,
+    "operational_status": "Inactive",
+    "inspection_status": "Scheduled",
+    "risk_score": 91,
+    "risk_level": "Critical",
+    "last_inspection_date": "2026-03-15",
+    "dataOrigin": "synthetic_demo",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3728,
+          25.372
+        ],
+        [
+          68.3778,
+          25.375
         ]
       ]
     }

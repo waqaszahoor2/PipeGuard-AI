@@ -9,9 +9,7 @@ import {
   CheckCircle2,
   ClipboardList,
   Droplets,
-  HelpCircle,
   MapPin,
-  ShieldAlert,
   X
 } from "lucide-react";
 
@@ -27,10 +25,10 @@ const STEPS = [
     icon: Activity,
     badge: "Filter & Monitor",
     description:
-      "Filter hydraulic telemetry by country (Canada, USA, UK, Saudi Arabia, UAE, Pakistan), city, zone, status, and risk level.",
+      "Filter hydraulic telemetry by country (Canada, USA, UK, Saudi Arabia, UAE, Pakistan), Pakistani cities (Karachi, Lahore, Islamabad, Rawalpindi, Peshawar, Quetta, Faisalabad, Multan, Hyderabad), zone, status, and risk level.",
     highlights: [
       "Select pressure zones to filter dynamic averages for pressure, flow, and pipe age.",
-      "Identify high-risk segments and critical action items across 110 distribution mains.",
+      "Identify high-risk segments and critical action items across 190 distribution mains.",
       "Review 24-hour diurnal pressure and flow rate replay trends."
     ]
   },
@@ -42,8 +40,8 @@ const STEPS = [
     description:
       "Simulate pressure drops, flow variations, and physical pipe vulnerability parameters to calculate research risk scores.",
     highlights: [
-      "Use one-click baseline scenario presets (Normal, High Friction, Pipe Fracture).",
-      "Load live telemetry from any monitored asset in the 6-country registry.",
+      "Use one-click baseline scenario presets (Normal Baseline, Minor Flow Anomaly, Major Pressure Loss, Aged Cast Iron).",
+      "Load historical replay or synthetic demonstration telemetry from any monitored asset in the 6-country registry.",
       "Generate downloadable anomaly TXT report files for field review."
     ]
   },
@@ -51,11 +49,11 @@ const STEPS = [
     step: 3,
     title: "Geospatial 3D Pipeline Map",
     icon: MapPin,
-    badge: "MapLibre 3D & 2D",
+    badge: "Interactive 3D & 2D",
     description:
       "Explore 3D globe and city network LineStrings color-coded by risk (green=low, amber=medium, orange=high, red=critical).",
     highlights: [
-      "Toggle between 3D Globe View, 2D Flat View, and Risk Heatmap layers.",
+      "Toggle between Interactive 3D Map and 2D Table View.",
       "Fly directly to city networks upon selecting country or city filters.",
       "Automatic WebGL fallback seamlessly switches to 2D Leaflet map if 3D acceleration is unavailable."
     ]
@@ -68,7 +66,7 @@ const STEPS = [
     description:
       "Search asset profiles, test technician field observation workflows, and review model evaluation benchmarks.",
     highlights: [
-      "Auto-select asset details via URL search deep-links (e.g. ?search=PIPE-CAL-1022).",
+      "Auto-select asset details via URL search deep-links (e.g. ?search=PAK-LHR-001).",
       "Synchronize Public, Technician (Tech #402), and Admin demo role modes.",
       "Export CSV asset logs and inspect reproducible model cards and evaluation metrics."
     ]
@@ -178,7 +176,7 @@ export function HowToUseModal({ isOpen, onClose }: HowToUseModalProps) {
             <StepIcon className="h-6 w-6" />
           </div>
           <div>
-            <span className="text-[11px] font-medium tracking-wider uppercase text-cyan-400">
+            <span className="text-xs font-medium tracking-wider uppercase text-cyan-400">
               Step {stepData.step} of {STEPS.length} — {stepData.badge}
             </span>
             <h2 id="how-to-use-title" className="text-xl font-bold text-white">
@@ -202,8 +200,8 @@ export function HowToUseModal({ isOpen, onClose }: HowToUseModalProps) {
             ))}
           </ul>
 
-          <div className="rounded-xl border border-amber-500/30 bg-amber-950/30 p-3 text-[11px] font-normal leading-relaxed text-amber-200">
-            <strong>Research Disclosure:</strong> All findings and risk evaluations are synthetic algorithm estimations. PipeGuard AI does not confirm physical pipeline leakage or real municipal utility damage.
+          <div className="rounded-xl border border-amber-500/30 bg-amber-950/30 p-3 text-xs font-normal leading-relaxed text-amber-200">
+            <strong>Research Disclosure:</strong> All findings and risk evaluations are synthetic algorithm estimations based on historical replay or synthetic demonstration telemetry. PipeGuard AI does not confirm physical pipeline leakage or real municipal utility damage.
           </div>
         </div>
 

@@ -173,6 +173,175 @@ const OTHER_CITIES = [
       "Nazimabad Chowrangi Mains",
       "Port Qasim Bulk Supply Pipe"
     ]
+  },
+  // 8 Additional Pakistani Demonstration Cities
+  {
+    country: "Pakistan",
+    countryCode: "PAK",
+    city: "Lahore",
+    prefix: "PAK-LHR-",
+    baseLat: 31.5204,
+    baseLng: 74.3587,
+    zones: ["Gulberg", "DHA", "Model Town", "Johar Town"],
+    locations: [
+      "Main Blvd & Gulberg III",
+      "DHA Phase 5 Commercial Feeder",
+      "Model Town Link Rd Crossing",
+      "Johar Town Doctor Hospital Feeder",
+      "Ferozepur Rd Trunk Main",
+      "Canal Bank Rd Distribution Line",
+      "Mall Rd Heritage Water Line",
+      "Jail Rd Hospital Supply",
+      "M.M. Alam Rd Commercial Branch",
+      "Thokar Niaz Baig Junction"
+    ]
+  },
+  {
+    country: "Pakistan",
+    countryCode: "PAK",
+    city: "Islamabad",
+    prefix: "PAK-ISB-",
+    baseLat: 33.6844,
+    baseLng: 73.0479,
+    zones: ["Blue Area", "F-Sectors", "G-Sectors", "I-9 Industrial Area"],
+    locations: [
+      "Jinnah Ave & Blue Area Main",
+      "F-6 Markaz Commercial Line",
+      "F-7 College Rd Feeder",
+      "G-9 Markaz Karachi Company Line",
+      "I-9 Industrial Estate Main",
+      "Constitution Ave Diplomatic Line",
+      "Kashmir Highway Trunk Main",
+      "Margalla Rd Sector F-8 Feeder",
+      "G-11 Markaz Distribution Loop",
+      "Faizabad Junction Supply Line"
+    ]
+  },
+  {
+    country: "Pakistan",
+    countryCode: "PAK",
+    city: "Rawalpindi",
+    prefix: "PAK-RWP-",
+    baseLat: 33.5989,
+    baseLng: 73.0479,
+    zones: ["Saddar", "Satellite Town", "Chaklala", "Bahria Town"],
+    locations: [
+      "Bank Rd & Saddar Cantt",
+      "Commercial Market & Satellite Town",
+      "Chaklala Scheme 3 Main",
+      "Bahria Town Phase 4 Trunk",
+      "Murree Rd Water Supply Feeder",
+      "Peshawar Rd Cantt Line",
+      "Adiala Rd Sub-surface Main",
+      "Rawal Road Hospital Feeder",
+      "Airport Rd Distribution Line",
+      "GT Road Junction Supply"
+    ]
+  },
+  {
+    country: "Pakistan",
+    countryCode: "PAK",
+    city: "Peshawar",
+    prefix: "PAK-PSH-",
+    baseLat: 34.0151,
+    baseLng: 71.5249,
+    zones: ["Hayatabad", "University Town", "Saddar", "Ring Road"],
+    locations: [
+      "Hayatabad Phase 3 Commercial",
+      "University Rd & Khyber Bazaar",
+      "Saddar Road Cantt Line",
+      "Ring Road Bypass Feeder",
+      "Jamrud Rd University Town Main",
+      "GT Road City Gate Pipe",
+      "Karkhano Market Feeder",
+      "Charsadda Road Supply",
+      "Peshawar Cantt Hospital Line",
+      "Kohat Road Distribution Main"
+    ]
+  },
+  {
+    country: "Pakistan",
+    countryCode: "PAK",
+    city: "Quetta",
+    prefix: "PAK-QTA-",
+    baseLat: 30.1798,
+    baseLng: 66.9750,
+    zones: ["Jinnah Town", "Satellite Town", "Cantt", "Sariab Road"],
+    locations: [
+      "Jinnah Town Main Blvd",
+      "Satellite Town Block B Feeder",
+      "Quetta Cantt Staff Line",
+      "Sariab Road Trunk Pipe",
+      "Zarghoon Road Feeder",
+      "Jinnah Road City Centre",
+      "Brewery Road Supply Line",
+      "Airport Road Grid Line",
+      "Chaman Housing Feeder",
+      "Alamdar Road Distribution Line"
+    ]
+  },
+  {
+    country: "Pakistan",
+    countryCode: "PAK",
+    city: "Faisalabad",
+    prefix: "PAK-FSD-",
+    baseLat: 31.4504,
+    baseLng: 73.0791,
+    zones: ["D-Ground", "Peoples Colony", "Jinnah Colony", "Industrial Estate"],
+    locations: [
+      "D-Ground Commercial Center",
+      "Peoples Colony No. 1 Main",
+      "Jinnah Colony Water Loop",
+      "Faisalabad Industrial Estate Line",
+      "Canal Road Feeder Main",
+      "Jhang Road Trunk Line",
+      "Sargodha Road Distribution",
+      "Chenab Club Cantt Pipe",
+      "Clock Tower City Centre Main",
+      "Samundri Road Branch Line"
+    ]
+  },
+  {
+    country: "Pakistan",
+    countryCode: "PAK",
+    city: "Multan",
+    prefix: "PAK-MUX-",
+    baseLat: 30.1575,
+    baseLng: 71.5249,
+    zones: ["Cantt", "Gulgasht", "Bosan Road", "Shah Rukn-e-Alam"],
+    locations: [
+      "Multan Cantt Mall Road",
+      "Gulgasht Colony Main Blvd",
+      "Bosan Road University Feeder",
+      "Shah Rukn-e-Alam Colony Line",
+      "Khanewal Road Supply Main",
+      "Nishtar Hospital Area Feeder",
+      "Vehari Road Industrial Line",
+      "Suraj Miani Road Branch",
+      "Chowk Kumharanwala Grid",
+      "Old City Heritage Feeder"
+    ]
+  },
+  {
+    country: "Pakistan",
+    countryCode: "PAK",
+    city: "Hyderabad",
+    prefix: "PAK-HYD-",
+    baseLat: 25.3960,
+    baseLng: 68.3578,
+    zones: ["Latifabad", "Qasimabad", "City Centre", "SITE"],
+    locations: [
+      "Latifabad Unit 7 Main Blvd",
+      "Qasimabad Auto Bhan Road",
+      "City Centre Tilak Incline",
+      "SITE Industrial Water Trunk",
+      "Jamshoro Road Feeder Line",
+      "Hyder Chowk Commercial Main",
+      "Citizen Colony Supply Pipe",
+      "Hala Naka Distribution Line",
+      "Unit 2 Latifabad Branch",
+      "Wadhu Wah Road Feeder"
+    ]
   }
 ];
 
@@ -184,7 +353,7 @@ const INSPECTION_STATUSES = ["Passed", "Scheduled", "Pending Review", "Failed - 
 const allRecords = [];
 
 // Process Calgary
-CALGARY_50.forEach((r, idx) => {
+CALGARY_50.forEach((r) => {
   const lat = r.latitude;
   const lng = r.longitude;
   allRecords.push({
@@ -203,21 +372,22 @@ CALGARY_50.forEach((r, idx) => {
   });
 });
 
-// Process Other 5 Cities
+// Process Other Cities
 OTHER_CITIES.forEach((c) => {
-  for (let i = 1; i <= 12; i++) {
+  const count = c.locations.length;
+  for (let i = 1; i <= count; i++) {
     const numStr = String(i).padStart(3, "0");
     const id = `${c.prefix}${numStr}`;
     const zone = c.zones[(i - 1) % c.zones.length];
     const location = c.locations[i - 1];
     
     // Spread coordinates slightly around city center
-    const latOffset = ((i % 5) - 2) * 0.015;
-    const lngOffset = (Math.floor(i / 5) - 1) * 0.02;
+    const latOffset = ((i % 5) - 2) * 0.012;
+    const lngOffset = (Math.floor(i / 5) - 1) * 0.015;
     const lat = Number((c.baseLat + latOffset).toFixed(4));
     const lng = Number((c.baseLng + lngOffset).toFixed(4));
 
-    const year = 1970 + (i * 4) % 50;
+    const year = 1975 + (i * 4) % 45;
     const age = 2026 - year;
     const material = MATERIALS[(i - 1) % MATERIALS.length];
     const diameter_mm = 200 + ((i * 50) % 400);

@@ -23,7 +23,7 @@ interface MapLibreMapClientProps {
   onSelectPipe: (pipe: PipelineAsset) => void;
   countryFilter?: string;
   cityFilter?: string;
-  onEngineChange?: (engine: "MAPLIBRE GL 3D" | "2D Map Fallback") => void;
+  onEngineChange?: (engine: "Interactive 3D Map" | "2D Map Fallback") => void;
 }
 
 const CITY_COORDINATES: Record<string, [number, number]> = {
@@ -32,7 +32,15 @@ const CITY_COORDINATES: Record<string, [number, number]> = {
   Birmingham: [-1.8904, 52.4862],
   Riyadh: [46.6753, 24.7136],
   Dubai: [55.2708, 25.2048],
-  Karachi: [67.0011, 24.8607]
+  Karachi: [67.0011, 24.8607],
+  Lahore: [74.3587, 31.5204],
+  Islamabad: [73.0479, 33.6844],
+  Rawalpindi: [73.0479, 33.5989],
+  Peshawar: [71.5249, 34.0151],
+  Quetta: [66.9750, 30.1798],
+  Faisalabad: [73.0791, 31.4504],
+  Multan: [71.5249, 30.1575],
+  Hyderabad: [68.3578, 25.3960]
 };
 
 const COUNTRY_COORDINATES: Record<string, [number, number]> = {
@@ -41,7 +49,7 @@ const COUNTRY_COORDINATES: Record<string, [number, number]> = {
   "United Kingdom": [-1.8904, 52.4862],
   "Saudi Arabia": [46.6753, 24.7136],
   UAE: [55.2708, 25.2048],
-  Pakistan: [67.0011, 24.8607]
+  Pakistan: [69.3451, 30.3753]
 };
 
 function checkWebGLSupport(): boolean {
@@ -113,7 +121,7 @@ export default function MapLibreMapClient({
     if (!webGlSupported || mapError) {
       onEngineChange?.("2D Map Fallback");
     } else if (mapReady) {
-      onEngineChange?.("MAPLIBRE GL 3D");
+      onEngineChange?.("Interactive 3D Map");
     }
   }, [webGlSupported, mapError, mapReady, onEngineChange]);
 

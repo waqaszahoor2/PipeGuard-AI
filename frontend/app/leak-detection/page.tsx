@@ -278,10 +278,10 @@ All physical actions require technician verification.
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-black tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+          <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-50 sm:text-3xl">
             Pipeline Leak & Anomaly Calculator
           </h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+          <p className="mt-1 text-sm font-normal text-slate-600 dark:text-slate-300">
             Simulate operating pressure drops, flow variations, and physical pipe attributes to compute vulnerability metrics.
           </p>
         </div>
@@ -291,7 +291,7 @@ All physical actions require technician verification.
       {/* Load Monitored Asset Selector & Preset Buttons */}
       <section className="card p-4 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2 text-xs font-extrabold text-slate-700 dark:text-slate-300">
+          <div className="flex items-center gap-2 text-xs font-medium text-slate-700 dark:text-slate-300">
             <span>Load Telemetry From Monitored Asset:</span>
           </div>
 

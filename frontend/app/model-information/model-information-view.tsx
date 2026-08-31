@@ -107,8 +107,8 @@ export function ModelInformationView({ initialEvaluation, initialError }: ModelI
       <section className="rounded-2xl border border-rose-300 bg-rose-500/10 p-5 text-rose-950 dark:border-rose-900/60 dark:bg-rose-950/40 dark:text-rose-200">
         <div className="flex items-start gap-4">
           <ShieldAlert className="mt-0.5 h-6 w-6 shrink-0 text-rose-600 dark:text-rose-400" />
-          <div className="text-xs leading-relaxed font-semibold space-y-2">
-            <h3 className="text-sm font-black block">MODEL STATUS: RESEARCH PROTOTYPE / NOT APPROVED FOR OPERATIONAL USE</h3>
+          <div className="text-xs leading-relaxed font-normal space-y-2">
+            <h3 className="text-sm font-bold block">MODEL STATUS: RESEARCH PROTOTYPE / NOT APPROVED FOR OPERATIONAL USE</h3>
             <p>
               This machine learning pipeline is designed solely for research evaluation and benchmarking against municipal hydraulic datasets. It is NOT certified for autonomous emergency dispatch, valve shutoff, or unverified field decisions.
             </p>
@@ -119,10 +119,10 @@ export function ModelInformationView({ initialEvaluation, initialError }: ModelI
       {/* Page Header */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-black tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+          <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-50 sm:text-3xl">
             Machine Learning Model Card & Evaluation
           </h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+          <p className="mt-1 text-sm font-normal text-slate-600 dark:text-slate-300">
             Reproducible specifications, event-aware temporal splitting methodology, and baseline comparisons.
           </p>
         </div>

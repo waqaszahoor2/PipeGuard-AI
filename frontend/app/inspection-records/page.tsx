@@ -239,10 +239,10 @@ export default function InspectionRecordsPage() {
       >
         <div className="flex items-start gap-3">
           <FileText className="mt-0.5 h-5 w-5 shrink-0 text-blue-600 dark:text-cyan-300" />
-          <div className="space-y-1 text-xs leading-relaxed font-semibold">
+          <div className="space-y-1 text-xs leading-relaxed font-normal">
             <h3
               id="synthetic-inspection-heading"
-              className="text-sm font-black text-blue-950 dark:text-blue-100"
+              className="text-sm font-bold text-blue-950 dark:text-blue-100"
             >
               Synthetic Demonstration Inspection Workflows
             </h3>
@@ -257,17 +257,17 @@ export default function InspectionRecordsPage() {
       <div className="space-y-3 print:hidden">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <h2 className="text-2xl font-black tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+            <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-50 sm:text-3xl">
               Field Inspection Workflows
             </h2>
-            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+            <p className="mt-1 text-sm font-normal text-slate-600 dark:text-slate-300">
               Technician field observations, approval queues, and maintenance verification records.
             </p>
           </div>
 
           {/* Role Selector Buttons */}
           <div className="flex items-center gap-2">
-            <label htmlFor="role-mode-selector" className="text-xs font-bold text-slate-500">
+            <label htmlFor="role-mode-selector" className="text-xs font-medium text-slate-700 dark:text-slate-300">
               Active Role Mode:
             </label>
             <div id="role-mode-selector" className="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-1 dark:border-slate-700 dark:bg-slate-800">
