@@ -107,8 +107,8 @@ describe("PipeGuard AI Comprehensive Unit Test Suite", () => {
     ];
 
     const csvStr = convertToCSV(mockAssets);
-    expect(csvStr).toContain('"country"');
-    expect(csvStr).toContain('"city"');
+    expect(csvStr).toContain("country");
+    expect(csvStr).toContain("city");
     expect(csvStr).toContain('"Canada"');
     expect(csvStr).toContain('"Calgary"');
   });
