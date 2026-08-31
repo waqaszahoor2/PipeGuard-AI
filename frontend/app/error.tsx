@@ -23,8 +23,8 @@ export default function ErrorPage({
         <span className="mt-4 inline-block text-xs font-extrabold tracking-wider text-rose-600 dark:text-rose-400">
           APPLICATION ERROR
         </span>
-        <h2 className="mt-2 text-3xl font-black text-slate-900 dark:text-white">Something went wrong</h2>
-        <p className="mt-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400">
+        <h2 className="mt-2 text-3xl font-bold text-slate-900 dark:text-white">Something went wrong</h2>
+        <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
           An error occurred while rendering this page or fetching telemetry data.
         </p>
         {error?.message && (

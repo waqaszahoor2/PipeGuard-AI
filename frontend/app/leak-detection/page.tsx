@@ -265,7 +265,7 @@ All physical actions require technician verification.
           <div className="space-y-1 text-xs leading-relaxed font-semibold">
             <h3
               id="research-prototype-heading"
-              className="text-sm font-black text-amber-950 dark:text-amber-100"
+              className="text-sm font-bold text-amber-950 dark:text-amber-100"
             >
               Demonstration & Research Prototype Mode
             </h3>
@@ -393,7 +393,7 @@ All physical actions require technician verification.
       <div className="grid gap-6 lg:grid-cols-2">
         {/* Form Inputs */}
         <section className="card p-6 space-y-5">
-          <h3 className="text-lg font-black text-slate-900 dark:text-white">Telemetry & Asset Parameters</h3>
+          <h3 className="text-lg font-semibold text-slate-900 dark:text-white">Telemetry & Asset Parameters</h3>
 
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
@@ -533,7 +533,7 @@ All physical actions require technician verification.
         {/* Evaluation Output Section */}
         <section className="card p-6 flex flex-col justify-between">
           <div>
-            <h3 className="text-lg font-black text-slate-900 dark:text-white">Anomaly Analysis Output</h3>
+            <h3 className="text-lg font-semibold text-slate-900 dark:text-white">Anomaly Analysis Output</h3>
 
             {result ? (
               <div className="mt-5 space-y-5">
@@ -550,11 +550,11 @@ All physical actions require technician verification.
                   }`}
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-600 dark:text-slate-300">
+                    <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
                       Calculated Risk Index
                     </span>
                     <span
-                      className={`inline-flex items-center rounded-lg px-2.5 py-1 text-xs font-black ${
+                      className={`inline-flex items-center rounded-lg px-2.5 py-1 text-xs font-semibold ${
                         result.riskLevel === "Critical"
                           ? "bg-rose-600 text-white"
                           : result.riskLevel === "High"
@@ -569,10 +569,10 @@ All physical actions require technician verification.
                   </div>
 
                   <div className="mt-3 flex items-baseline gap-2">
-                    <span className="text-4xl font-black text-slate-900 dark:text-white">
+                    <span className="text-4xl font-bold text-slate-900 dark:text-white">
                       {result.riskScore}
                     </span>
-                    <span className="text-sm font-bold text-slate-500">/ 100</span>
+                    <span className="text-sm font-semibold text-slate-600 dark:text-slate-300">/ 100</span>
                   </div>
 
                   <div className="mt-3 h-3 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">

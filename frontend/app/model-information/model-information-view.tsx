@@ -160,40 +160,43 @@ export function ModelInformationView({ initialEvaluation, initialError }: ModelI
           {/* Model Overview Summary */}
           <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <div className="card p-4">
-              <div className="text-xs font-bold text-slate-500">Model Version</div>
-              <div className="mt-1 text-lg font-black text-slate-900 dark:text-white">{data.modelVersion}</div>
+              <div className="text-xs font-medium text-slate-600 dark:text-slate-300">Model Version</div>
+              <div className="mt-1 text-lg font-bold text-slate-900 dark:text-white">{data.modelVersion}</div>
               <div className="mt-1 text-[11px] text-blue-600 dark:text-cyan-300">Commit SHA: {data.gitCommitSha}</div>
             </div>
             <div className="card p-4">
-              <div className="text-xs font-bold text-slate-500">Splitting Protocol</div>
-              <div className="mt-1 text-lg font-black text-slate-900 dark:text-white">{data.eventGroupingMethod}</div>
+              <div className="text-xs font-medium text-slate-600 dark:text-slate-300">Splitting Protocol</div>
+              <div className="mt-1 text-lg font-bold text-slate-900 dark:text-white">{data.eventGroupingMethod}</div>
               <div className="mt-1 text-[11px] text-emerald-600 dark:text-emerald-400">Events: {data.trainEventCount} train / {data.testEventCount} test</div>
             </div>
             <div className="card p-4">
-              <div className="text-xs font-bold text-slate-500">PR-AUC Score</div>
-              <div className="mt-1 text-lg font-black text-slate-900 dark:text-white">{data.metrics.prAuc}</div>
+              <div className="text-xs font-medium text-slate-600 dark:text-slate-300">PR-AUC Score</div>
+              <div className="mt-1 text-lg font-bold text-slate-900 dark:text-white">{data.metrics.prAuc}</div>
               <div className="mt-1 text-[11px] text-amber-600 dark:text-amber-400">Source: {data.sourceDataset}</div>
             </div>
             <div className="card p-4">
-              <div className="text-xs font-bold text-slate-500">False Alarms Rate</div>
-              <div className="mt-1 text-lg font-black text-slate-900 dark:text-white">{data.metrics.falseAlarmsPerDay} / day</div>
+              <div className="text-xs font-medium text-slate-600 dark:text-slate-300">False Alarms Rate</div>
+              <div className="mt-1 text-lg font-bold text-slate-900 dark:text-white">{data.metrics.falseAlarmsPerDay} / day</div>
               <div className="mt-1 text-[11px] text-cyan-600 dark:text-cyan-300">Detection Delay: {data.metrics.detectionDelayHours} hrs</div>
             </div>
           </section>
 
           {/* Metadata Provenance Box */}
           <section className="card p-4 text-xs font-mono grid gap-2 sm:grid-cols-2 lg:grid-cols-4 bg-slate-50 dark:bg-slate-950/60">
-            <div>
-              <span className="text-slate-500">Dataset Hash:</span> <span className="font-bold text-blue-600 dark:text-cyan-300">{data.datasetHash.slice(0, 12)}...</span>
+            <div className="col-span-2 sm:col-span-4 lg:col-span-2">
+              <span className="text-slate-600 dark:text-slate-300">Dataset Hash:</span>{" "}
+              <span className="font-mono font-semibold text-blue-600 dark:text-cyan-300 select-all" data-testid="dataset-hash">
+                {data.datasetHash.startsWith("SHA-256: ") ? data.datasetHash : `SHA-256: ${data.datasetHash}`}
+              </span>
             </div>
             <div>
-              <span className="text-slate-500">Dataset Version:</span> <span className="font-bold">{data.datasetVersion}</span>
+              <span className="text-slate-600 dark:text-slate-300">Dataset Version:</span> <span className="font-bold text-slate-900 dark:text-white">{data.datasetVersion}</span>
             </div>
             <div>
-              <span className="text-slate-500">Training Date:</span> <span className="font-bold">{new Date(data.trainingDate).toLocaleDateString()}</span>
+              <span className="text-slate-600 dark:text-slate-300">Training Date:</span> <span className="font-bold text-slate-900 dark:text-white">{new Date(data.trainingDate).toLocaleDateString()}</span>
             </div>
             <div>
-              <span className="text-slate-500">Random Seed:</span> <span className="font-bold">{data.randomSeed}</span>
+              <span className="text-slate-600 dark:text-slate-300">Random Seed:</span> <span className="font-bold text-slate-900 dark:text-white">{data.randomSeed}</span>
             </div>
           </section>
 
@@ -262,7 +265,7 @@ export function ModelInformationView({ initialEvaluation, initialError }: ModelI
 
           {/* Dataset Splitting & Event Leakage Prevention */}
           <section className="card p-6 space-y-4">
-            <h3 className="text-lg font-black text-slate-900 dark:text-white">
+            <h3 className="text-lg font-semibold text-slate-900 dark:text-white">
               Event-Aware Temporal Splitting Protocol
             </h3>
             <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
@@ -295,7 +298,7 @@ export function ModelInformationView({ initialEvaluation, initialError }: ModelI
 
           {/* Model Benchmark Table */}
           <section className="card p-5">
-            <h3 className="text-lg font-black text-slate-900 dark:text-white">Comprehensive Model Benchmark</h3>
+            <h3 className="text-lg font-semibold text-slate-900 dark:text-white">Comprehensive Model Benchmark</h3>
             <p className="text-xs text-slate-500 mb-4">Evaluated on holdout event test split</p>
 
             <div className="overflow-x-auto">

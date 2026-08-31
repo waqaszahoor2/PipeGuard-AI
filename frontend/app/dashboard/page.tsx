@@ -362,27 +362,27 @@ export default function DashboardPage() {
       {/* Secondary Metrics Strip */}
       <section className="grid gap-4 sm:grid-cols-3">
         <div className="card p-4">
-          <div className="text-xs font-bold text-slate-500 dark:text-slate-400">Average System Pressure</div>
-          <div className="mt-2 text-2xl font-black text-slate-900 dark:text-white">
-            {summary.avgPressure} <span className="text-sm font-semibold text-slate-500">bar</span>
+          <div className="text-xs font-medium text-slate-600 dark:text-slate-300">Average System Pressure</div>
+          <div className="mt-2 text-2xl font-bold text-slate-900 dark:text-white">
+            {summary.avgPressure} <span className="text-sm font-semibold text-slate-600 dark:text-slate-300">bar</span>
           </div>
-          <p className="mt-1 text-xs text-slate-400">Baseline target: 3.5 - 5.5 bar</p>
+          <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">Baseline target: 3.5 - 5.5 bar</p>
         </div>
 
         <div className="card p-4">
-          <div className="text-xs font-bold text-slate-500 dark:text-slate-400">Average Flow Rate</div>
-          <div className="mt-2 text-2xl font-black text-slate-900 dark:text-white">
-            {summary.avgFlow} <span className="text-sm font-semibold text-slate-500">L/s</span>
+          <div className="text-xs font-medium text-slate-600 dark:text-slate-300">Average Flow Rate</div>
+          <div className="mt-2 text-2xl font-bold text-slate-900 dark:text-white">
+            {summary.avgFlow} <span className="text-sm font-semibold text-slate-600 dark:text-slate-300">L/s</span>
           </div>
-          <p className="mt-1 text-xs text-slate-400">Diurnal variance ± 15%</p>
+          <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">Diurnal variance ± 15%</p>
         </div>
 
         <div className="card p-4">
-          <div className="text-xs font-bold text-slate-500 dark:text-slate-400">Maintenance & Repair</div>
-          <div className="mt-2 text-2xl font-black text-amber-600 dark:text-amber-400">
-            {summary.maintenanceRequired} <span className="text-sm font-semibold text-slate-500">pipes</span>
+          <div className="text-xs font-medium text-slate-600 dark:text-slate-300">Maintenance & Repair</div>
+          <div className="mt-2 text-2xl font-bold text-amber-600 dark:text-amber-400">
+            {summary.maintenanceRequired} <span className="text-sm font-semibold text-slate-600 dark:text-slate-300">pipes</span>
           </div>
-          <p className="mt-1 text-xs text-slate-400">Active work orders open</p>
+          <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">Active work orders open</p>
         </div>
       </section>
 
@@ -556,8 +556,8 @@ export default function DashboardPage() {
       <section className="card p-5">
         <div className="flex items-center justify-between border-b border-slate-200 pb-4 dark:border-slate-700">
           <div>
-            <h3 className="text-lg font-black text-slate-900 dark:text-white">Priority High-Risk Alerts</h3>
-            <p className="text-xs text-slate-500 font-medium">Synthetic Demonstration Findings</p>
+            <h3 className="text-lg font-semibold text-slate-900 dark:text-white">Priority High-Risk Alerts</h3>
+            <p className="text-xs text-slate-600 dark:text-slate-300 font-medium">Synthetic Demonstration Findings</p>
           </div>
           <a
             href="/pipe-information"
@@ -571,12 +571,12 @@ export default function DashboardPage() {
           <table className="w-full text-left text-xs">
             <thead className="bg-slate-100 dark:bg-slate-800">
               <tr>
-                <th className="p-3 font-extrabold">Pipe ID</th>
-                <th className="p-3 font-extrabold">Location</th>
-                <th className="p-3 font-extrabold">Zone</th>
-                <th className="p-3 font-extrabold">Pressure</th>
-                <th className="p-3 font-extrabold">Risk Level</th>
-                <th className="p-3 font-extrabold">Operational Status</th>
+                <th className="p-3 font-semibold">Pipe ID</th>
+                <th className="p-3 font-semibold">Location</th>
+                <th className="p-3 font-semibold">Zone</th>
+                <th className="p-3 font-semibold">Pressure</th>
+                <th className="p-3 font-semibold">Risk Level</th>
+                <th className="p-3 font-semibold">Operational Status</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200 dark:divide-slate-700/60">
@@ -588,7 +588,7 @@ export default function DashboardPage() {
                   <td className="p-3 font-mono">{(pipe.pressure_bar ?? pipe.pressureBar)?.toFixed(1)} bar</td>
                   <td className="p-3">
                     <span
-                      className={`inline-flex items-center rounded-md px-2 py-0.5 text-[10px] font-black ${
+                      className={`inline-flex items-center rounded-md px-2 py-0.5 text-[10px] font-semibold ${
                         pipe.risk_level === "Critical" || pipe.riskLevel === "critical"
                           ? "bg-rose-100 text-rose-800 dark:bg-rose-950 dark:text-rose-200"
                           : "bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-200"

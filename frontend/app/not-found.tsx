@@ -11,8 +11,8 @@ export default function NotFound() {
         <span className="mt-4 inline-block text-xs font-extrabold tracking-wider text-blue-600 dark:text-cyan-300">
           404 ERROR
         </span>
-        <h2 className="mt-2 text-3xl font-black text-slate-900 dark:text-white">Page Not Found</h2>
-        <p className="mt-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400">
+        <h2 className="mt-2 text-3xl font-bold text-slate-900 dark:text-white">Page Not Found</h2>
+        <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
           The requested PipeGuard AI route or asset record could not be located.
         </p>
 

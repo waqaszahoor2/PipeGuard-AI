@@ -531,16 +531,16 @@ export default function InspectionRecordsPage() {
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
                 <div className="flex items-center gap-3">
-                  <span className="font-mono text-sm font-black text-blue-600 dark:text-cyan-300">
+                  <span className="font-mono text-sm font-bold text-blue-600 dark:text-cyan-300">
                     {record.id}
                   </span>
                   <span className="font-mono text-xs font-bold text-slate-500">{record.pipe_id}</span>
-                  <span className="text-xs font-extrabold text-slate-700 dark:text-slate-300">{record.zone}</span>
-                  <span className="inline-flex items-center rounded-full border border-blue-200 bg-blue-50 px-2 py-0.5 text-[10px] font-extrabold text-blue-700 dark:border-blue-800 dark:bg-blue-950 dark:text-cyan-300">
+                  <span className="text-xs font-semibold text-slate-700 dark:text-slate-300">{record.zone}</span>
+                  <span className="inline-flex items-center rounded-full border border-blue-200 bg-blue-50 px-2 py-0.5 text-[10px] font-semibold text-blue-700 dark:border-blue-800 dark:bg-blue-950 dark:text-cyan-300">
                     Synthetic Demo Record
                   </span>
                 </div>
-                <h3 className="mt-1 text-base font-extrabold text-slate-900 dark:text-white">
+                <h3 className="mt-1 text-base font-semibold text-slate-900 dark:text-white">
                   {record.location}
                 </h3>
               </div>
@@ -548,7 +548,7 @@ export default function InspectionRecordsPage() {
               {/* Status Badge */}
               <div className="flex items-center gap-2">
                 <span
-                  className={`inline-flex items-center rounded-lg px-3 py-1 text-xs font-black ${
+                  className={`inline-flex items-center rounded-lg px-3 py-1 text-xs font-semibold ${
                     record.status === "Confirmed Issue"
                       ? "bg-rose-100 text-rose-800 dark:bg-rose-950 dark:text-rose-200"
                       : record.status === "Repair Scheduled"

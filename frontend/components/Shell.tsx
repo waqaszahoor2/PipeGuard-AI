@@ -156,12 +156,12 @@ export function Shell({ children }: { children: ReactNode }) {
               <Menu />
             </button>
             <div className="min-w-0 flex-1">
-              <h1 className="truncate text-xl font-black tracking-tight sm:text-2xl">{current}</h1>
+              <h1 className="truncate text-xl font-bold tracking-tight sm:text-2xl">{current}</h1>
             </div>
 
             {/* Demo Role Switcher Selector */}
             <div className="hidden md:flex items-center gap-2">
-              <span className="text-xs font-bold text-slate-400">Demo Role:</span>
+              <span className="text-xs font-medium text-slate-600 dark:text-slate-300">Demo Role:</span>
               <select
                 className="rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-xs font-extrabold text-slate-800 min-h-[44px] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
                 value={role}

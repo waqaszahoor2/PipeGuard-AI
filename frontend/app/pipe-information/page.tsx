@@ -368,7 +368,7 @@ function PipeInformationContent() {
                             <td className="p-3 font-mono">{(row.pressure_bar || row.pressureBar)?.toFixed(1)} bar</td>
                             <td className="p-3">
                               <span
-                                className={`inline-flex items-center rounded-md px-2 py-0.5 text-[10px] font-black ${
+                                className={`inline-flex items-center rounded-md px-2 py-0.5 text-[10px] font-semibold ${
                                   rLevel === "Critical"
                                     ? "bg-rose-100 text-rose-800 dark:bg-rose-950 dark:text-rose-200"
                                     : rLevel === "High"
@@ -415,11 +415,11 @@ function PipeInformationContent() {
 
           {/* Details Drawer / Inspector Panel */}
           <aside className="card p-5">
-            <h3 className="text-lg font-black text-slate-900 dark:text-white">Pipeline Detail Inspector</h3>
+            <h3 className="text-lg font-bold text-slate-900 dark:text-white">Pipeline Detail Inspector</h3>
             {activeSelectedPipe ? (
               <div className="mt-4 space-y-4">
                 <div className="rounded-xl bg-slate-100 p-4 dark:bg-slate-800/80">
-                  <div className="font-mono text-sm font-black text-blue-600 dark:text-cyan-300">
+                  <div className="font-mono text-sm font-bold text-blue-600 dark:text-cyan-300">
                     {activeSelectedPipe.pipe_id || activeSelectedPipe.id}
                   </div>
                   <div className="mt-1 text-xs font-semibold text-slate-600 dark:text-slate-300">
@@ -493,7 +493,7 @@ function PipeInformationContent() {
                 <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-800/40">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-bold text-slate-500">Research Risk Index</span>
-                    <span className="text-sm font-black text-slate-900 dark:text-white">
+                    <span className="text-sm font-bold text-slate-900 dark:text-white">
                       {activeSelectedPipe.risk_score || activeSelectedPipe.riskScore} / 100 ({activeSelectedPipe.risk_level || activeSelectedPipe.riskLevel})
                     </span>
                   </div>
