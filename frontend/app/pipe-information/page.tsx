@@ -135,14 +135,13 @@ function PipeInformationContent() {
             {records.length} Demo Assets
           </span>
 
-          <button
-            type="button"
-            onClick={handleExportCSV}
-            disabled={filteredRecords.length === 0}
+          <a
+            href="/api/export/assets-csv"
+            download={`pipeguard_assets_${new Date().toISOString().split("T")[0]}.csv`}
             className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-xs font-semibold text-white shadow-md hover:bg-blue-700 disabled:opacity-50 min-h-[44px]"
           >
             <Download className="h-4 w-4" /> Download CSV ({filteredRecords.length})
-          </button>
+          </a>
         </div>
       </div>
 

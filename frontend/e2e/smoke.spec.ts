@@ -55,38 +55,48 @@ test.describe("PipeGuard AI Production Audit & Verification Suite", () => {
     await expect(page.locator("body")).toContainText("Tech #402");
   });
 
-  test("7. Asset Directory CSV download triggers file export button handler", async ({ page }) => {
+  test("7. Asset Directory CSV download triggers real Playwright download event", async ({ page }) => {
     await page.goto("/pipe-information");
-    const downloadBtn = page.getByRole("button", { name: /Download CSV/i });
+    const downloadBtn = page.getByRole("link", { name: /Download CSV/i });
     await expect(downloadBtn).toBeVisible();
+
+    const downloadPromise = page.waitForEvent("download");
     await downloadBtn.click();
+    const download = await downloadPromise;
+    expect(await download.failure()).toBeNull();
   });
 
-  test("8. Inspection Records CSV download triggers file export button handler", async ({ page }) => {
+  test("8. Inspection Records CSV download triggers real Playwright download event", async ({ page }) => {
     await page.goto("/inspection-records");
-    const exportBtn = page.getByRole("button", { name: /Export CSV/i }).first();
+    const exportBtn = page.getByRole("link", { name: /Export CSV/i }).first();
     await expect(exportBtn).toBeVisible();
+
+    const downloadPromise = page.waitForEvent("download");
     await exportBtn.click();
+    const download = await downloadPromise;
+    expect(await download.failure()).toBeNull();
   });
 
-  test("9. Leak Risk TXT report download triggers file export button handler", async ({ page }) => {
+  test("9. Leak Risk TXT report download triggers real Playwright download event", async ({ page }) => {
     await page.goto("/leak-detection");
-    const calcBtn = page.getByRole("button", { name: /Calculate Risk Score/i });
-    await expect(calcBtn).toBeVisible();
-    await calcBtn.click({ force: true });
+    const reportBtn = page.getByRole("link", { name: /Download Report \(\.txt\)/i }).first();
+    await expect(reportBtn).toBeVisible();
 
-    await page.waitForTimeout(1000);
-    const reportBtn = page.getByRole("button", { name: /Download Report \(\.txt\)/i });
-    if (await reportBtn.isVisible()) {
-      await reportBtn.click();
-    }
+    const downloadPromise = page.waitForEvent("download");
+    await reportBtn.click();
+    const download = await downloadPromise;
+    expect(await download.failure()).toBeNull();
   });
 
-  test("10. Model Evaluation Artifact download triggers JSON file export button handler", async ({ page }) => {
+  test("10. Model Evaluation Artifact download triggers real Playwright download event", async ({ page }) => {
     await page.goto("/model-information");
-    const artifactBtn = page.getByRole("button", { name: /Download Evaluation Artifact/i });
+    const artifactBtn = page.getByRole("link", { name: /Download Evaluation Artifact/i });
     await expect(artifactBtn).toBeVisible();
+
+    const downloadPromise = page.waitForEvent("download");
     await artifactBtn.click();
+    const download = await downloadPromise;
+    expect(await download.failure()).toBeNull();
   });
 
   AUDIT_VIEWPORTS.forEach((vp) => {

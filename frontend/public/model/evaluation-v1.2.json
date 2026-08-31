@@ -1,7 +1,7 @@
 {
   "modelVersion": "v1.2.0",
   "datasetVersion": "v1.0-battledim",
-  "datasetHash": "a8f9e2b1c4d3e5f67890123456789abcdef",
+  "datasetHash": "SHA-256: 302d685b8b88e044ff4708cb33c1176f617173514194ca84ab20ec50424718ce",
   "sourceDataset": "BattLeDIM 2020 Leakage Detection Benchmark",
   "trainingDate": "2026-08-01T12:00:00Z",
   "gitCommitSha": "c4234d2",

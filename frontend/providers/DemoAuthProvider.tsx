@@ -68,7 +68,7 @@ export function DemoAuthProvider({ children }: { children: React.ReactNode }) {
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 p-4 backdrop-blur-sm">
           <div className="card max-w-md w-full p-6 space-y-4 shadow-2xl border-blue-300 dark:border-blue-900 animate-in fade-in zoom-in duration-200">
             <div className="flex items-center justify-between border-b border-slate-200 pb-3 dark:border-slate-700">
-              <div className="flex items-center gap-2 font-black text-slate-900 dark:text-white">
+              <div className="flex items-center gap-2 font-semibold text-slate-900 dark:text-white">
                 <ShieldCheck className="h-5 w-5 text-blue-600 dark:text-cyan-300" />
                 Demo Authorization Required
               </div>
@@ -95,7 +95,7 @@ export function DemoAuthProvider({ children }: { children: React.ReactNode }) {
                 <div className="flex items-center gap-2.5">
                   <UserCheck className="h-5 w-5 text-blue-600 dark:text-cyan-300" />
                   <div>
-                    <div className="text-xs font-black text-blue-950 dark:text-white">Switch to Technician Mode</div>
+                    <div className="text-xs font-semibold text-blue-950 dark:text-white">Switch to Technician Mode</div>
                     <div className="text-[10px] text-blue-700 dark:text-slate-300">Submit observations & acoustic log evidence</div>
                   </div>
                 </div>
@@ -112,7 +112,7 @@ export function DemoAuthProvider({ children }: { children: React.ReactNode }) {
                 <div className="flex items-center gap-2.5">
                   <ShieldCheck className="h-5 w-5 text-amber-600 dark:text-amber-400" />
                   <div>
-                    <div className="text-xs font-black text-amber-950 dark:text-white">Switch to Administrator Mode</div>
+                    <div className="text-xs font-semibold text-amber-950 dark:text-white">Switch to Administrator Mode</div>
                     <div className="text-[10px] text-amber-700 dark:text-slate-300">Review submitted logs & issue work orders</div>
                   </div>
                 </div>

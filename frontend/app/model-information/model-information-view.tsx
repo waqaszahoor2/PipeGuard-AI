@@ -127,24 +127,13 @@ export function ModelInformationView({ initialEvaluation, initialError }: ModelI
           </p>
         </div>
         <div className="flex items-center gap-3">
-          <button
-            type="button"
-            onClick={(e) => {
-              e.preventDefault();
-              e.stopPropagation();
-              if (data) {
-                triggerFileDownload(JSON.stringify(data, null, 2), "evaluation-v1.2.json", "application/json");
-              } else {
-                fetch("/model/evaluation-v1.2.json")
-                  .then((res) => res.text())
-                  .then((text) => triggerFileDownload(text, "evaluation-v1.2.json", "application/json"))
-                  .catch(() => {});
-              }
-            }}
-            className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
+          <a
+            href="/api/export/model-artifact"
+            download="evaluation-v1.2.json"
+            className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 min-h-[44px]"
           >
             <FileText className="h-3.5 w-3.5 text-blue-600 dark:text-cyan-300" /> Download Evaluation Artifact
-          </button>
+          </a>
           <span className="badge-demo">MODEL CARD v1.2</span>
         </div>
       </div>
