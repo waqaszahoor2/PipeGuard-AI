@@ -140,71 +140,91 @@ export function PipelineGlobe() {
     if (!hasWebGLSupport()) {
       setWebGlSupported(false);
       setProjection("mercator");
+      setLoading(false);
       return;
     }
 
     if (!containerRef.current || mapRef.current) return;
 
-    const styleUrl = process.env.NEXT_PUBLIC_MAP_STYLE_URL || DEFAULT_STYLE_SPEC;
+    let loaded = false;
+    const timeoutId = setTimeout(() => {
+      if (!loaded) {
+        setLoading(false);
+        setError("3D Map initialization timed out. Displaying fallback view.");
+      }
+    }, 8000);
 
-    const map = new maplibregl.Map({
-      container: containerRef.current,
-      style: styleUrl,
-      center: [0, 15],
-      zoom: 1.2,
-      minZoom: 0,
-      maxZoom: 22,
-      bearing: 0,
-      pitch: 0,
-      maxPitch: 85,
-      minPitch: 0,
-      attributionControl: false,
-      antialias: true,
-      dragPan: true,
-      dragRotate: true,
-      pitchWithRotate: true,
-      scrollZoom: {
-        around: "center",
-      },
-      touchZoomRotate: {
-        around: "center",
-      },
-      touchPitch: true,
-      doubleClickZoom: true,
-      keyboard: true,
-      cooperativeGestures: false,
-    });
+    const envStyle = process.env.NEXT_PUBLIC_MAP_STYLE_URL;
+    const styleUrl = (envStyle && typeof envStyle === "string" && envStyle.trim().startsWith("http"))
+      ? envStyle.trim()
+      : DEFAULT_STYLE_SPEC;
 
-    mapRef.current = map;
-
-    // Explicitly enable handlers with smooth momentum
     try {
-      map.dragPan.enable({
-        linearity: 0.2,
-        maxSpeed: 1800,
-        deceleration: 2600,
+      const map = new maplibregl.Map({
+        container: containerRef.current,
+        style: styleUrl,
+        center: [0, 15],
+        zoom: 1.2,
+        minZoom: 0,
+        maxZoom: 22,
+        bearing: 0,
+        pitch: 0,
+        maxPitch: 85,
+        minPitch: 0,
+        attributionControl: false,
+        antialias: true,
+        dragPan: true,
+        dragRotate: true,
+        pitchWithRotate: true,
+        scrollZoom: {
+          around: "center",
+        },
+        touchZoomRotate: {
+          around: "center",
+        },
+        touchPitch: true,
+        doubleClickZoom: true,
+        keyboard: true,
+        cooperativeGestures: false,
       });
-      map.dragRotate.enable();
-      map.scrollZoom.enable({ around: "center" });
-      map.touchZoomRotate.enable({ around: "center" });
-      map.touchZoomRotate.enableRotation();
-      map.doubleClickZoom.enable();
-      map.keyboard.enable();
-    } catch {
-      // Fallback if handler configuration is constrained
-    }
 
-    // Apply projection on style.load
-    const applyGlobeProjection = () => {
-      applyProjection(map, projection);
-    };
+      mapRef.current = map;
 
-    map.on("style.load", applyGlobeProjection);
+      map.on("error", (e) => {
+        console.warn("PipelineGlobe MapLibre error:", e);
+      });
 
-    map.on("load", () => {
-      applyGlobeProjection();
+      // Explicitly enable handlers with smooth momentum
+      try {
+        map.dragPan.enable({
+          linearity: 0.2,
+          maxSpeed: 1800,
+          deceleration: 2600,
+        });
+        map.dragRotate.enable();
+        map.scrollZoom.enable({ around: "center" });
+        map.touchZoomRotate.enable({ around: "center" });
+        map.touchZoomRotate.enableRotation();
+        map.doubleClickZoom.enable();
+        map.keyboard.enable();
+      } catch {
+        // Fallback if handler configuration is constrained
+      }
 
-      // Add Sources and Layers for Pipelines
+      // Apply projection on style.load
+      const applyGlobeProjection = () => {
+        applyProjection(map, projection);
+      };
+
+      map.on("style.load", applyGlobeProjection);
+
+      map.on("load", () => {
+        loaded = true;
+        clearTimeout(timeoutId);
+        setLoading(false);
+        applyGlobeProjection();
+
+        // Add Sources and Layers for Pipelines
       if (!map.getSource("pipeline-source")) {
         map.addSource("pipeline-source", {
           type: "geojson",
@@ -280,12 +300,21 @@ export function PipelineGlobe() {
       setMapMoved(true);
     });
 
+    } catch (err) {
+      clearTimeout(timeoutId);
+      setLoading(false);
+      setError(err instanceof Error ? err.message : "3D Map initialization failed.");
+    }
+
     return () => {
+      clearTimeout(timeoutId);
       if (animationFrameRef.current) {
         cancelAnimationFrame(animationFrameRef.current);
       }
-      map.remove();
-      mapRef.current = null;
+      if (mapRef.current) {
+        mapRef.current.remove();
+        mapRef.current = null;
+      }
     };
   }, []);
 

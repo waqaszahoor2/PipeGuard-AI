@@ -20,6 +20,7 @@ import { useMemo, useState } from "react";
 import { usePipelineData } from "@/providers/PipelineDataProvider";
 import { useDemoAuth } from "@/providers/DemoAuthProvider";
 import { getUniqueCountries, getUniqueCities } from "@/lib/pipeline-data";
+import { triggerFileDownload } from "@/lib/download-utils";
 
 export interface InspectionRecord {
   id: string;
@@ -202,7 +203,11 @@ export default function InspectionRecordsPage() {
     );
   };
 
-  const exportCSV = () => {
+  const exportCSV = (e?: React.MouseEvent) => {
+    if (e) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
     const headers = ["Inspection ID", "Pipe ID", "Location", "Zone", "Technician", "Date", "Status", "Findings", "Evidence", "Admin Notes"];
     const rows = filteredRecords.map((r) => [
       `"${r.id}"`,
@@ -217,13 +222,8 @@ export default function InspectionRecordsPage() {
       `"${(r.admin_notes || "").replace(/"/g, '""')}"`
     ]);
 
-    const csvContent = "data:text/csv;charset=utf-8," + [headers.join(","), ...rows.map((e) => e.join(","))].join("\n");
-    const link = document.createElement("a");
-    link.href = encodeURI(csvContent);
-    link.download = `pipeguard_inspections_${new Date().toISOString().split("T")[0]}.csv`;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    const csvContent = [headers.join(","), ...rows.map((e) => e.join(","))].join("\n");
+    triggerFileDownload(csvContent, `pipeguard_inspections_${new Date().toISOString().split("T")[0]}.csv`, "text/csv");
   };
 
   const handlePrint = () => {

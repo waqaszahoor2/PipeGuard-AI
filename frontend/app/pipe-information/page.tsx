@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { Download, RefreshCw, Search, SlidersHorizontal, X } from "lucide-react";
 import { usePipelineData } from "@/providers/PipelineDataProvider";
 import { getUniqueCountries, getUniqueCities, getUniqueZones, convertToCSV, type PipelineAsset } from "@/lib/pipeline-data";
+import { triggerFileDownload } from "@/lib/download-utils";
 
 function PipeInformationContent() {
   const searchParams = useSearchParams();
@@ -103,18 +104,14 @@ function PipeInformationContent() {
     setCurrentPage(1);
   };
 
-  const handleExportCSV = () => {
+  const handleExportCSV = (e?: React.MouseEvent) => {
+    if (e) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
     if (filteredRecords.length === 0) return;
     const csvData = convertToCSV(filteredRecords);
-    const blob = new Blob([csvData], { type: "text/csv;charset=utf-8;" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = `pipeguard_assets_${new Date().toISOString().split("T")[0]}.csv`;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-    URL.revokeObjectURL(url);
+    triggerFileDownload(csvData, `pipeguard_assets_${new Date().toISOString().split("T")[0]}.csv`, "text/csv");
   };
 
   return (

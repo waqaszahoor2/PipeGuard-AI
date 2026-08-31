@@ -1,16 +1,14 @@
 "use client";
 
-import { useEffect, useRef, useState, useCallback } from "react";
+import { useEffect, useRef, useState } from "react";
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import {
   AlertCircle,
-  Compass,
   Globe,
   Layers,
   Maximize2,
   Minimize2,
-  RefreshCw,
   RotateCcw,
   Zap,
   ZoomIn,
@@ -46,7 +44,7 @@ const COUNTRY_COORDINATES: Record<string, [number, number]> = {
 };
 
 function checkWebGLSupport(): boolean {
-  if (typeof window === "undefined") return true;
+  if (typeof window === "undefined") return false;
   try {
     const canvas = document.createElement("canvas");
     return !!(
@@ -58,6 +56,39 @@ function checkWebGLSupport(): boolean {
   }
 }
 
+function getValidMapStyle(): string | maplibregl.StyleSpecification {
+  const envStyle = process.env.NEXT_PUBLIC_MAP_STYLE_URL;
+  if (envStyle && typeof envStyle === "string" && envStyle.trim().startsWith("http")) {
+    return envStyle.trim();
+  }
+  return {
+    version: 8,
+    name: "PipeGuard Standalone Vector Style",
+    sources: {
+      "osm-tiles": {
+        type: "raster",
+        tiles: ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"],
+        tileSize: 256,
+        attribution: "&copy; OpenStreetMap contributors"
+      }
+    },
+    layers: [
+      {
+        id: "background",
+        type: "background",
+        paint: { "background-color": "#071426" }
+      },
+      {
+        id: "osm-layer",
+        type: "raster",
+        source: "osm-tiles",
+        minzoom: 0,
+        maxzoom: 22
+      }
+    ]
+  };
+}
+
 export default function MapLibreMapClient({
   pipes,
   selectedPipe,
@@ -67,7 +98,7 @@ export default function MapLibreMapClient({
 }: MapLibreMapClientProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
-  const animRef = useRef<number | null>(null);
+  const mapLoadedRef = useRef<boolean>(false);
 
   const [webGlSupported] = useState<boolean>(() => checkWebGLSupport());
   const [projection3D, setProjection3D] = useState<boolean>(true);
@@ -76,12 +107,6 @@ export default function MapLibreMapClient({
   const [mapError, setMapError] = useState<string | null>(null);
   const [mapReady, setMapReady] = useState<boolean>(false);
 
-  // If WebGL context is absent or fails, fallback automatically to Leaflet 2D Map
-  if (!webGlSupported) {
-    return <PipelineMapClient pipes={pipes} selectedPipe={selectedPipe} onSelectPipe={onSelectPipe} />;
-  }
-
-  // Convert Pipeline Assets to GeoJSON FeatureCollection
   const geojson = {
     type: "FeatureCollection" as const,
     features: pipes.map((p) => {
@@ -107,9 +132,7 @@ export default function MapLibreMapClient({
           pressureBar: p.pressure_bar || p.pressureBar || 4.0,
           flowLps: p.flow_rate_lps || p.flowRate || 200,
           material: p.material,
-          status: p.operational_status || p.operationalStatus || "Active",
-          startLng: coords[0][0],
-          startLat: coords[0][1]
+          status: p.operational_status || p.operationalStatus || "Active"
         }
       };
     })
@@ -138,16 +161,25 @@ export default function MapLibreMapClient({
     }))
   };
 
-  // Initialize MapLibre GL
+  // Initialize MapLibre GL with 8-second fallback timer and genuine error detection
   useEffect(() => {
-    if (!containerRef.current || mapRef.current) return;
+    if (!webGlSupported || !containerRef.current || mapRef.current) return;
+
+    mapLoadedRef.current = false;
+
+    // 8-second loading timeout
+    const timeoutTimer = setTimeout(() => {
+      if (!mapLoadedRef.current) {
+        setMapError("MapLibre 3D engine initialization timed out after 8 seconds. Switched to Leaflet 2D Geospatial View.");
+      }
+    }, 8000);
 
     try {
+      const style = getValidMapStyle();
+
       const map = new maplibregl.Map({
         container: containerRef.current,
-        style:
-          process.env.NEXT_PUBLIC_MAP_STYLE_URL ||
-          "https://demotiles.maplibre.org/style.json",
+        style,
         center: [15, 20],
         zoom: 1.8,
         pitch: 30,
@@ -156,21 +188,25 @@ export default function MapLibreMapClient({
 
       mapRef.current = map;
 
+      map.on("error", (e) => {
+        console.warn("MapLibre GL map error:", e);
+      });
+
       map.on("load", () => {
+        mapLoadedRef.current = true;
+        clearTimeout(timeoutTimer);
         setMapReady(true);
 
-        // Set globe projection if supported
         try {
-          // @ts-expect-error MapLibre GL Globe Projection support
+          // @ts-expect-error Globe projection in MapLibre
           if (map.setProjection) {
-            // @ts-expect-error MapLibre GL setProjection
+            // @ts-expect-error Globe projection in MapLibre
             map.setProjection({ type: "globe" });
           }
         } catch {
-          // Globe projection fallback
+          // Ignore projection fallback
         }
 
-        // Add Sources
         map.addSource("pipelines-line-src", {
           type: "geojson",
           data: geojson
@@ -181,25 +217,18 @@ export default function MapLibreMapClient({
           data: pointGeojson
         });
 
-        // LineString Layer styled by Risk Level
         map.addLayer({
           id: "pipelines-lines-layer",
           type: "line",
           source: "pipelines-line-src",
-          layout: {
-            "line-join": "round",
-            "line-cap": "round"
-          },
+          layout: { "line-join": "round", "line-cap": "round" },
           paint: {
             "line-color": [
               "match",
               ["get", "riskLevel"],
-              "Critical",
-              "#ef4444",
-              "High",
-              "#f97316",
-              "Medium",
-              "#f59e0b",
+              "Critical", "#ef4444",
+              "High", "#f97316",
+              "Medium", "#f59e0b",
               "#10b981"
             ],
             "line-width": ["interpolate", ["linear"], ["zoom"], 2, 2, 10, 4, 15, 7],
@@ -207,7 +236,6 @@ export default function MapLibreMapClient({
           }
         });
 
-        // Clickable Sensor Nodes Layer
         map.addLayer({
           id: "pipelines-nodes-layer",
           type: "circle",
@@ -217,12 +245,9 @@ export default function MapLibreMapClient({
             "circle-color": [
               "match",
               ["get", "riskLevel"],
-              "Critical",
-              "#ef4444",
-              "High",
-              "#f97316",
-              "Medium",
-              "#f59e0b",
+              "Critical", "#ef4444",
+              "High", "#f97316",
+              "Medium", "#f59e0b",
               "#10b981"
             ],
             "circle-stroke-width": 2,
@@ -230,14 +255,11 @@ export default function MapLibreMapClient({
           }
         });
 
-        // Heatmap Layer
         map.addLayer({
           id: "pipelines-heatmap-layer",
           type: "heatmap",
           source: "pipelines-nodes-src",
-          layout: {
-            visibility: "none"
-          },
+          layout: { visibility: "none" },
           paint: {
             "heatmap-weight": ["interpolate", ["linear"], ["get", "riskScore"], 0, 0, 100, 1],
             "heatmap-intensity": ["interpolate", ["linear"], ["zoom"], 0, 1, 9, 3],
@@ -245,23 +267,17 @@ export default function MapLibreMapClient({
               "interpolate",
               ["linear"],
               ["heatmap-density"],
-              0,
-              "rgba(0,0,0,0)",
-              0.2,
-              "#10b981",
-              0.5,
-              "#f59e0b",
-              0.8,
-              "#f97316",
-              1,
-              "#ef4444"
+              0, "rgba(0,0,0,0)",
+              0.2, "#10b981",
+              0.5, "#f59e0b",
+              0.8, "#f97316",
+              1, "#ef4444"
             ],
             "heatmap-radius": ["interpolate", ["linear"], ["zoom"], 0, 2, 9, 20],
             "heatmap-opacity": 0.75
           }
         });
 
-        // Click Event on Sensor Nodes or Pipeline Lines
         const handleFeatureClick = (e: maplibregl.MapMouseEvent & { features?: maplibregl.MapGeoJSONFeature[] }) => {
           if (e.features && e.features.length > 0) {
             const featId = e.features[0].properties?.id || e.features[0].properties?.pipe_id;
@@ -283,17 +299,18 @@ export default function MapLibreMapClient({
         });
       });
     } catch (err) {
+      clearTimeout(timeoutTimer);
       setMapError(err instanceof Error ? err.message : "MapLibre GL failed to initialize.");
     }
 
     return () => {
-      if (animRef.current) cancelAnimationFrame(animRef.current);
+      clearTimeout(timeoutTimer);
       if (mapRef.current) {
         mapRef.current.remove();
         mapRef.current = null;
       }
     };
-  }, []);
+  }, [webGlSupported]);
 
   // Update Data Sources when pipes change
   useEffect(() => {
@@ -301,14 +318,10 @@ export default function MapLibreMapClient({
     const map = mapRef.current;
 
     const lineSrc = map.getSource("pipelines-line-src") as maplibregl.GeoJSONSource;
-    if (lineSrc) {
-      lineSrc.setData(geojson);
-    }
+    if (lineSrc) lineSrc.setData(geojson);
 
     const nodeSrc = map.getSource("pipelines-nodes-src") as maplibregl.GeoJSONSource;
-    if (nodeSrc) {
-      nodeSrc.setData(pointGeojson);
-    }
+    if (nodeSrc) nodeSrc.setData(pointGeojson);
   }, [pipes, mapReady]);
 
   // Fly to Country or City when filters change
@@ -403,17 +416,33 @@ export default function MapLibreMapClient({
     }
   };
 
-  if (mapError) {
-    return <PipelineMapClient pipes={pipes} selectedPipe={selectedPipe} onSelectPipe={onSelectPipe} />;
+  // If WebGL is not supported or initialization error / timeout occurred, display fallback with accessible explanation
+  if (!webGlSupported || mapError) {
+    const reason = !webGlSupported
+      ? "WebGL rendering context is not supported in this browser."
+      : mapError;
+    return (
+      <div className="space-y-3">
+        <div
+          role="alert"
+          aria-live="assertive"
+          className="rounded-xl border border-amber-300 bg-amber-50 p-3.5 text-xs font-semibold text-amber-950 dark:border-amber-900/80 dark:bg-amber-950/60 dark:text-amber-200"
+        >
+          <div className="flex items-center gap-2">
+            <AlertCircle className="h-4 w-4 shrink-0 text-amber-600 dark:text-amber-400" />
+            <span><strong>Leaflet 2D Geospatial View Active:</strong> {reason}</span>
+          </div>
+        </div>
+        <PipelineMapClient pipes={pipes} selectedPipe={selectedPipe} onSelectPipe={onSelectPipe} />
+      </div>
+    );
   }
 
   return (
     <div
       ref={containerRef}
-      className="relative h-full w-full overflow-hidden rounded-2xl border border-slate-200 shadow-inner dark:border-slate-700 bg-slate-950"
+      className="relative h-full w-full min-h-[480px] overflow-hidden rounded-2xl border border-slate-200 shadow-inner dark:border-slate-700 bg-slate-950"
     >
-      <div className="h-full w-full min-h-[480px]" />
-
       {/* Floating Map Controls Toolbar */}
       <div className="absolute top-4 right-4 z-20 flex flex-col gap-2 rounded-xl bg-slate-900/90 p-1.5 backdrop-blur-md border border-cyan-500/20 shadow-xl">
         <button

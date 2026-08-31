@@ -17,6 +17,7 @@ import {
 import { useState, useMemo } from "react";
 import { usePipelineData } from "@/providers/PipelineDataProvider";
 import { getUniqueCountries, getUniqueCities, type PipelineAsset } from "@/lib/pipeline-data";
+import { triggerFileDownload } from "@/lib/download-utils";
 
 interface EvaluationResult {
   riskScore: number;
@@ -248,15 +249,7 @@ System DOES NOT confirm physical leakage, corrosion depth, wall thickness, or re
 All physical actions require technician verification.
 `;
 
-    const blob = new Blob([reportText], { type: "text/plain;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = `pipeguard_anomaly_report_${Date.now()}.txt`;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-    URL.revokeObjectURL(url);
+    triggerFileDownload(reportText, `pipeguard_anomaly_report_${Date.now()}.txt`, "text/plain");
   };
 
   return (

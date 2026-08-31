@@ -129,7 +129,7 @@ export function Shell({ children }: { children: ReactNode }) {
             <div className="flex items-center justify-between">
               <Logo />
               <button
-                className="grid h-10 w-10 place-items-center rounded-xl text-white hover:bg-white/10"
+                className="grid min-h-[44px] min-w-[44px] place-items-center rounded-xl text-white hover:bg-white/10"
                 onClick={() => setDrawerOpen(false)}
                 aria-label="Close navigation menu"
               >
@@ -149,7 +149,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/90 px-4 py-3 backdrop-blur dark:border-slate-700/80 dark:bg-slate-950/85 sm:px-6">
           <div className="mx-auto flex max-w-[1600px] items-center gap-3">
             <button
-              className="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 text-slate-700 dark:border-slate-700 dark:text-slate-200 lg:hidden"
+              className="grid min-h-[44px] min-w-[44px] place-items-center rounded-xl border border-slate-200 text-slate-700 dark:border-slate-700 dark:text-slate-200 lg:hidden"
               onClick={() => setDrawerOpen(true)}
               aria-label="Open navigation menu"
             >
@@ -163,7 +163,7 @@ export function Shell({ children }: { children: ReactNode }) {
             <div className="hidden md:flex items-center gap-2">
               <span className="text-xs font-bold text-slate-400">Demo Role:</span>
               <select
-                className="rounded-xl border border-slate-200 bg-white px-2.5 py-1 text-xs font-extrabold text-slate-800 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                className="rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-xs font-extrabold text-slate-800 min-h-[44px] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
                 value={role}
                 onChange={(e) => setRole(e.target.value as DemoRole)}
                 aria-label="Demo Mode Role Switcher"
@@ -175,7 +175,7 @@ export function Shell({ children }: { children: ReactNode }) {
             </div>
 
             <button
-              className="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 bg-white text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+              className="grid min-h-[44px] min-w-[44px] place-items-center rounded-xl border border-slate-200 bg-white text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
               onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
               aria-label={mounted && resolvedTheme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode"}
               title={mounted && resolvedTheme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode"}
