@@ -12,14 +12,22 @@ const AUDIT_VIEWPORTS = [
 ];
 
 test.describe("PipeGuard AI Production Audit & Verification Suite", () => {
-  test("1. Root route / renders landing page, 3D Globe, and action buttons", async ({ page }) => {
+  test("1. Root route / renders landing page, 3D Globe, and displays 190 synthetic mains asset count", async ({ page }) => {
     await page.goto("/");
     await expect(page).toHaveTitle(/PipeGuard AI/i);
     await expect(page.getByRole("link", { name: /Open Dashboard/i }).first()).toBeVisible();
-    await expect(page.getByRole("button", { name: "How to Use" })).toBeVisible();
+    await expect(page.locator("body")).toContainText("190 synthetic mains");
   });
 
-  test("2. Dashboard renders dynamic metrics, dependent zone filters, and country filtering", async ({ page }) => {
+  test("2. /api/version route returns valid commitSha and 190 assetCount metadata", async ({ request }) => {
+    const response = await request.get("/api/version");
+    expect(response.ok()).toBe(true);
+    const data = await response.json();
+    expect(data.assetCount).toBe(190);
+    expect(data.commitSha).toBeTruthy();
+  });
+
+  test("3. Dashboard renders dynamic metrics, dependent zone filters, and country filtering", async ({ page }) => {
     await page.goto("/dashboard");
     await expect(page.getByRole("heading", { name: /Pipeline Telemetry & Risk Dashboard/i })).toBeVisible();
 
@@ -28,40 +36,40 @@ test.describe("PipeGuard AI Production Audit & Verification Suite", () => {
     await expect(page.getByLabel("Filter by zone")).toBeVisible();
   });
 
-  test("3. Pipe Information deep link automatically applies search parameter and selects asset", async ({ page }) => {
-    await page.goto("/pipe-information?search=PIPE-CAL-1022");
+  test("4. Pipe Information deep link automatically applies search parameter and selects asset", async ({ page }) => {
+    await page.goto("/pipe-information?search=PAK-LHR-001");
     await expect(page.getByRole("heading", { name: /Pipeline Asset Directory/i })).toBeVisible();
     const searchInput = page.getByPlaceholder("Pipe ID, location...");
-    await expect(searchInput).toHaveValue("PIPE-CAL-1022");
+    await expect(searchInput).toHaveValue("PAK-LHR-001");
   });
 
-  test("4. Pipeline Map renders MapLibre 3D / 2D fallback view mode toggle", async ({ page }) => {
+  test("5. Pipeline Map renders MapLibre 3D / 2D fallback view mode toggle", async ({ page }) => {
     await page.goto("/pipeline-map");
     await expect(page.getByRole("heading", { name: /Geospatial Pipeline Risk Map/i })).toBeVisible();
     await expect(page.getByRole("button", { name: /2D Table View/i })).toBeVisible();
   });
 
-  test("5. Inspection Records synchronizes role mode with global header", async ({ page }) => {
+  test("6. Inspection Records synchronizes role mode with global header", async ({ page }) => {
     await page.goto("/inspection-records");
     await expect(page.getByRole("button", { name: "Technician Demo" })).toBeVisible();
     await expect(page.locator("body")).toContainText("Tech #402");
   });
 
-  test("6. Asset Directory CSV download triggers file export button handler", async ({ page }) => {
+  test("7. Asset Directory CSV download triggers file export button handler", async ({ page }) => {
     await page.goto("/pipe-information");
     const downloadBtn = page.getByRole("button", { name: /Download CSV/i });
     await expect(downloadBtn).toBeVisible();
     await downloadBtn.click();
   });
 
-  test("7. Inspection Records CSV download triggers file export button handler", async ({ page }) => {
+  test("8. Inspection Records CSV download triggers file export button handler", async ({ page }) => {
     await page.goto("/inspection-records");
     const exportBtn = page.getByRole("button", { name: /Export CSV/i }).first();
     await expect(exportBtn).toBeVisible();
     await exportBtn.click();
   });
 
-  test("8. Leak Risk TXT report download triggers file export button handler", async ({ page }) => {
+  test("9. Leak Risk TXT report download triggers file export button handler", async ({ page }) => {
     await page.goto("/leak-detection");
     const calcBtn = page.getByRole("button", { name: /Calculate Risk Score/i });
     await expect(calcBtn).toBeVisible();
@@ -74,7 +82,7 @@ test.describe("PipeGuard AI Production Audit & Verification Suite", () => {
     }
   });
 
-  test("9. Model Evaluation Artifact download triggers JSON file export button handler", async ({ page }) => {
+  test("10. Model Evaluation Artifact download triggers JSON file export button handler", async ({ page }) => {
     await page.goto("/model-information");
     const artifactBtn = page.getByRole("button", { name: /Download Evaluation Artifact/i });
     await expect(artifactBtn).toBeVisible();
@@ -82,7 +90,7 @@ test.describe("PipeGuard AI Production Audit & Verification Suite", () => {
   });
 
   AUDIT_VIEWPORTS.forEach((vp) => {
-    test(`10. Viewport Layout & Navigation Audit (${vp.name})`, async ({ page }) => {
+    test(`11. Viewport Layout & Navigation Audit (${vp.name})`, async ({ page }) => {
       await page.setViewportSize({ width: vp.width, height: vp.height });
       await page.goto("/");
       await expect(page.getByRole("link", { name: /Open Dashboard/i }).first()).toBeVisible();

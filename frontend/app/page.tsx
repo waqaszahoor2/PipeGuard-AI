@@ -148,7 +148,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-base font-normal text-slate-300 leading-relaxed sm:text-lg">
-              Research prototype evaluating hydraulic telemetry replay, geospatial risk modeling, and spatial distribution asset inspection across 110 synthetic mains in Canada, USA, UK, Saudi Arabia, UAE, and Pakistan.
+              Research prototype evaluating hydraulic telemetry replay, geospatial risk modeling, and spatial distribution asset inspection across 190 synthetic mains in Canada, USA, UK, Saudi Arabia, UAE, and Pakistan.
             </p>
 
             {/* Risk Indicator Badges */}
