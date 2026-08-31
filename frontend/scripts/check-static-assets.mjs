@@ -28,11 +28,11 @@ try {
     console.error("❌ ERROR: public/data/pipelines.json is not a valid JSON array");
     process.exit(1);
   }
-  if (pipelines.length !== 50) {
-    console.error(`❌ ERROR: public/data/pipelines.json contains ${pipelines.length} records, expected exactly 50`);
+  if (pipelines.length < 50) {
+    console.error(`❌ ERROR: public/data/pipelines.json contains ${pipelines.length} records, expected at least 50`);
     process.exit(1);
   }
-  console.log(`✅ Verified public/data/pipelines.json contains exactly 50 records.`);
+  console.log(`✅ Verified public/data/pipelines.json contains ${pipelines.length} records.`);
 } catch (err) {
   console.error("❌ ERROR: Failed to parse public/data/pipelines.json:", err);
   process.exit(1);

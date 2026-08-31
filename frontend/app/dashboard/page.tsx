@@ -168,7 +168,6 @@ export default function DashboardPage() {
     };
   }, [filteredRecords]);
 
-  const zones = useMemo(() => Array.from(new Set(records.map((p) => p.zone))).sort(), [records]);
   const statuses = useMemo(() => Array.from(new Set(records.map((p) => p.operational_status))).sort(), [records]);
   const riskLevels = ["Low", "Medium", "High", "Critical"];
 
