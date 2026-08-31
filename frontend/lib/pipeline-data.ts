@@ -1293,8 +1293,14 @@ export function getUniqueCities(assets: PipelineAsset[], countryFilter?: string)
   return Array.from(new Set(filtered.map((a) => a.city || "Calgary"))).sort();
 }
 
-export function getUniqueZones(assets: PipelineAsset[], cityFilter?: string): string[] {
-  const filtered = cityFilter ? assets.filter((a) => a.city === cityFilter) : assets;
+export function getUniqueZones(assets: PipelineAsset[], cityFilter?: string, countryFilter?: string): string[] {
+  let filtered = assets;
+  if (countryFilter) {
+    filtered = filtered.filter((a) => a.country === countryFilter);
+  }
+  if (cityFilter) {
+    filtered = filtered.filter((a) => a.city === cityFilter);
+  }
   return Array.from(new Set(filtered.map((a) => a.zone))).sort();
 }
 

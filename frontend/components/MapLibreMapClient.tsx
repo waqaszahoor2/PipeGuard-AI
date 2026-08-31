@@ -23,6 +23,7 @@ interface MapLibreMapClientProps {
   onSelectPipe: (pipe: PipelineAsset) => void;
   countryFilter?: string;
   cityFilter?: string;
+  onEngineChange?: (engine: "MAPLIBRE GL 3D" | "2D Map Fallback") => void;
 }
 
 const CITY_COORDINATES: Record<string, [number, number]> = {
@@ -94,7 +95,8 @@ export default function MapLibreMapClient({
   selectedPipe,
   onSelectPipe,
   countryFilter,
-  cityFilter
+  cityFilter,
+  onEngineChange
 }: MapLibreMapClientProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
@@ -106,6 +108,14 @@ export default function MapLibreMapClient({
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
   const [mapError, setMapError] = useState<string | null>(null);
   const [mapReady, setMapReady] = useState<boolean>(false);
+
+  useEffect(() => {
+    if (!webGlSupported || mapError) {
+      onEngineChange?.("2D Map Fallback");
+    } else if (mapReady) {
+      onEngineChange?.("MAPLIBRE GL 3D");
+    }
+  }, [webGlSupported, mapError, mapReady, onEngineChange]);
 
   const geojson = {
     type: "FeatureCollection" as const,

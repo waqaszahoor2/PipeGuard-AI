@@ -53,12 +53,12 @@ function NavLink({
       aria-current={active ? "page" : undefined}
       className={
         mobile
-          ? `flex min-h-16 flex-1 flex-col items-center justify-center gap-1 text-[11px] font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${
-              active ? "text-blue-600 dark:text-cyan-300 font-bold" : "text-slate-500 dark:text-slate-400"
+          ? `flex min-h-[44px] flex-1 flex-col items-center justify-center gap-1 text-[11px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${
+              active ? "text-blue-600 dark:text-cyan-300 font-semibold" : "text-slate-500 dark:text-slate-400"
             }`
-          : `flex min-h-12 items-center gap-3 rounded-xl px-4 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 ${
+          : `flex min-h-[44px] items-center gap-3 rounded-xl px-4 text-sm font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 ${
               active
-                ? "bg-gradient-to-r from-blue-600 to-blue-500 text-white shadow-lg shadow-blue-950/30"
+                ? "bg-gradient-to-r from-blue-600 to-blue-500 text-white shadow-lg shadow-blue-950/30 font-semibold"
                 : "text-slate-200 hover:bg-white/10 hover:text-white"
             }`
       }

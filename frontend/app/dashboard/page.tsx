@@ -64,7 +64,7 @@ export default function DashboardPage() {
 
   const countries = useMemo(() => getUniqueCountries(records), [records]);
   const cities = useMemo(() => getUniqueCities(records, countryFilter), [records, countryFilter]);
-  const zones = useMemo(() => getUniqueZones(records, cityFilter), [records, cityFilter]);
+  const zones = useMemo(() => getUniqueZones(records, cityFilter, countryFilter), [records, cityFilter, countryFilter]);
 
   const filteredRecords = useMemo(() => {
     return records.filter((p) => {

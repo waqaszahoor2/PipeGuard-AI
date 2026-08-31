@@ -44,10 +44,11 @@ export default function PipelineMapPage() {
 
   const [selectedPipe, setSelectedPipe] = useState<PipelineAsset | null>(null);
   const [viewMode, setViewMode] = useState<"map" | "table">("map");
+  const [activeEngine, setActiveEngine] = useState<"MAPLIBRE GL 3D" | "2D Map Fallback">("MAPLIBRE GL 3D");
 
   const countries = useMemo(() => getUniqueCountries(records), [records]);
   const cities = useMemo(() => getUniqueCities(records, countryFilter), [records, countryFilter]);
-  const zones = useMemo(() => getUniqueZones(records, cityFilter), [records, cityFilter]);
+  const zones = useMemo(() => getUniqueZones(records, cityFilter, countryFilter), [records, cityFilter, countryFilter]);
   const materials = useMemo(() => Array.from(new Set(records.map((p) => p.material))).sort(), [records]);
   const riskLevels = ["Low", "Medium", "High", "Critical"];
 
@@ -77,11 +78,11 @@ export default function PipelineMapPage() {
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-black tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+          <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
             Geospatial Pipeline Risk Map
           </h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-            Interactive MapLibre 3D spatial layout of water distribution mains, multi-country city networks, and risk classifications.
+          <p className="mt-1 text-sm font-normal text-slate-500 dark:text-slate-400">
+            Interactive spatial layout of water distribution mains, multi-country city networks, and risk classifications.
           </p>
         </div>
 
@@ -90,17 +91,17 @@ export default function PipelineMapPage() {
           <div className="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-1 dark:border-slate-700 dark:bg-slate-800">
             <button
               onClick={() => setViewMode("map")}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-extrabold transition ${
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
                 viewMode === "map"
                   ? "bg-white text-blue-600 shadow dark:bg-slate-700 dark:text-cyan-300"
                   : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
               }`}
             >
-              <MapPin className="h-3.5 w-3.5" /> MapLibre 3D
+              <MapPin className="h-3.5 w-3.5" /> Interactive Map
             </button>
             <button
               onClick={() => setViewMode("table")}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-extrabold transition ${
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
                 viewMode === "table"
                   ? "bg-white text-blue-600 shadow dark:bg-slate-700 dark:text-cyan-300"
                   : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
@@ -109,7 +110,7 @@ export default function PipelineMapPage() {
               <TableIcon className="h-3.5 w-3.5" /> 2D Table View
             </button>
           </div>
-          <span className="badge-demo">MAPLIBRE GL 3D</span>
+          <span className="badge-demo">{activeEngine}</span>
         </div>
       </div>
 
@@ -266,6 +267,7 @@ export default function PipelineMapPage() {
                 onSelectPipe={(pipe) => setSelectedPipe(pipe)}
                 countryFilter={countryFilter}
                 cityFilter={cityFilter}
+                onEngineChange={(e) => setActiveEngine(e)}
               />
             </div>
           ) : (

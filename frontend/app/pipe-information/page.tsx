@@ -42,7 +42,7 @@ function PipeInformationContent() {
 
   const countries = useMemo(() => getUniqueCountries(records), [records]);
   const cities = useMemo(() => getUniqueCities(records, countryFilter), [records, countryFilter]);
-  const zones = useMemo(() => getUniqueZones(records, cityFilter), [records, cityFilter]);
+  const zones = useMemo(() => getUniqueZones(records, cityFilter, countryFilter), [records, cityFilter, countryFilter]);
   const materials = useMemo(() => Array.from(new Set(records.map((r) => r.material))).sort(), [records]);
   const statuses = useMemo(() => Array.from(new Set(records.map((r) => r.operational_status || r.operationalStatus))).sort(), [records]);
   const inspections = useMemo(() => Array.from(new Set(records.map((r) => r.inspection_status || r.inspectionStatus))).sort(), [records]);
