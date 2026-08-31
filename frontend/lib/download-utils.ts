@@ -1,7 +1,6 @@
 /**
  * Robust cross-browser and mobile-compatible file download utility.
- * Supports both Data URIs (for instant Playwright & mobile browser downloads)
- * and Blob URLs for large datasets.
+ * Attaches a hidden off-screen anchor (position: fixed; left: -9999px), clicks, and triggers native browser & Playwright download events.
  */
 export function triggerFileDownload(content: string | Blob, filename: string, mimeType: string): boolean {
   if (typeof window === "undefined" || !document) return false;
@@ -21,7 +20,10 @@ export function triggerFileDownload(content: string | Blob, filename: string, mi
     link.href = url;
     link.download = filename;
     link.setAttribute("download", filename);
-    link.style.display = "none";
+    link.style.position = "fixed";
+    link.style.left = "-9999px";
+    link.style.top = "-9999px";
+    link.style.opacity = "0";
 
     document.body.appendChild(link);
     link.click();

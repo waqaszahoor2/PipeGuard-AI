@@ -329,7 +329,7 @@ export default function InspectionRecordsPage() {
           <a
             href="/api/export/inspections-csv"
             download={`pipeguard_inspections_${new Date().toISOString().split("T")[0]}.csv`}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 min-h-[44px]"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 min-h-[44px]"
           >
             <Download className="h-3.5 w-3.5 text-blue-600 dark:text-cyan-300" /> Export CSV ({filteredRecords.length})
           </a>
